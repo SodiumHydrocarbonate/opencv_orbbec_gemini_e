@@ -365,10 +365,21 @@ void CvCapture_OpenNI2::toggleStream(int stream, bool toggle)
         }
         else
         {
+            // Gracefully skip missing color/IR streams
+            if (stream_sensor_types[stream] == openni::SENSOR_COLOR)
+            {
+                std::cerr << "[OpenNI2] Warning: " << stream_names[stream]
+                        << " stream not available. Continuing with depth only."
+                        << std::endl;
+                return; // pretend success, skip color/IR
+            }
+
+            // For depth, still treat as fatal
             CV_Error(cv::Error::StsError, std::string("CvCapture_OpenNI2::CvCapture_OpenNI2 : Couldn't find ") +
-                     stream_names[stream] + " stream: " +
-                     std::string(openni::OpenNI::getExtendedError()));
+                    stream_names[stream] + " stream: " +
+                    std::string(openni::OpenNI::getExtendedError()));
         }
+
     }
     else if (streams[stream].isValid()) // want to close stream
     {
