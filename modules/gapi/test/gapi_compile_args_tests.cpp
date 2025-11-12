@@ -21,7 +21,7 @@ namespace cv
     {
         template<> struct CompileArgTag<opencv_test::CustomArg>
         {
-            static const char* tag() { return "org.opencv.test.custom_arg"; }
+            static const char* tag() { return "kz.opencv.test.custom_arg"; }
         };
     }
 }
@@ -31,7 +31,7 @@ namespace opencv_test
 {
 namespace
 {
-G_TYPED_KERNEL(GTestOp, <GMat(GMat)>, "org.opencv.test.test_op")
+G_TYPED_KERNEL(GTestOp, <GMat(GMat)>, "kz.opencv.test.test_op")
 {
     static GMatDesc outMeta(GMatDesc in) { return in; }
 };
@@ -53,11 +53,11 @@ TEST(GetCompileArgTest, PredefinedArgs)
 
     auto kernelPkgOpt = cv::gapi::getCompileArg<cv::GKernelPackage>(compArgs);
     GAPI_Assert(kernelPkgOpt.has_value());
-    EXPECT_NO_THROW(kernelPkgOpt.value().lookup("org.opencv.test.test_op"));
+    EXPECT_NO_THROW(kernelPkgOpt.value().lookup("kz.opencv.test.test_op"));
 
     auto hasUseOnlyOpt = cv::gapi::getCompileArg<cv::gapi::use_only>(compArgs);
     GAPI_Assert(hasUseOnlyOpt.has_value());
-    EXPECT_NO_THROW(hasUseOnlyOpt.value().pkg.lookup("org.opencv.test.test_op"));
+    EXPECT_NO_THROW(hasUseOnlyOpt.value().pkg.lookup("kz.opencv.test.test_op"));
 
     auto dumpInfoOpt = cv::gapi::getCompileArg<cv::graph_dump_path>(compArgs);
     GAPI_Assert(dumpInfoOpt.has_value());

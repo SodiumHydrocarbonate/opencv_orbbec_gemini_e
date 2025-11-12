@@ -37,7 +37,7 @@ namespace cv
         {
             static const char* tag()
             {
-                return "org.opencv.test.background_substractor_state_params";
+                return "kz.opencv.test.background_substractor_state_params";
             }
         };
 
@@ -45,7 +45,7 @@ namespace cv
         {
             static const char* tag()
             {
-                return "org.opencv.test.count_state_setups_params";
+                return "kz.opencv.test.count_state_setups_params";
             }
         };
     } // namespace detail
@@ -57,7 +57,7 @@ namespace opencv_test
 //----------------------------------------------- Simple tests ------------------------------------------------
 namespace
 {
-    G_TYPED_KERNEL(GCountCalls, <cv::GOpaque<int>(GMat)>, "org.opencv.test.count_calls")
+    G_TYPED_KERNEL(GCountCalls, <cv::GOpaque<int>(GMat)>, "kz.opencv.test.count_calls")
     {
         static GOpaqueDesc outMeta(GMatDesc /* in */) { return empty_gopaque_desc(); }
     };
@@ -76,7 +76,7 @@ namespace
     };
 
     G_TYPED_KERNEL(GIsStateUpToDate, <cv::GOpaque<bool>(GMat)>,
-                   "org.opencv.test.is_state_up-to-date")
+                   "kz.opencv.test.is_state_up-to-date")
     {
         static GOpaqueDesc outMeta(GMatDesc /* in */) { return empty_gopaque_desc(); }
     };
@@ -95,7 +95,7 @@ namespace
     };
 
     G_TYPED_KERNEL(GStInvalidResize, <GMat(GMat,Size,double,double,int)>,
-                   "org.opencv.test.st_invalid_resize")
+                   "kz.opencv.test.st_invalid_resize")
     {
          static GMatDesc outMeta(GMatDesc in, Size, double, double, int) { return in; }
     };
@@ -113,7 +113,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GBackSub, <GMat(GMat)>, "org.opencv.test.background_substractor")
+    G_TYPED_KERNEL(GBackSub, <GMat(GMat)>, "kz.opencv.test.background_substractor")
     {
          static GMatDesc outMeta(GMatDesc in) { return in.withType(CV_8U, 1); }
     };
@@ -143,7 +143,7 @@ namespace
 #endif
 
     G_TYPED_KERNEL(GCountStateSetups, <cv::GOpaque<bool>(GMat)>,
-                   "org.opencv.test.count_state_setups")
+                   "kz.opencv.test.count_state_setups")
     {
         static GOpaqueDesc outMeta(GMatDesc /* in */) { return empty_gopaque_desc(); }
     };
@@ -616,7 +616,7 @@ struct SetupStateTypedTest : public ::testing::Test
     using StateT = typename std::tuple_element<0, Tuple>::type;
     using SetupT = typename std::tuple_element<1, Tuple>::type;
 
-    G_TYPED_KERNEL(GReturnState, <cv::GOpaque<StateT>(GMat)>, "org.opencv.test.return_state")
+    G_TYPED_KERNEL(GReturnState, <cv::GOpaque<StateT>(GMat)>, "kz.opencv.test.return_state")
     {
         static GOpaqueDesc outMeta(GMatDesc /* in */) { return empty_gopaque_desc(); }
     };

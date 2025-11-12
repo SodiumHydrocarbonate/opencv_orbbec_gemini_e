@@ -4,7 +4,7 @@
 
 #include "opencv2/core.hpp"
 
-#define LOG_TAG "org.opencv.core.Mat"
+#define LOG_TAG "kz.opencv.core.Mat"
 #include "common.h"
 
 using namespace cv;
@@ -52,10 +52,10 @@ extern "C" {
 //
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__
   (JNIEnv*, jclass);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__
   (JNIEnv*, jclass)
 {
     LOGD("Mat::n_1Mat__()");
@@ -68,10 +68,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__
 //   Mat::Mat(int rows, int cols, int type, void* data)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2
   (JNIEnv* env, jclass, jint rows, jint cols, jint type, jobject data);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2
   (JNIEnv* env, jclass, jint rows, jint cols, jint type, jobject data)
 {
     static const char method_name[] = "Mat::n_1Mat__IIILjava_nio_ByteBuffer_2()";
@@ -89,16 +89,16 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer
 
 
 /*
- * Class:     org_opencv_core_Mat
+ * Class:     kz_opencv_core_Mat
  * Method:    n_Mat
  * Signature: (IIILjava/nio/ByteBuffer;J)J
  *
  * Mat::Mat(int rows, int cols, int type, void* data, size_t step)
  */
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2J
   (JNIEnv* env, jclass, jint rows, jint cols, jint type, jobject data, jlong step);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer_2J
   (JNIEnv* env, jclass, jint rows, jint cols, jint type, jobject data, jlong step)
 {
     static const char method_name[] = "Mat::n_1Mat__IIILjava_nio_ByteBuffer_2J()";
@@ -119,10 +119,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIILjava_nio_ByteBuffer
 //   Mat::Mat(int rows, int cols, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type)
 {
     static const char method_name[] = "Mat::n_1Mat__III()";
@@ -142,10 +142,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__III
 //   Mat::Mat(int[] sizes, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__I_3II
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__I_3II
   (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__I_3II
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__I_3II
   (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type)
 {
     static const char method_name[] = "Mat::n_1Mat__I_3II()";
@@ -168,10 +168,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__I_3II
 //   Mat::Mat(Size size, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type)
 {
     static const char method_name[] = "Mat::n_1Mat__DDI()";
@@ -194,11 +194,11 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__DDI
 //   Mat::Mat(int rows, int cols, int type, Scalar s)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIIDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__IIIDDDD
   (JNIEnv* env, jclass, jint rows, jint cols, jint type, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3);
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIIDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__IIIDDDD
   (JNIEnv* env, jclass, jint rows, jint cols, jint type, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3)
 {
     static const char method_name[] = "Mat::n_1Mat__IIIDDDD()";
@@ -221,10 +221,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__IIIDDDD
 //   Mat::Mat(Size size, int type, Scalar s)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__DDIDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__DDIDDDD
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__DDIDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__DDIDDDD
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3)
 {
     static const char method_name[] = "Mat::n_1Mat__DDIDDDD()";
@@ -248,10 +248,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__DDIDDDD
 //   Mat::Mat(int[] sizes, int type, Scalar s)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__I_3IIDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__I_3IIDDDD
   (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__I_3IIDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__I_3IIDDDD
   (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3)
 {
     static const char method_name[] = "Mat::n_1Mat__I_3IIDDDD()";
@@ -275,10 +275,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__I_3IIDDDD
 //   Mat::Mat(Mat m, Range rowRange, Range colRange = Range::all())
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__JIIII
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__JIIII
   (JNIEnv* env, jclass, jlong m_nativeObj, jint rowRange_start, jint rowRange_end, jint colRange_start, jint colRange_end);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__JIIII
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__JIIII
   (JNIEnv* env, jclass, jlong m_nativeObj, jint rowRange_start, jint rowRange_end, jint colRange_start, jint colRange_end)
 {
     static const char method_name[] = "Mat::n_1Mat__JIIII()";
@@ -322,13 +322,13 @@ jint getObjectIntField(JNIEnv* env, jobject obj, const char * fieldName) {
 //   Mat::Mat(Mat m, Range[] ranges)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__J_3Lorg_opencv_core_Range_2
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__J_3Lkz_opencv_core_Range_2
   (JNIEnv* env, jclass, jlong m_nativeObj, jobjectArray rangesArray);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__J_3Lorg_opencv_core_Range_2
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__J_3Lkz_opencv_core_Range_2
   (JNIEnv* env, jclass, jlong m_nativeObj, jobjectArray rangesArray)
 {
-    static const char method_name[] = "Mat::n_1Mat__J_3Lorg_opencv_core_Range_2()";
+    static const char method_name[] = "Mat::n_1Mat__J_3Lkz_opencv_core_Range_2()";
     try {
         LOGD("%s", method_name);
         std::vector<Range> ranges;
@@ -350,11 +350,11 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__J_3Lorg_opencv_core_Ran
 }
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__JII
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__JII
   (JNIEnv* env, jclass, jlong m_nativeObj, jint rowRange_start, jint rowRange_end);
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__JII
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1Mat__JII
   (JNIEnv* env, jclass, jlong m_nativeObj, jint rowRange_start, jint rowRange_end)
 {
     static const char method_name[] = "Mat::n_1Mat__JII()";
@@ -376,10 +376,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1Mat__JII
 //  Mat Mat::adjustROI(int dtop, int dbottom, int dleft, int dright)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1adjustROI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1adjustROI
   (JNIEnv* env, jclass, jlong self, jint dtop, jint dbottom, jint dleft, jint dright);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1adjustROI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1adjustROI
   (JNIEnv* env, jclass, jlong self, jint dtop, jint dbottom, jint dleft, jint dright)
 {
     static const char method_name[] = "Mat::n_1adjustROI()";
@@ -403,10 +403,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1adjustROI
 //  void Mat::assignTo(Mat m, int type = -1)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1assignTo__JJI
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1assignTo__JJI
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint type);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1assignTo__JJI
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1assignTo__JJI
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint type)
 {
     static const char method_name[] = "Mat::n_1assignTo__JJI()";
@@ -422,10 +422,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1assignTo__JJI
 }
 
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1assignTo__JJ
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1assignTo__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1assignTo__JJ
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1assignTo__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1assignTo__JJ()";
@@ -446,10 +446,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1assignTo__JJ
 //  int Mat::channels()
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1channels
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1channels
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1channels
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1channels
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1channels()";
@@ -472,10 +472,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1channels
 //  int Mat::checkVector(int elemChannels, int depth = -1, bool requireContinuous = true)
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JIIZ
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1checkVector__JIIZ
   (JNIEnv* env, jclass, jlong self, jint elemChannels, jint depth, jboolean requireContinuous);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JIIZ
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1checkVector__JIIZ
   (JNIEnv* env, jclass, jlong self, jint elemChannels, jint depth, jboolean requireContinuous)
 {
     static const char method_name[] = "Mat::n_1checkVector__JIIZ()";
@@ -494,10 +494,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JIIZ
 
 
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JII
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1checkVector__JII
   (JNIEnv* env, jclass, jlong self, jint elemChannels, jint depth);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JII
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1checkVector__JII
   (JNIEnv* env, jclass, jlong self, jint elemChannels, jint depth)
 {
     static const char method_name[] = "Mat::n_1checkVector__JII()";
@@ -515,11 +515,11 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JII
 }
 
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1checkVector__JI
   (JNIEnv* env, jclass, jlong self, jint elemChannels);
 
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1checkVector__JI
   (JNIEnv* env, jclass, jlong self, jint elemChannels)
 {
     static const char method_name[] = "Mat::n_1checkVector__JI()";
@@ -542,11 +542,11 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1checkVector__JI
 //  Mat Mat::clone()
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1clone
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1clone
   (JNIEnv* env, jclass, jlong self);
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1clone
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1clone
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1clone()";
@@ -570,10 +570,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1clone
 //  Mat Mat::col(int x)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1col
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1col
   (JNIEnv* env, jclass, jlong self, jint x);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1col
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1col
   (JNIEnv* env, jclass, jlong self, jint x)
 {
     static const char method_name[] = "Mat::n_1col()";
@@ -597,10 +597,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1col
 //  Mat Mat::colRange(int startcol, int endcol)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1colRange
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1colRange
   (JNIEnv* env, jclass, jlong self, jint startcol, jint endcol);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1colRange
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1colRange
   (JNIEnv* env, jclass, jlong self, jint startcol, jint endcol)
 {
     static const char method_name[] = "Mat::n_1colRange()";
@@ -624,10 +624,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1colRange
 //  int Mat::dims()
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1dims
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1dims
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1dims
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1dims
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1dims()";
@@ -650,10 +650,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1dims
 //  int Mat::cols()
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1cols
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1cols
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1cols
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1cols
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1cols()";
@@ -674,10 +674,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1cols
 //  int Mat::size(int i)
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1size_1i__JI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1size_1i__JI
   (JNIEnv* env, jclass, jlong self, jint i);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1size_1i__JI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1size_1i__JI
   (JNIEnv* env, jclass, jlong self, jint i)
 {
     static const char method_name[] = "Mat::n_1size_1i__JI()";
@@ -699,10 +699,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1size_1i__JI
 //  void Mat::convertTo(Mat& m, int rtype, double alpha = 1, double beta = 0)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJIDD
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1convertTo__JJIDD
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint rtype, jdouble alpha, jdouble beta);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJIDD
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1convertTo__JJIDD
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint rtype, jdouble alpha, jdouble beta)
 {
     static const char method_name[] = "Mat::n_1convertTo__JJIDD()";
@@ -719,10 +719,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJIDD
 }
 
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJID
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1convertTo__JJID
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint rtype, jdouble alpha);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJID
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1convertTo__JJID
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint rtype, jdouble alpha)
 {
     static const char method_name[] = "Mat::n_1convertTo__JJID()";
@@ -739,10 +739,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJID
 }
 
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJI
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1convertTo__JJI
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint rtype);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJI
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1convertTo__JJI
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jint rtype)
 {
     static const char method_name[] = "Mat::n_1convertTo__JJI()";
@@ -764,10 +764,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1convertTo__JJI
 //  void Mat::copyTo(Mat& m)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copyTo__JJ
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1copyTo__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copyTo__JJ
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1copyTo__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1copyTo__JJ()";
@@ -789,10 +789,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copyTo__JJ
 //  void Mat::copyTo(Mat& m, Mat mask)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copyTo__JJJ
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1copyTo__JJJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jlong mask_nativeObj);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copyTo__JJJ
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1copyTo__JJJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jlong mask_nativeObj)
 {
     static const char method_name[] = "Mat::n_1copyTo__JJJ()";
@@ -815,10 +815,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copyTo__JJJ
 //  void Mat::create(int rows, int cols, int type)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JIII
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1create__JIII
   (JNIEnv* env, jclass, jlong self, jint rows, jint cols, jint type);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JIII
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1create__JIII
   (JNIEnv* env, jclass, jlong self, jint rows, jint cols, jint type)
 {
     static const char method_name[] = "Mat::n_1create__JIII()";
@@ -839,10 +839,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JIII
 //  void Mat::create(Size size, int type)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JDDI
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1create__JDDI
   (JNIEnv* env, jclass, jlong self, jdouble size_width, jdouble size_height, jint type);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JDDI
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1create__JDDI
   (JNIEnv* env, jclass, jlong self, jdouble size_width, jdouble size_height, jint type)
 {
     static const char method_name[] = "Mat::n_1create__JDDI()";
@@ -864,10 +864,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JDDI
 //  void Mat::create(int[] sizes, int type)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JI_3II
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1create__JI_3II
   (JNIEnv* env, jclass, jlong self, jint ndims, jintArray sizesArray, jint type);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JI_3II
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1create__JI_3II
   (JNIEnv* env, jclass, jlong self, jint ndims, jintArray sizesArray, jint type)
 {
     static const char method_name[] = "Mat::n_1create__JI_3II()";
@@ -889,10 +889,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1create__JI_3II
 //  Mat Mat::copySize(Mat m)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copySize
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1copySize
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copySize
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1copySize
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1copySize()";
@@ -914,10 +914,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1copySize
 //  Mat Mat::cross(Mat m)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1cross
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1cross
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1cross
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1cross
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1cross()";
@@ -942,10 +942,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1cross
 //  long Mat::dataAddr()
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1dataAddr
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1dataAddr
   (JNIEnv*, jclass, jlong self);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1dataAddr
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1dataAddr
   (JNIEnv*, jclass, jlong self)
 {
     LOGD("Mat::n_1dataAddr()");
@@ -959,10 +959,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1dataAddr
 //  int Mat::depth()
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1depth
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1depth
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1depth
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1depth
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1depth()";
@@ -985,10 +985,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1depth
 //  Mat Mat::diag(int d = 0)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1diag__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1diag__JI
   (JNIEnv* env, jclass, jlong self, jint d);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1diag__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1diag__JI
   (JNIEnv* env, jclass, jlong self, jint d)
 {
     static const char method_name[] = "Mat::n_1diag__JI()";
@@ -1013,10 +1013,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1diag__JI
 // static Mat Mat::diag(Mat d)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1diag__J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1diag__J
   (JNIEnv* env, jclass, jlong d_nativeObj);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1diag__J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1diag__J
   (JNIEnv* env, jclass, jlong d_nativeObj)
 {
     static const char method_name[] = "Mat::n_1diag__J()";
@@ -1039,10 +1039,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1diag__J
 //  double Mat::dot(Mat m)
 //
 
-JNIEXPORT jdouble JNICALL Java_org_opencv_core_Mat_n_1dot
+JNIEXPORT jdouble JNICALL Java_kz_opencv_core_Mat_n_1dot
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT jdouble JNICALL Java_org_opencv_core_Mat_n_1dot
+JNIEXPORT jdouble JNICALL Java_kz_opencv_core_Mat_n_1dot
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1dot()";
@@ -1066,10 +1066,10 @@ JNIEXPORT jdouble JNICALL Java_org_opencv_core_Mat_n_1dot
 //  size_t Mat::elemSize()
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1elemSize
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1elemSize
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1elemSize
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1elemSize
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1elemSize()";
@@ -1092,10 +1092,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1elemSize
 //  size_t Mat::elemSize1()
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1elemSize1
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1elemSize1
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1elemSize1
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1elemSize1
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1elemSize1()";
@@ -1118,10 +1118,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1elemSize1
 //  bool Mat::empty()
 //
 
-JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1empty
+JNIEXPORT jboolean JNICALL Java_kz_opencv_core_Mat_n_1empty
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1empty
+JNIEXPORT jboolean JNICALL Java_kz_opencv_core_Mat_n_1empty
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1empty()";
@@ -1144,10 +1144,10 @@ JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1empty
 // static Mat Mat::eye(int rows, int cols, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1eye__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1eye__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1eye__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1eye__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type)
 {
     static const char method_name[] = "Mat::n_1eye__III()";
@@ -1170,10 +1170,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1eye__III
 // static Mat Mat::eye(Size size, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1eye__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1eye__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1eye__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1eye__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type)
 {
     static const char method_name[] = "Mat::n_1eye__DDI()";
@@ -1197,10 +1197,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1eye__DDI
 //  Mat Mat::inv(int method = DECOMP_LU)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1inv__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1inv__JI
   (JNIEnv* env, jclass, jlong self, jint method);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1inv__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1inv__JI
   (JNIEnv* env, jclass, jlong self, jint method)
 {
     static const char method_name[] = "Mat::n_1inv__JI()";
@@ -1219,10 +1219,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1inv__JI
 }
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1inv__J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1inv__J
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1inv__J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1inv__J
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1inv__J()";
@@ -1246,10 +1246,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1inv__J
 //  bool Mat::isContinuous()
 //
 
-JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1isContinuous
+JNIEXPORT jboolean JNICALL Java_kz_opencv_core_Mat_n_1isContinuous
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1isContinuous
+JNIEXPORT jboolean JNICALL Java_kz_opencv_core_Mat_n_1isContinuous
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1isContinuous()";
@@ -1272,10 +1272,10 @@ JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1isContinuous
 //  bool Mat::isSubmatrix()
 //
 
-JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1isSubmatrix
+JNIEXPORT jboolean JNICALL Java_kz_opencv_core_Mat_n_1isSubmatrix
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1isSubmatrix
+JNIEXPORT jboolean JNICALL Java_kz_opencv_core_Mat_n_1isSubmatrix
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1isSubmatrix()";
@@ -1298,10 +1298,10 @@ JNIEXPORT jboolean JNICALL Java_org_opencv_core_Mat_n_1isSubmatrix
 //  void Mat::locateROI(Size wholeSize, Point ofs)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_locateROI_10
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_locateROI_10
   (JNIEnv* env, jclass, jlong self, jdoubleArray wholeSize_out, jdoubleArray ofs_out);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_locateROI_10
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_locateROI_10
   (JNIEnv* env, jclass, jlong self, jdoubleArray wholeSize_out, jdoubleArray ofs_out)
 {
     static const char method_name[] = "core::locateROI_10()";
@@ -1325,10 +1325,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_locateROI_10
 //  Mat Mat::mul(Mat m, double scale = 1)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1mul__JJD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1mul__JJD
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jdouble scale);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1mul__JJD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1mul__JJD
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj, jdouble scale)
 {
     static const char method_name[] = "Mat::n_1mul__JJD()";
@@ -1349,10 +1349,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1mul__JJD
 
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1mul__JJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1mul__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1mul__JJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1mul__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1mul__JJ()";
@@ -1376,10 +1376,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1mul__JJ
 // Mat Mat Mat::matMul(Mat m)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1matMul__JJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1matMul__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1matMul__JJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1matMul__JJ
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1matMul__JJ()";
@@ -1403,10 +1403,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1matMul__JJ
 // static Mat Mat::ones(int rows, int cols, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1ones__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1ones__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type)
 {
     static const char method_name[] = "Mat::n_1ones__III()";
@@ -1429,10 +1429,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__III
 // static Mat Mat::ones(Size size, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1ones__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1ones__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type)
 {
     static const char method_name[] = "Mat::n_1ones__DDI()";
@@ -1456,10 +1456,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__DDI
 // static Mat Mat::ones(int[] sizes, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__I_3II
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1ones__I_3II
   (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__I_3II
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1ones__I_3II
   (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type)
 {
     static const char method_name[] = "Mat::n_1ones__I_3II()";
@@ -1483,10 +1483,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1ones__I_3II
 //  void Mat::push_back(Mat m)
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1push_1back
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1push_1back
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1push_1back
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1push_1back
   (JNIEnv* env, jclass, jlong self, jlong m_nativeObj)
 {
     static const char method_name[] = "Mat::n_1push_1back()";
@@ -1507,10 +1507,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1push_1back
 //  void Mat::release()
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1release
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1release
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1release
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1release
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1release()";
@@ -1531,10 +1531,10 @@ JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1release
 //  Mat Mat::reshape(int cn, int rows = 0)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape__JII
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1reshape__JII
   (JNIEnv* env, jclass, jlong self, jint cn, jint rows);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape__JII
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1reshape__JII
   (JNIEnv* env, jclass, jlong self, jint cn, jint rows)
 {
     static const char method_name[] = "Mat::n_1reshape__JII()";
@@ -1554,10 +1554,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape__JII
 
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1reshape__JI
   (JNIEnv* env, jclass, jlong self, jint cn);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1reshape__JI
   (JNIEnv* env, jclass, jlong self, jint cn)
 {
     static const char method_name[] = "Mat::n_1reshape__JI()";
@@ -1579,10 +1579,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape__JI
 //  Mat Mat::reshape(int cn, int[] newshape)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape_11
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1reshape_11
   (JNIEnv* env, jclass, jlong self, jint cn, jint newndims, jintArray newshape);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape_11
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1reshape_11
   (JNIEnv* env, jclass, jlong self, jint cn, jint newndims, jintArray newshape)
 {
     static const char method_name[] = "Mat::n_1reshape_11";
@@ -1605,10 +1605,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1reshape_11
 //  Mat Mat::row(int y)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1row
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1row
   (JNIEnv* env, jclass, jlong self, jint y);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1row
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1row
   (JNIEnv* env, jclass, jlong self, jint y)
 {
     static const char method_name[] = "Mat::n_1row()";
@@ -1632,10 +1632,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1row
 //  Mat Mat::rowRange(int startrow, int endrow)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1rowRange
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1rowRange
   (JNIEnv* env, jclass, jlong self, jint startrow, jint endrow);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1rowRange
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1rowRange
   (JNIEnv* env, jclass, jlong self, jint startrow, jint endrow)
 {
     static const char method_name[] = "Mat::n_1rowRange()";
@@ -1659,10 +1659,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1rowRange
 //  int Mat::rows()
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1rows
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1rows
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1rows
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1rows
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1rows()";
@@ -1685,10 +1685,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1rows
 //  Mat Mat::operator =(Scalar s)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JDDDD
   (JNIEnv* env, jclass, jlong self, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JDDDD
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JDDDD
   (JNIEnv* env, jclass, jlong self, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3)
 {
     static const char method_name[] = "Mat::n_1setTo__JDDDD()";
@@ -1713,10 +1713,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JDDDD
 //  Mat Mat::setTo(Scalar value, Mat mask = Mat())
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JDDDDJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JDDDDJ
   (JNIEnv* env, jclass, jlong self, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3, jlong mask_nativeObj);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JDDDDJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JDDDDJ
   (JNIEnv* env, jclass, jlong self, jdouble s_val0, jdouble s_val1, jdouble s_val2, jdouble s_val3, jlong mask_nativeObj)
 {
     static const char method_name[] = "Mat::n_1setTo__JDDDDJ()";
@@ -1742,10 +1742,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JDDDDJ
 //  Mat Mat::setTo(Mat value, Mat mask = Mat())
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JJJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JJJ
   (JNIEnv* env, jclass, jlong self, jlong value_nativeObj, jlong mask_nativeObj);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JJJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JJJ
   (JNIEnv* env, jclass, jlong self, jlong value_nativeObj, jlong mask_nativeObj)
 {
     static const char method_name[] = "Mat::n_1setTo__JJJ()";
@@ -1767,10 +1767,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JJJ
 
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JJ
   (JNIEnv* env, jclass, jlong self, jlong value_nativeObj);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JJ
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1setTo__JJ
   (JNIEnv* env, jclass, jlong self, jlong value_nativeObj)
 {
     static const char method_name[] = "Mat::n_1setTo__JJ()";
@@ -1795,10 +1795,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1setTo__JJ
 //  Size Mat::size()
 //
 
-JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_n_1size
+JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Mat_n_1size
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_n_1size
+JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Mat_n_1size
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1size()";
@@ -1825,10 +1825,10 @@ JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_n_1size
 //  size_t Mat::step1(int i = 0)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1step1__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1step1__JI
   (JNIEnv* env, jclass, jlong self, jint i);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1step1__JI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1step1__JI
   (JNIEnv* env, jclass, jlong self, jint i)
 {
     static const char method_name[] = "Mat::n_1step1__JI()";
@@ -1847,10 +1847,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1step1__JI
 
 
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1step1__J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1step1__J
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1step1__J
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1step1__J
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1step1__J()";
@@ -1871,10 +1871,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1step1__J
 //  Mat Mat::operator()(Range rowRange, Range colRange)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat_1rr
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1submat_1rr
   (JNIEnv* env, jclass, jlong self, jint rowRange_start, jint rowRange_end, jint colRange_start, jint colRange_end);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat_1rr
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1submat_1rr
   (JNIEnv* env, jclass, jlong self, jint rowRange_start, jint rowRange_end, jint colRange_start, jint colRange_end)
 {
     static const char method_name[] = "Mat::n_1submat_1rr()";
@@ -1898,10 +1898,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat_1rr
 //  Mat Mat::operator()(Range[] ranges)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat_1ranges
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1submat_1ranges
 (JNIEnv* env, jclass, jlong self, jobjectArray rangesArray);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat_1ranges
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1submat_1ranges
 (JNIEnv* env, jclass, jlong self, jobjectArray rangesArray)
 {
     static const char method_name[] = "Mat::n_1submat_1ranges()";
@@ -1933,10 +1933,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat_1ranges
 //  Mat Mat::operator()(Rect roi)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1submat
   (JNIEnv* env, jclass, jlong self, jint roi_x, jint roi_y, jint roi_width, jint roi_height);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1submat
   (JNIEnv* env, jclass, jlong self, jint roi_x, jint roi_y, jint roi_width, jint roi_height)
 {
     static const char method_name[] = "Mat::n_1submat()";
@@ -1961,10 +1961,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1submat
 //  Mat Mat::t()
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1t
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1t
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1t
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1t
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1t()";
@@ -1988,10 +1988,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1t
 //  size_t Mat::total()
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1total
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1total
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1total
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1total
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1total()";
@@ -2014,10 +2014,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1total
 //  int Mat::type()
 //
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1type
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1type
   (JNIEnv* env, jclass, jlong self);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1type
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_n_1type
   (JNIEnv* env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::n_1type()";
@@ -2040,10 +2040,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_n_1type
 // static Mat Mat::zeros(int rows, int cols, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1zeros__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__III
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1zeros__III
   (JNIEnv* env, jclass, jint rows, jint cols, jint type)
 {
     static const char method_name[] = "Mat::n_1zeros__III()";
@@ -2066,10 +2066,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__III
 // static Mat Mat::zeros(Size size, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1zeros__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__DDI
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1zeros__DDI
   (JNIEnv* env, jclass, jdouble size_width, jdouble size_height, jint type)
 {
     static const char method_name[] = "Mat::n_1zeros__DDI()";
@@ -2093,10 +2093,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__DDI
 // static Mat Mat::zeros(int[] sizes, int type)
 //
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__I_3II
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1zeros__I_3II
 (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type);
 
-JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__I_3II
+JNIEXPORT jlong JNICALL Java_kz_opencv_core_Mat_n_1zeros__I_3II
 (JNIEnv* env, jclass, jint ndims, jintArray sizesArray, jint type)
 {
     static const char method_name[] = "Mat::n_1zeros__I_3II()";
@@ -2121,10 +2121,10 @@ JNIEXPORT jlong JNICALL Java_org_opencv_core_Mat_n_1zeros__I_3II
 //  static void Mat::n_delete( __int64 self )
 //
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1delete
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1delete
   (JNIEnv*, jclass, jlong self);
 
-JNIEXPORT void JNICALL Java_org_opencv_core_Mat_n_1delete
+JNIEXPORT void JNICALL Java_kz_opencv_core_Mat_n_1delete
   (JNIEnv*, jclass, jlong self)
 {
     delete (Mat*) self;
@@ -2282,91 +2282,91 @@ template<class ARRAY> static jint java_mat_put_idx(JNIEnv* env, jlong self, jint
 
 extern "C" {
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutB
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutB
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jbyteArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutB
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutB
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jbyteArray vals)
 {
   return java_mat_put(env, self, row, col, count, 0, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutBIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutBIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jbyteArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutBIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutBIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jbyteArray vals)
 {
     return java_mat_put_idx(env, self, idxArray, count, 0, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutBwOffset
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutBwOffset
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jint offset, jbyteArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutBwOffset
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutBwOffset
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jint offset, jbyteArray vals)
 {
   return java_mat_put(env, self, row, col, count, offset, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutBwIdxOffset
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutBwIdxOffset
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jint offset, jbyteArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutBwIdxOffset
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutBwIdxOffset
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jint offset, jbyteArray vals)
 {
     return java_mat_put_idx(env, self, idxArray, count, offset, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutS
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutS
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jshortArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutS
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutS
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jshortArray vals)
 {
   return java_mat_put(env, self, row, col, count, 0, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutSIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutSIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jshortArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutSIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutSIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jshortArray vals)
 {
     return java_mat_put_idx(env, self, idxArray, count, 0, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutI
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jintArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutI
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jintArray vals)
 {
   return java_mat_put(env, self, row, col, count, 0, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutIIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutIIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jintArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutIIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutIIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jintArray vals)
 {
     return java_mat_put_idx(env, self, idxArray, count, 0, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutF
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutF
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jfloatArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutF
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutF
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jfloatArray vals)
 {
   return java_mat_put(env, self, row, col, count, 0, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutFIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutFIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jfloatArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutFIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutFIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jfloatArray vals)
 {
     return java_mat_put_idx(env, self, idxArray, count, 0, vals);
@@ -2375,10 +2375,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutFIdx
 // unlike other nPut()-s this one (with double[]) should convert input values to correct type
 #define PUT_ITEM(T, R, C) { T*dst = (T*)me->ptr(R, C); for(int ch=0; ch<me->channels() && count>0; count--,ch++,src++,dst++) *dst = cv::saturate_cast<T>(*src); }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutD
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutD
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jdoubleArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutD
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutD
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jdoubleArray vals)
 {
     static const char* method_name = JavaOpenCVTrait<jdoubleArray>::put;
@@ -2435,10 +2435,10 @@ JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutD
 // unlike other nPut()-s this one (with double[]) should convert input values to correct type
 #define PUT_ITEM_IDX(T, I) { T*dst = (T*)me->ptr(I); for(int ch=0; ch<me->channels() && count>0; count--,ch++,src++,dst++) *dst = cv::saturate_cast<T>(*src); }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutDIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutDIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jdoubleArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nPutDIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nPutDIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jdoubleArray vals)
 {
     static const char* method_name = JavaOpenCVTrait<jdoubleArray>::put;
@@ -2545,100 +2545,100 @@ template<class ARRAY> static jint java_mat_get_idx(JNIEnv* env, jlong self, jint
 
 extern "C" {
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetB
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetB
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jbyteArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetB
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetB
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jbyteArray vals)
 {
   return java_mat_get(env, self, row, col, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetBIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetBIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jbyteArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetBIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetBIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jbyteArray vals)
 {
     return java_mat_get_idx(env, self, idxArray, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetS
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetS
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jshortArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetS
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetS
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jshortArray vals)
 {
   return java_mat_get(env, self, row, col, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetSIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetSIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jshortArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetSIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetSIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jshortArray vals)
 {
     return java_mat_get_idx(env, self, idxArray, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetI
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jintArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetI
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetI
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jintArray vals)
 {
   return java_mat_get(env, self, row, col, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetIIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetIIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jintArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetIIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetIIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jintArray vals)
 {
     return java_mat_get_idx(env, self, idxArray, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetF
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetF
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jfloatArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetF
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetF
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jfloatArray vals)
 {
   return java_mat_get(env, self, row, col, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetFIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetFIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jfloatArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetFIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetFIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jfloatArray vals)
 {
     return java_mat_get_idx(env, self, idxArray, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetD
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetD
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jdoubleArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetD
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetD
     (JNIEnv* env, jclass, jlong self, jint row, jint col, jint count, jdoubleArray vals)
 {
   return java_mat_get(env, self, row, col, count, vals);
 }
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetDIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetDIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jdoubleArray vals);
 
-JNIEXPORT jint JNICALL Java_org_opencv_core_Mat_nGetDIdx
+JNIEXPORT jint JNICALL Java_kz_opencv_core_Mat_nGetDIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray, jint count, jdoubleArray vals)
 {
     return java_mat_get_idx(env, self, idxArray, count, vals);
 }
 
-JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_nGet
+JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Mat_nGet
     (JNIEnv* env, jclass, jlong self, jint row, jint col);
 
-JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_nGet
+JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Mat_nGet
     (JNIEnv* env, jclass, jlong self, jint row, jint col)
 {
     static const char method_name[] = "Mat::nGet()";
@@ -2673,10 +2673,10 @@ JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_nGet
     return 0;
 }
 
-JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_nGetIdx
+JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Mat_nGetIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray);
 
-JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_nGetIdx
+JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Mat_nGetIdx
     (JNIEnv* env, jclass, jlong self, jintArray idxArray)
 {
     static const char method_name[] = "Mat::nGetIdx()";
@@ -2714,10 +2714,10 @@ JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Mat_nGetIdx
     return 0;
 }
 
-JNIEXPORT jstring JNICALL Java_org_opencv_core_Mat_nDump
+JNIEXPORT jstring JNICALL Java_kz_opencv_core_Mat_nDump
   (JNIEnv *env, jclass, jlong self);
 
-JNIEXPORT jstring JNICALL Java_org_opencv_core_Mat_nDump
+JNIEXPORT jstring JNICALL Java_kz_opencv_core_Mat_nDump
   (JNIEnv *env, jclass, jlong self)
 {
     static const char method_name[] = "Mat::nDump()";

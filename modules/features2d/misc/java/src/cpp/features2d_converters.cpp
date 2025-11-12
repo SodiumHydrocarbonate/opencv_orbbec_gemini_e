@@ -1,4 +1,4 @@
-#define LOG_TAG "org.opencv.utils.Converters"
+#define LOG_TAG "kz.opencv.utils.Converters"
 #include "common.h"
 #include "features2d_converters.hpp"
 

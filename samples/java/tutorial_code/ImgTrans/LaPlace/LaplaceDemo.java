@@ -3,10 +3,10 @@
  * @brief Sample code showing how to detect edges using the Laplace operator
  */
 
-import org.opencv.core.*;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.*;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
 
 class LaplaceDemoRun {
 

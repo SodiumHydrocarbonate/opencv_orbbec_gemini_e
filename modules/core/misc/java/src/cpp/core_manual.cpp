@@ -1,4 +1,4 @@
-#define LOG_TAG "org.opencv.core.Core"
+#define LOG_TAG "kz.opencv.core.Core"
 #include "common.h"
 #include "core_manual.hpp"
 #include "opencv2/core/utility.hpp"

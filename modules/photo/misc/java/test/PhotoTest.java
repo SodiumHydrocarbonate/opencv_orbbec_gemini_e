@@ -1,11 +1,11 @@
-package org.opencv.test.photo;
+package kz.opencv.test.photo;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Point;
-import org.opencv.photo.Photo;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Point;
+import kz.opencv.photo.Photo;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.imgproc.Imgproc;
 
 public class PhotoTest extends OpenCVTestCase {
 

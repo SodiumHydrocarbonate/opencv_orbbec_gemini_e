@@ -1,6 +1,6 @@
-package org.opencv.core;
+package kz.opencv.core;
 
-import org.opencv.core.Point;
+import kz.opencv.core.Point;
 
 //javadoc: KeyPoint
 public class KeyPoint {

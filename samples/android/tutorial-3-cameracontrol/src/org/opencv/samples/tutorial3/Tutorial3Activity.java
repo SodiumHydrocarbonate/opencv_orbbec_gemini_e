@@ -1,4 +1,4 @@
-package org.opencv.samples.tutorial3;
+package kz.opencv.samples.tutorial3;
 
 import java.text.SimpleDateFormat;
 import java.util.Collections;
@@ -6,12 +6,12 @@ import java.util.Date;
 import java.util.List;
 import java.util.ListIterator;
 
-import org.opencv.android.CameraActivity;
-import org.opencv.android.CameraBridgeViewBase;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
-import org.opencv.android.OpenCVLoader;
-import org.opencv.core.Mat;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
+import kz.opencv.android.CameraActivity;
+import kz.opencv.android.CameraBridgeViewBase;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
+import kz.opencv.android.OpenCVLoader;
+import kz.opencv.core.Mat;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
 
 import android.Manifest;
 import android.annotation.SuppressLint;

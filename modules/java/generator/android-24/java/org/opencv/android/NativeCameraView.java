@@ -1,14 +1,14 @@
-package org.opencv.android;
+package kz.opencv.android;
 
-import org.opencv.core.Mat;
-import org.opencv.core.Size;
-import org.opencv.core.MatOfInt;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Size;
+import kz.opencv.core.MatOfInt;
 
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.imgproc.Imgproc;
 
-import org.opencv.videoio.Videoio;
-import org.opencv.videoio.VideoCapture;
-import org.opencv.videoio.VideoWriter;
+import kz.opencv.videoio.Videoio;
+import kz.opencv.videoio.VideoCapture;
+import kz.opencv.videoio.VideoWriter;
 
 import android.content.Context;
 import android.hardware.Camera;

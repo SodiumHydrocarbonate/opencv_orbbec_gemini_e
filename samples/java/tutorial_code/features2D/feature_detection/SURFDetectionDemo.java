@@ -1,10 +1,10 @@
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfKeyPoint;
-import org.opencv.features2d.Features2d;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.xfeatures2d.SURF;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfKeyPoint;
+import kz.opencv.features2d.Features2d;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.xfeatures2d.SURF;
 
 class SURFDetection {
     public void run(String[] args) {

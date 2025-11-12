@@ -45,7 +45,7 @@ enum class StereoOutputFormat {
  */
 namespace calib3d {
 
-G_TYPED_KERNEL(GStereo, <GMat(GMat, GMat, const StereoOutputFormat)>, "org.opencv.stereo") {
+G_TYPED_KERNEL(GStereo, <GMat(GMat, GMat, const StereoOutputFormat)>, "kz.opencv.stereo") {
     static GMatDesc outMeta(const GMatDesc &left, const GMatDesc &right, const StereoOutputFormat of) {
         GAPI_Assert(left.chan == 1);
         GAPI_Assert(left.depth == CV_8U);

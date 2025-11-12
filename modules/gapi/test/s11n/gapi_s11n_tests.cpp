@@ -96,31 +96,31 @@ namespace cv {
 namespace detail {
 template<> struct CompileArgTag<EmptyCustomType> {
     static const char* tag() {
-        return "org.opencv.test.empty_custom_type";
+        return "kz.opencv.test.empty_custom_type";
     }
 };
 
 template<> struct CompileArgTag<SimpleCustomType> {
     static const char* tag() {
-        return "org.opencv.test.simple_custom_type";
+        return "kz.opencv.test.simple_custom_type";
     }
 };
 
 template<> struct CompileArgTag<SimpleCustomType2> {
     static const char* tag() {
-        return "org.opencv.test.simple_custom_type_2";
+        return "kz.opencv.test.simple_custom_type_2";
     }
 };
 
 template<> struct CompileArgTag<MyCustomType> {
     static const char* tag() {
-        return "org.opencv.test.my_custom_type";
+        return "kz.opencv.test.my_custom_type";
     }
 };
 
 template<> struct CompileArgTag<MyCustomTypeNoS11N> {
     static const char* tag() {
-        return "org.opencv.test.my_custom_type_no_s11n";
+        return "kz.opencv.test.my_custom_type_no_s11n";
     }
 };
 } // namespace detail

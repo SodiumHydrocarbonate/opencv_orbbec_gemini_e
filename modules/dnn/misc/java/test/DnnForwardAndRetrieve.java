@@ -1,15 +1,15 @@
-package org.opencv.test.dnn;
+package kz.opencv.test.dnn;
 
 import java.util.ArrayList;
 import java.util.List;
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfByte;
-import org.opencv.core.Range;
-import org.opencv.dnn.Dnn;
-import org.opencv.dnn.Net;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfByte;
+import kz.opencv.core.Range;
+import kz.opencv.dnn.Dnn;
+import kz.opencv.dnn.Net;
+import kz.opencv.test.OpenCVTestCase;
 
 public class DnnForwardAndRetrieve extends OpenCVTestCase {
 

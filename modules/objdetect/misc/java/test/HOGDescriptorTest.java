@@ -1,7 +1,7 @@
-package org.opencv.test.objdetect;
+package kz.opencv.test.objdetect;
 
-import org.opencv.objdetect.HOGDescriptor;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.objdetect.HOGDescriptor;
+import kz.opencv.test.OpenCVTestCase;
 
 public class HOGDescriptorTest extends OpenCVTestCase {
 

@@ -57,95 +57,95 @@ namespace imgproc {
     using GMat3 = std::tuple<GMat,GMat,GMat>; // FIXME: how to avoid this?
     using GFindContoursOutput = std::tuple<GArray<GArray<Point>>,GArray<Vec4i>>;
 
-    G_TYPED_KERNEL(GFilter2D, <GMat(GMat,int,Mat,Point,Scalar,int,Scalar)>, "org.opencv.imgproc.filters.filter2D") {
+    G_TYPED_KERNEL(GFilter2D, <GMat(GMat,int,Mat,Point,Scalar,int,Scalar)>, "kz.opencv.imgproc.filters.filter2D") {
         static GMatDesc outMeta(GMatDesc in, int ddepth, Mat, Point, Scalar, int, Scalar) {
             return in.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GSepFilter, <GMat(GMat,int,Mat,Mat,Point,Scalar,int,Scalar)>, "org.opencv.imgproc.filters.sepfilter") {
+    G_TYPED_KERNEL(GSepFilter, <GMat(GMat,int,Mat,Mat,Point,Scalar,int,Scalar)>, "kz.opencv.imgproc.filters.sepfilter") {
         static GMatDesc outMeta(GMatDesc in, int ddepth, Mat, Mat, Point, Scalar, int, Scalar) {
             return in.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GBoxFilter, <GMat(GMat,int,Size,Point,bool,int,Scalar)>, "org.opencv.imgproc.filters.boxfilter") {
+    G_TYPED_KERNEL(GBoxFilter, <GMat(GMat,int,Size,Point,bool,int,Scalar)>, "kz.opencv.imgproc.filters.boxfilter") {
         static GMatDesc outMeta(GMatDesc in, int ddepth, Size, Point, bool, int, Scalar) {
             return in.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GBlur, <GMat(GMat,Size,Point,int,Scalar)>, "org.opencv.imgproc.filters.blur") {
+    G_TYPED_KERNEL(GBlur, <GMat(GMat,Size,Point,int,Scalar)>, "kz.opencv.imgproc.filters.blur") {
         static GMatDesc outMeta(GMatDesc in, Size, Point, int, Scalar) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GGaussBlur, <GMat(GMat,Size,double,double,int,Scalar)>, "org.opencv.imgproc.filters.gaussianBlur") {
+    G_TYPED_KERNEL(GGaussBlur, <GMat(GMat,Size,double,double,int,Scalar)>, "kz.opencv.imgproc.filters.gaussianBlur") {
         static GMatDesc outMeta(GMatDesc in, Size, double, double, int, Scalar) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GMedianBlur, <GMat(GMat,int)>, "org.opencv.imgproc.filters.medianBlur") {
+    G_TYPED_KERNEL(GMedianBlur, <GMat(GMat,int)>, "kz.opencv.imgproc.filters.medianBlur") {
         static GMatDesc outMeta(GMatDesc in, int) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GErode, <GMat(GMat,Mat,Point,int,int,Scalar)>, "org.opencv.imgproc.filters.erode") {
+    G_TYPED_KERNEL(GErode, <GMat(GMat,Mat,Point,int,int,Scalar)>, "kz.opencv.imgproc.filters.erode") {
         static GMatDesc outMeta(GMatDesc in, Mat, Point, int, int, Scalar) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GDilate, <GMat(GMat,Mat,Point,int,int,Scalar)>, "org.opencv.imgproc.filters.dilate") {
+    G_TYPED_KERNEL(GDilate, <GMat(GMat,Mat,Point,int,int,Scalar)>, "kz.opencv.imgproc.filters.dilate") {
         static GMatDesc outMeta(GMatDesc in, Mat, Point, int, int, Scalar) {
             return in;
         }
     };
 
     G_TYPED_KERNEL(GMorphologyEx, <GMat(GMat,MorphTypes,Mat,Point,int,BorderTypes,Scalar)>,
-                   "org.opencv.imgproc.filters.morphologyEx") {
+                   "kz.opencv.imgproc.filters.morphologyEx") {
         static GMatDesc outMeta(const GMatDesc &in, MorphTypes, Mat, Point, int,
                                 BorderTypes, Scalar) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GSobel, <GMat(GMat,int,int,int,int,double,double,int,Scalar)>, "org.opencv.imgproc.filters.sobel") {
+    G_TYPED_KERNEL(GSobel, <GMat(GMat,int,int,int,int,double,double,int,Scalar)>, "kz.opencv.imgproc.filters.sobel") {
         static GMatDesc outMeta(GMatDesc in, int ddepth, int, int, int, double, double, int, Scalar) {
             return in.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL_M(GSobelXY, <GMat2(GMat,int,int,int,double,double,int,Scalar)>, "org.opencv.imgproc.filters.sobelxy") {
+    G_TYPED_KERNEL_M(GSobelXY, <GMat2(GMat,int,int,int,double,double,int,Scalar)>, "kz.opencv.imgproc.filters.sobelxy") {
         static std::tuple<GMatDesc, GMatDesc> outMeta(GMatDesc in, int ddepth, int, int, double, double, int, Scalar) {
             return std::make_tuple(in.withDepth(ddepth), in.withDepth(ddepth));
         }
     };
 
     G_TYPED_KERNEL(GLaplacian, <GMat(GMat,int, int, double, double, int)>,
-                   "org.opencv.imgproc.filters.laplacian") {
+                   "kz.opencv.imgproc.filters.laplacian") {
         static GMatDesc outMeta(GMatDesc in, int ddepth, int, double, double, int) {
             return in.withDepth(ddepth);
         }
     };
 
     G_TYPED_KERNEL(GBilateralFilter, <GMat(GMat,int, double, double, int)>,
-                   "org.opencv.imgproc.filters.bilateralfilter") {
+                   "kz.opencv.imgproc.filters.bilateralfilter") {
         static GMatDesc outMeta(GMatDesc in, int, double, double, int) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GEqHist, <GMat(GMat)>, "org.opencv.imgproc.equalizeHist") {
+    G_TYPED_KERNEL(GEqHist, <GMat(GMat)>, "kz.opencv.imgproc.equalizeHist") {
         static GMatDesc outMeta(GMatDesc in) {
             return in.withType(CV_8U, 1);
         }
     };
 
-    G_TYPED_KERNEL(GCanny, <GMat(GMat,double,double,int,bool)>, "org.opencv.imgproc.feature.canny") {
+    G_TYPED_KERNEL(GCanny, <GMat(GMat,double,double,int,bool)>, "kz.opencv.imgproc.feature.canny") {
         static GMatDesc outMeta(GMatDesc in, double, double, int, bool) {
             return in.withType(CV_8U, 1);
         }
@@ -153,7 +153,7 @@ namespace imgproc {
 
     G_TYPED_KERNEL(GGoodFeatures,
                    <cv::GArray<cv::Point2f>(GMat,int,double,double,Mat,int,bool,double)>,
-                   "org.opencv.imgproc.feature.goodFeaturesToTrack") {
+                   "kz.opencv.imgproc.feature.goodFeaturesToTrack") {
         static GArrayDesc outMeta(GMatDesc, int, double, double, const Mat&, int, bool, double) {
             return empty_array_desc();
         }
@@ -162,7 +162,7 @@ namespace imgproc {
     using RetrMode = RetrievalModes;
     using ContMethod = ContourApproximationModes;
     G_TYPED_KERNEL(GFindContours, <GArray<GArray<Point>>(GMat,RetrMode,ContMethod,GOpaque<Point>)>,
-                   "org.opencv.imgproc.shape.findContours")
+                   "kz.opencv.imgproc.shape.findContours")
     {
         static GArrayDesc outMeta(GMatDesc in, RetrMode mode, ContMethod, GOpaqueDesc)
         {
@@ -173,7 +173,7 @@ namespace imgproc {
 
     // FIXME oc: make default value offset = Point()
     G_TYPED_KERNEL(GFindContoursNoOffset, <GArray<GArray<Point>>(GMat,RetrMode,ContMethod)>,
-                   "org.opencv.imgproc.shape.findContoursNoOffset")
+                   "kz.opencv.imgproc.shape.findContoursNoOffset")
     {
         static GArrayDesc outMeta(GMatDesc in, RetrMode mode, ContMethod)
         {
@@ -183,7 +183,7 @@ namespace imgproc {
     };
 
     G_TYPED_KERNEL(GFindContoursH,<GFindContoursOutput(GMat,RetrMode,ContMethod,GOpaque<Point>)>,
-                   "org.opencv.imgproc.shape.findContoursH")
+                   "kz.opencv.imgproc.shape.findContoursH")
     {
         static std::tuple<GArrayDesc,GArrayDesc>
         outMeta(GMatDesc in, RetrMode mode, ContMethod, GOpaqueDesc)
@@ -195,7 +195,7 @@ namespace imgproc {
 
     // FIXME oc: make default value offset = Point()
     G_TYPED_KERNEL(GFindContoursHNoOffset,<GFindContoursOutput(GMat,RetrMode,ContMethod)>,
-                   "org.opencv.imgproc.shape.findContoursHNoOffset")
+                   "kz.opencv.imgproc.shape.findContoursHNoOffset")
     {
         static std::tuple<GArrayDesc,GArrayDesc>
         outMeta(GMatDesc in, RetrMode mode, ContMethod)
@@ -206,7 +206,7 @@ namespace imgproc {
     };
 
     G_TYPED_KERNEL(GBoundingRectMat, <GOpaque<Rect>(GMat)>,
-                   "org.opencv.imgproc.shape.boundingRectMat") {
+                   "kz.opencv.imgproc.shape.boundingRectMat") {
         static GOpaqueDesc outMeta(GMatDesc in) {
             if (in.depth == CV_8U)
             {
@@ -224,21 +224,21 @@ namespace imgproc {
     };
 
     G_TYPED_KERNEL(GBoundingRectVector32S, <GOpaque<Rect>(GArray<Point2i>)>,
-                   "org.opencv.imgproc.shape.boundingRectVector32S") {
+                   "kz.opencv.imgproc.shape.boundingRectVector32S") {
         static GOpaqueDesc outMeta(GArrayDesc) {
             return empty_gopaque_desc();
         }
     };
 
     G_TYPED_KERNEL(GBoundingRectVector32F, <GOpaque<Rect>(GArray<Point2f>)>,
-                   "org.opencv.imgproc.shape.boundingRectVector32F") {
+                   "kz.opencv.imgproc.shape.boundingRectVector32F") {
         static GOpaqueDesc outMeta(GArrayDesc) {
             return empty_gopaque_desc();
         }
     };
 
     G_TYPED_KERNEL(GFitLine2DMat, <GOpaque<Vec4f>(GMat,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine2DMat") {
+                   "kz.opencv.imgproc.shape.fitLine2DMat") {
         static GOpaqueDesc outMeta(GMatDesc in,DistanceTypes,double,double,double) {
             int amount = detail::checkVector(in, 2u);
             GAPI_Assert(amount != -1 &&
@@ -249,7 +249,7 @@ namespace imgproc {
 
     G_TYPED_KERNEL(GFitLine2DVector32S,
                    <GOpaque<Vec4f>(GArray<Point2i>,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine2DVector32S") {
+                   "kz.opencv.imgproc.shape.fitLine2DVector32S") {
         static GOpaqueDesc outMeta(GArrayDesc,DistanceTypes,double,double,double) {
             return empty_gopaque_desc();
         }
@@ -257,7 +257,7 @@ namespace imgproc {
 
     G_TYPED_KERNEL(GFitLine2DVector32F,
                    <GOpaque<Vec4f>(GArray<Point2f>,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine2DVector32F") {
+                   "kz.opencv.imgproc.shape.fitLine2DVector32F") {
         static GOpaqueDesc outMeta(GArrayDesc,DistanceTypes,double,double,double) {
             return empty_gopaque_desc();
         }
@@ -265,14 +265,14 @@ namespace imgproc {
 
     G_TYPED_KERNEL(GFitLine2DVector64F,
                    <GOpaque<Vec4f>(GArray<Point2d>,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine2DVector64F") {
+                   "kz.opencv.imgproc.shape.fitLine2DVector64F") {
         static GOpaqueDesc outMeta(GArrayDesc,DistanceTypes,double,double,double) {
             return empty_gopaque_desc();
         }
     };
 
     G_TYPED_KERNEL(GFitLine3DMat, <GOpaque<Vec6f>(GMat,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine3DMat") {
+                   "kz.opencv.imgproc.shape.fitLine3DMat") {
         static GOpaqueDesc outMeta(GMatDesc in,int,double,double,double) {
             int amount = detail::checkVector(in, 3u);
             GAPI_Assert(amount != -1 &&
@@ -283,7 +283,7 @@ namespace imgproc {
 
     G_TYPED_KERNEL(GFitLine3DVector32S,
                    <GOpaque<Vec6f>(GArray<Point3i>,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine3DVector32S") {
+                   "kz.opencv.imgproc.shape.fitLine3DVector32S") {
         static GOpaqueDesc outMeta(GArrayDesc,DistanceTypes,double,double,double) {
             return empty_gopaque_desc();
         }
@@ -291,7 +291,7 @@ namespace imgproc {
 
     G_TYPED_KERNEL(GFitLine3DVector32F,
                    <GOpaque<Vec6f>(GArray<Point3f>,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine3DVector32F") {
+                   "kz.opencv.imgproc.shape.fitLine3DVector32F") {
         static GOpaqueDesc outMeta(GArrayDesc,DistanceTypes,double,double,double) {
             return empty_gopaque_desc();
         }
@@ -299,31 +299,31 @@ namespace imgproc {
 
     G_TYPED_KERNEL(GFitLine3DVector64F,
                    <GOpaque<Vec6f>(GArray<Point3d>,DistanceTypes,double,double,double)>,
-                   "org.opencv.imgproc.shape.fitLine3DVector64F") {
+                   "kz.opencv.imgproc.shape.fitLine3DVector64F") {
         static GOpaqueDesc outMeta(GArrayDesc,DistanceTypes,double,double,double) {
             return empty_gopaque_desc();
         }
     };
 
-    G_TYPED_KERNEL(GBGR2RGB, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.bgr2rgb") {
+    G_TYPED_KERNEL(GBGR2RGB, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.bgr2rgb") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GRGB2YUV, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.rgb2yuv") {
+    G_TYPED_KERNEL(GRGB2YUV, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.rgb2yuv") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GYUV2RGB, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.yuv2rgb") {
+    G_TYPED_KERNEL(GYUV2RGB, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.yuv2rgb") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GBGR2I420, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.bgr2i420") {
+    G_TYPED_KERNEL(GBGR2I420, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.bgr2i420") {
         static GMatDesc outMeta(GMatDesc in) {
             GAPI_Assert(in.depth == CV_8U);
             GAPI_Assert(in.chan == 3);
@@ -332,7 +332,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GRGB2I420, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.rgb2i420") {
+    G_TYPED_KERNEL(GRGB2I420, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.rgb2i420") {
         static GMatDesc outMeta(GMatDesc in) {
             GAPI_Assert(in.depth == CV_8U);
             GAPI_Assert(in.chan == 3);
@@ -341,7 +341,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GI4202BGR, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.i4202bgr") {
+    G_TYPED_KERNEL(GI4202BGR, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.i4202bgr") {
         static GMatDesc outMeta(GMatDesc in) {
             GAPI_Assert(in.depth == CV_8U);
             GAPI_Assert(in.chan == 1);
@@ -350,7 +350,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GI4202RGB, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.i4202rgb") {
+    G_TYPED_KERNEL(GI4202RGB, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.i4202rgb") {
         static GMatDesc outMeta(GMatDesc in) {
             GAPI_Assert(in.depth == CV_8U);
             GAPI_Assert(in.chan == 1);
@@ -359,7 +359,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GNV12toRGB, <GMat(GMat, GMat)>, "org.opencv.imgproc.colorconvert.nv12torgb") {
+    G_TYPED_KERNEL(GNV12toRGB, <GMat(GMat, GMat)>, "kz.opencv.imgproc.colorconvert.nv12torgb") {
         static GMatDesc outMeta(GMatDesc in_y, GMatDesc in_uv) {
             GAPI_Assert(in_y.chan == 1);
             GAPI_Assert(in_uv.chan == 2);
@@ -372,7 +372,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GNV12toBGR, <GMat(GMat, GMat)>, "org.opencv.imgproc.colorconvert.nv12tobgr") {
+    G_TYPED_KERNEL(GNV12toBGR, <GMat(GMat, GMat)>, "kz.opencv.imgproc.colorconvert.nv12tobgr") {
         static GMatDesc outMeta(GMatDesc in_y, GMatDesc in_uv) {
             GAPI_Assert(in_y.chan == 1);
             GAPI_Assert(in_uv.chan == 2);
@@ -385,67 +385,67 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GRGB2Lab, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.rgb2lab") {
+    G_TYPED_KERNEL(GRGB2Lab, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.rgb2lab") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GBGR2LUV, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.bgr2luv") {
+    G_TYPED_KERNEL(GBGR2LUV, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.bgr2luv") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GLUV2BGR, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.luv2bgr") {
+    G_TYPED_KERNEL(GLUV2BGR, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.luv2bgr") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GYUV2BGR, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.yuv2bgr") {
+    G_TYPED_KERNEL(GYUV2BGR, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.yuv2bgr") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GBGR2YUV, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.bgr2yuv") {
+    G_TYPED_KERNEL(GBGR2YUV, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.bgr2yuv") {
         static GMatDesc outMeta(GMatDesc in) {
             return in; // type still remains CV_8UC3;
         }
     };
 
-    G_TYPED_KERNEL(GRGB2Gray, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.rgb2gray") {
+    G_TYPED_KERNEL(GRGB2Gray, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.rgb2gray") {
         static GMatDesc outMeta(GMatDesc in) {
             return in.withType(CV_8U, 1);
         }
     };
 
-    G_TYPED_KERNEL(GRGB2GrayCustom, <GMat(GMat,float,float,float)>, "org.opencv.imgproc.colorconvert.rgb2graycustom") {
+    G_TYPED_KERNEL(GRGB2GrayCustom, <GMat(GMat,float,float,float)>, "kz.opencv.imgproc.colorconvert.rgb2graycustom") {
         static GMatDesc outMeta(GMatDesc in, float, float, float) {
             return in.withType(CV_8U, 1);
         }
     };
 
-    G_TYPED_KERNEL(GBGR2Gray, <GMat(GMat)>, "org.opencv.imgproc.colorconvert.bgr2gray") {
+    G_TYPED_KERNEL(GBGR2Gray, <GMat(GMat)>, "kz.opencv.imgproc.colorconvert.bgr2gray") {
         static GMatDesc outMeta(GMatDesc in) {
             return in.withType(CV_8U, 1);
         }
     };
 
-    G_TYPED_KERNEL(GBayerGR2RGB, <cv::GMat(cv::GMat)>, "org.opencv.imgproc.colorconvert.bayergr2rgb") {
+    G_TYPED_KERNEL(GBayerGR2RGB, <cv::GMat(cv::GMat)>, "kz.opencv.imgproc.colorconvert.bayergr2rgb") {
         static cv::GMatDesc outMeta(cv::GMatDesc in) {
             return in.withType(CV_8U, 3);
         }
     };
 
-    G_TYPED_KERNEL(GRGB2HSV, <cv::GMat(cv::GMat)>, "org.opencv.imgproc.colorconvert.rgb2hsv") {
+    G_TYPED_KERNEL(GRGB2HSV, <cv::GMat(cv::GMat)>, "kz.opencv.imgproc.colorconvert.rgb2hsv") {
         static cv::GMatDesc outMeta(cv::GMatDesc in) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GRGB2YUV422, <cv::GMat(cv::GMat)>, "org.opencv.imgproc.colorconvert.rgb2yuv422") {
+    G_TYPED_KERNEL(GRGB2YUV422, <cv::GMat(cv::GMat)>, "kz.opencv.imgproc.colorconvert.rgb2yuv422") {
         static cv::GMatDesc outMeta(cv::GMatDesc in) {
             GAPI_Assert(in.depth == CV_8U);
             GAPI_Assert(in.chan == 3);
@@ -453,7 +453,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GNV12toRGBp, <GMatP(GMat,GMat)>, "org.opencv.imgproc.colorconvert.nv12torgbp") {
+    G_TYPED_KERNEL(GNV12toRGBp, <GMatP(GMat,GMat)>, "kz.opencv.imgproc.colorconvert.nv12torgbp") {
         static GMatDesc outMeta(GMatDesc inY, GMatDesc inUV) {
             GAPI_Assert(inY.depth == CV_8U);
             GAPI_Assert(inUV.depth == CV_8U);
@@ -467,7 +467,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GNV12toGray, <GMat(GMat,GMat)>, "org.opencv.imgproc.colorconvert.nv12togray") {
+    G_TYPED_KERNEL(GNV12toGray, <GMat(GMat,GMat)>, "kz.opencv.imgproc.colorconvert.nv12togray") {
         static GMatDesc outMeta(GMatDesc inY, GMatDesc inUV) {
             GAPI_Assert(inY.depth   == CV_8U);
             GAPI_Assert(inUV.depth  == CV_8U);
@@ -482,7 +482,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GNV12toBGRp, <GMatP(GMat,GMat)>, "org.opencv.imgproc.colorconvert.nv12tobgrp") {
+    G_TYPED_KERNEL(GNV12toBGRp, <GMatP(GMat,GMat)>, "kz.opencv.imgproc.colorconvert.nv12tobgrp") {
         static GMatDesc outMeta(GMatDesc inY, GMatDesc inUV) {
             GAPI_Assert(inY.depth == CV_8U);
             GAPI_Assert(inUV.depth == CV_8U);
@@ -496,7 +496,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GResize, <GMat(GMat,Size,double,double,int)>, "org.opencv.imgproc.transform.resize") {
+    G_TYPED_KERNEL(GResize, <GMat(GMat,Size,double,double,int)>, "kz.opencv.imgproc.transform.resize") {
         static GMatDesc outMeta(GMatDesc in, Size sz, double fx, double fy, int /*interp*/) {
             if (sz.width != 0 && sz.height != 0)
             {
@@ -512,7 +512,7 @@ namespace imgproc {
         }
     };
 
-    G_TYPED_KERNEL(GResizeP, <GMatP(GMatP,Size,int)>, "org.opencv.imgproc.transform.resizeP") {
+    G_TYPED_KERNEL(GResizeP, <GMatP(GMatP,Size,int)>, "kz.opencv.imgproc.transform.resizeP") {
         static GMatDesc outMeta(GMatDesc in, Size sz, int interp) {
             GAPI_Assert(in.depth == CV_8U);
             GAPI_Assert(in.chan == 3);
@@ -537,7 +537,7 @@ Output image must have the same type, size, and number of channels as the input 
 @note
  - In case of floating-point computation, rounding to nearest even is procedeed
 if hardware supports it (if not - to nearest value).
- - Function textual ID is "org.opencv.imgproc.filters.sepfilter"
+ - Function textual ID is "kz.opencv.imgproc.filters.sepfilter"
 @param src Source image.
 @param ddepth desired depth of the destination image (the following combinations of src.depth() and ddepth are supported:
 
@@ -578,7 +578,7 @@ Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref 
 Output image must have the same size and number of channels an input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.filter2D"
+ - Function textual ID is "kz.opencv.imgproc.filters.filter2D"
 
 @param src input image.
 @param ddepth desired depth of the destination image
@@ -615,7 +615,7 @@ Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1,
 Output image must have the same type, size, and number of channels as the input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.boxfilter"
+ - Function textual ID is "kz.opencv.imgproc.filters.boxfilter"
 
 @param src Source image.
 @param dtype the output image depth (-1 to set the input image data type).
@@ -644,7 +644,7 @@ Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1,
 Output image must have the same type, size, and number of channels as the input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.blur"
+ - Function textual ID is "kz.opencv.imgproc.filters.blur"
 
 @param src Source image.
 @param ksize blurring kernel size.
@@ -672,7 +672,7 @@ Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1,
 Output image must have the same type, size, and number of channels as the input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.gaussianBlur"
+ - Function textual ID is "kz.opencv.imgproc.filters.gaussianBlur"
 
 @param src input image;
 @param ksize Gaussian kernel size. ksize.width and ksize.height can differ but they both must be
@@ -698,7 +698,7 @@ Output image must have the same type, size, and number of channels as the input 
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
 The median filter uses cv::BORDER_REPLICATE internally to cope with border pixels, see cv::BorderTypes
- - Function textual ID is "org.opencv.imgproc.filters.medianBlur"
+ - Function textual ID is "kz.opencv.imgproc.filters.medianBlur"
 
 @param src input matrix (image)
 @param ksize aperture linear size; it must be odd and greater than 1, for example: 3, 5, 7 ...
@@ -718,7 +718,7 @@ Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1,
 Output image must have the same type, size, and number of channels as the input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.erode"
+ - Function textual ID is "kz.opencv.imgproc.filters.erode"
 
 @param src input image
 @param kernel structuring element used for erosion; if `element=Mat()`, a `3 x 3` rectangular
@@ -742,7 +742,7 @@ Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1,
 Output image must have the same type, size, and number of channels as the input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.erode"
+ - Function textual ID is "kz.opencv.imgproc.filters.erode"
 
 @param src input image
 @param iterations number of times erosion is applied.
@@ -765,7 +765,7 @@ Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1,
 Output image must have the same type, size, and number of channels as the input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.dilate"
+ - Function textual ID is "kz.opencv.imgproc.filters.dilate"
 
 @param src input image.
 @param kernel structuring element used for dilation; if elemenat=Mat(), a 3 x 3 rectangular
@@ -792,7 +792,7 @@ Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1,
 Output image must have the same type, size, and number of channels as the input image.
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.dilate"
+ - Function textual ID is "kz.opencv.imgproc.filters.dilate"
 
 @param src input image.
 @param iterations number of times dilation is applied.
@@ -814,7 +814,7 @@ Any of the operations can be done in-place. In case of multi-channel images, eac
 processed independently.
 
 @note
- - Function textual ID is "org.opencv.imgproc.filters.morphologyEx"
+ - Function textual ID is "kz.opencv.imgproc.filters.morphologyEx"
  - The number of iterations is the number of times erosion or dilatation operation will be
 applied. For instance, an opening operation (#MORPH_OPEN) with two iterations is equivalent to
 apply successively: erode -> erode -> dilate -> dilate
@@ -868,7 +868,7 @@ The second case corresponds to a kernel of:
 
 @note
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.sobel"
+ - Function textual ID is "kz.opencv.imgproc.filters.sobel"
 
 @param src input image.
 @param ddepth output image depth, see @ref filter_depths "combinations"; in the case of
@@ -920,7 +920,7 @@ The second case corresponds to a kernel of:
 @note
  - First returned matrix correspons to dx derivative while the second one to dy.
  - Rounding to nearest even is procedeed if hardware supports it, if not - to nearest.
- - Function textual ID is "org.opencv.imgproc.filters.sobelxy"
+ - Function textual ID is "kz.opencv.imgproc.filters.sobelxy"
 
 @param src input image.
 @param ddepth output image depth, see @ref filter_depths "combinations"; in the case of
@@ -951,7 +951,7 @@ with the following \f$3 \times 3\f$ aperture:
 
 \f[\vecthreethree {0}{1}{0}{1}{-4}{1}{0}{1}{0}\f]
 
-@note Function textual ID is "org.opencv.imgproc.filters.laplacian"
+@note Function textual ID is "kz.opencv.imgproc.filters.laplacian"
 
 @param src Source image.
 @param ddepth Desired depth of the destination image.
@@ -983,7 +983,7 @@ applications, and perhaps d=9 for offline applications that need heavy noise fil
 
 This filter does not work inplace.
 
-@note Function textual ID is "org.opencv.imgproc.filters.bilateralfilter"
+@note Function textual ID is "kz.opencv.imgproc.filters.bilateralfilter"
 
 @param src Source 8-bit or floating-point, 1-channel or 3-channel image.
 @param d Diameter of each pixel neighborhood that is used during filtering. If it is non-positive,
@@ -1012,7 +1012,7 @@ Canny algorithm. The smallest value between threshold1 and threshold2 is used fo
 largest value is used to find initial segments of strong edges. See
 <http://en.wikipedia.org/wiki/Canny_edge_detector>
 
-@note Function textual ID is "org.opencv.imgproc.feature.canny"
+@note Function textual ID is "kz.opencv.imgproc.feature.canny"
 
 @param image 8-bit input image.
 @param threshold1 first threshold for the hysteresis procedure.
@@ -1047,7 +1047,7 @@ The function can be used to initialize a point-based tracker of an object.
  - If the function is called with different values A and B of the parameter qualityLevel , and
 A \> B, the vector of returned corners with qualityLevel=A will be the prefix of the output vector
 with qualityLevel=B .
- - Function textual ID is "org.opencv.imgproc.feature.goodFeaturesToTrack"
+ - Function textual ID is "kz.opencv.imgproc.feature.goodFeaturesToTrack"
 
 @param image Input 8-bit or floating-point 32-bit, single-channel image.
 @param maxCorners Maximum number of corners to return. If there are more corners than are found,
@@ -1094,7 +1094,7 @@ The function equalizes the histogram of the input image using the following algo
 The algorithm normalizes the brightness and increases the contrast of the image.
 @note
  - The returned image is of the same size and type as input.
- - Function textual ID is "org.opencv.imgproc.equalizeHist"
+ - Function textual ID is "kz.opencv.imgproc.equalizeHist"
 
 @param src Source 8-bit single channel image.
  */
@@ -1108,7 +1108,7 @@ The function retrieves contours from the binary image using the algorithm @cite 
 The contours are a useful tool for shape analysis and object detection and recognition.
 See squares.cpp in the OpenCV sample directory.
 
-@note Function textual ID is "org.opencv.imgproc.shape.findContours"
+@note Function textual ID is "kz.opencv.imgproc.shape.findContours"
 
 @param src Input gray-scale image @ref CV_8UC1. Non-zero pixels are treated as 1's. Zero
 pixels remain 0's, so the image is treated as binary . You can use #compare, #inRange, #threshold ,
@@ -1129,7 +1129,7 @@ findContours(const GMat &src, const RetrievalModes mode, const ContourApproximat
 
 // FIXME oc: make default value offset = Point()
 /** @overload
-@note Function textual ID is "org.opencv.imgproc.shape.findContoursNoOffset"
+@note Function textual ID is "kz.opencv.imgproc.shape.findContoursNoOffset"
  */
 GAPI_EXPORTS GArray<GArray<Point>>
 findContours(const GMat &src, const RetrievalModes mode, const ContourApproximationModes method);
@@ -1141,7 +1141,7 @@ and calculates their hierarchy.
 The contours are a useful tool for shape analysis and object detection and recognition.
 See squares.cpp in the OpenCV sample directory.
 
-@note Function textual ID is "org.opencv.imgproc.shape.findContoursH"
+@note Function textual ID is "kz.opencv.imgproc.shape.findContoursH"
 
 @param src Input gray-scale image @ref CV_8UC1. Non-zero pixels are treated as 1's. Zero
 pixels remain 0's, so the image is treated as binary . You can use #compare, #inRange, #threshold ,
@@ -1169,7 +1169,7 @@ findContoursH(const GMat &src, const RetrievalModes mode, const ContourApproxima
 
 // FIXME oc: make default value offset = Point()
 /** @overload
-@note Function textual ID is "org.opencv.imgproc.shape.findContoursHNoOffset"
+@note Function textual ID is "kz.opencv.imgproc.shape.findContoursHNoOffset"
  */
 GAPI_EXPORTS std::tuple<GArray<GArray<Point>>,GArray<Vec4i>>
 findContoursH(const GMat &src, const RetrievalModes mode, const ContourApproximationModes method);
@@ -1181,7 +1181,7 @@ The function calculates and returns the minimal up-right bounding rectangle for 
 point set or non-zero pixels of gray-scale image.
 
 @note
- - Function textual ID is "org.opencv.imgproc.shape.boundingRectMat"
+ - Function textual ID is "kz.opencv.imgproc.shape.boundingRectMat"
  - In case of a 2D points' set given, Mat should be 2-dimensional, have a single row or column
 if there are 2 channels, or have 2 columns if there is a single channel. Mat should have either
 @ref CV_32S or @ref CV_32F depth
@@ -1195,7 +1195,7 @@ GAPI_EXPORTS_W GOpaque<Rect> boundingRect(const GMat& src);
 
 Calculates the up-right bounding rectangle of a point set.
 
-@note Function textual ID is "org.opencv.imgproc.shape.boundingRectVector32S"
+@note Function textual ID is "kz.opencv.imgproc.shape.boundingRectVector32S"
 
 @param src Input 2D point set, stored in std::vector<cv::Point2i>.
  */
@@ -1205,7 +1205,7 @@ GAPI_EXPORTS_W GOpaque<Rect> boundingRect(const GArray<Point2i>& src);
 
 Calculates the up-right bounding rectangle of a point set.
 
-@note Function textual ID is "org.opencv.imgproc.shape.boundingRectVector32F"
+@note Function textual ID is "kz.opencv.imgproc.shape.boundingRectVector32F"
 
 @param src Input 2D point set, stored in std::vector<cv::Point2f>.
  */
@@ -1234,7 +1234,7 @@ that iteratively fits the line using the weighted least-squares algorithm. After
 weights \f$w_i\f$ are adjusted to be inversely proportional to \f$\rho(r_i)\f$ .
 
 @note
- - Function textual ID is "org.opencv.imgproc.shape.fitLine2DMat"
+ - Function textual ID is "kz.opencv.imgproc.shape.fitLine2DMat"
  - In case of an N-dimentional points' set given, Mat should be 2-dimensional, have a single row
 or column if there are N channels, or have N columns if there is a single channel.
 
@@ -1258,7 +1258,7 @@ GAPI_EXPORTS GOpaque<Vec4f> fitLine2D(const GMat& src, const DistanceTypes distT
 
 /** @overload
 
-@note Function textual ID is "org.opencv.imgproc.shape.fitLine2DVector32S"
+@note Function textual ID is "kz.opencv.imgproc.shape.fitLine2DVector32S"
 
  */
 GAPI_EXPORTS GOpaque<Vec4f> fitLine2D(const GArray<Point2i>& src, const DistanceTypes distType,
@@ -1267,7 +1267,7 @@ GAPI_EXPORTS GOpaque<Vec4f> fitLine2D(const GArray<Point2i>& src, const Distance
 
 /** @overload
 
-@note Function textual ID is "org.opencv.imgproc.shape.fitLine2DVector32F"
+@note Function textual ID is "kz.opencv.imgproc.shape.fitLine2DVector32F"
 
  */
 GAPI_EXPORTS GOpaque<Vec4f> fitLine2D(const GArray<Point2f>& src, const DistanceTypes distType,
@@ -1276,7 +1276,7 @@ GAPI_EXPORTS GOpaque<Vec4f> fitLine2D(const GArray<Point2f>& src, const Distance
 
 /** @overload
 
-@note Function textual ID is "org.opencv.imgproc.shape.fitLine2DVector64F"
+@note Function textual ID is "kz.opencv.imgproc.shape.fitLine2DVector64F"
 
  */
 GAPI_EXPORTS GOpaque<Vec4f> fitLine2D(const GArray<Point2d>& src, const DistanceTypes distType,
@@ -1306,7 +1306,7 @@ that iteratively fits the line using the weighted least-squares algorithm. After
 weights \f$w_i\f$ are adjusted to be inversely proportional to \f$\rho(r_i)\f$ .
 
 @note
- - Function textual ID is "org.opencv.imgproc.shape.fitLine3DMat"
+ - Function textual ID is "kz.opencv.imgproc.shape.fitLine3DMat"
  - In case of an N-dimentional points' set given, Mat should be 2-dimensional, have a single row
 or column if there are N channels, or have N columns if there is a single channel.
 
@@ -1331,7 +1331,7 @@ GAPI_EXPORTS GOpaque<Vec6f> fitLine3D(const GMat& src, const DistanceTypes distT
 
 /** @overload
 
-@note Function textual ID is "org.opencv.imgproc.shape.fitLine3DVector32S"
+@note Function textual ID is "kz.opencv.imgproc.shape.fitLine3DVector32S"
 
  */
 GAPI_EXPORTS GOpaque<Vec6f> fitLine3D(const GArray<Point3i>& src, const DistanceTypes distType,
@@ -1340,7 +1340,7 @@ GAPI_EXPORTS GOpaque<Vec6f> fitLine3D(const GArray<Point3i>& src, const Distance
 
 /** @overload
 
-@note Function textual ID is "org.opencv.imgproc.shape.fitLine3DVector32F"
+@note Function textual ID is "kz.opencv.imgproc.shape.fitLine3DVector32F"
 
  */
 GAPI_EXPORTS GOpaque<Vec6f> fitLine3D(const GArray<Point3f>& src, const DistanceTypes distType,
@@ -1349,7 +1349,7 @@ GAPI_EXPORTS GOpaque<Vec6f> fitLine3D(const GArray<Point3f>& src, const Distance
 
 /** @overload
 
-@note Function textual ID is "org.opencv.imgproc.shape.fitLine3DVector64F"
+@note Function textual ID is "kz.opencv.imgproc.shape.fitLine3DVector64F"
 
  */
 GAPI_EXPORTS GOpaque<Vec6f> fitLine3D(const GArray<Point3d>& src, const DistanceTypes distType,
@@ -1367,7 +1367,7 @@ The conventional ranges for B, G, and R channel values are 0 to 255.
 
 Output image is 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.bgr2rgb"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.bgr2rgb"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa RGB2BGR
@@ -1380,7 +1380,7 @@ The conventional ranges for R, G, and B channel values are 0 to 255.
 Resulting gray color value computed as
 \f[\texttt{dst} (I)= \texttt{0.299} * \texttt{src}(I).R + \texttt{0.587} * \texttt{src}(I).G  + \texttt{0.114} * \texttt{src}(I).B \f]
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.rgb2gray"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.rgb2gray"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC1.
 @sa RGB2YUV
@@ -1391,7 +1391,7 @@ GAPI_EXPORTS_W GMat RGB2Gray(const GMat& src);
 Resulting gray color value computed as
 \f[\texttt{dst} (I)= \texttt{rY} * \texttt{src}(I).R + \texttt{gY} * \texttt{src}(I).G  + \texttt{bY} * \texttt{src}(I).B \f]
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.rgb2graycustom"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.rgb2graycustom"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC1.
 @param rY float multiplier for R channel.
@@ -1407,7 +1407,7 @@ The conventional ranges for B, G, and R channel values are 0 to 255.
 Resulting gray color value computed as
 \f[\texttt{dst} (I)= \texttt{0.114} * \texttt{src}(I).B + \texttt{0.587} * \texttt{src}(I).G  + \texttt{0.299} * \texttt{src}(I).R \f]
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.bgr2gray"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.bgr2gray"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC1.
 @sa BGR2LUV
@@ -1424,7 +1424,7 @@ transformation, an input RGB image should be normalized to the proper value rang
 results, like here, at RGB \f$\rightarrow\f$ Y\*u\*v\* transformation.
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.rgb2yuv"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.rgb2yuv"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa YUV2RGB, RGB2Lab
@@ -1440,7 +1440,7 @@ Output image must be 8-bit unsigned 1-channel image. @ref CV_8UC1.
 Width of I420 output image must be the same as width of input image.
 Height of I420 output image must be equal 3/2 from height of input image.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.bgr2i420"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.bgr2i420"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa I4202BGR
@@ -1456,7 +1456,7 @@ Output image must be 8-bit unsigned 1-channel image. @ref CV_8UC1.
 Width of I420 output image must be the same as width of input image.
 Height of I420 output image must be equal 3/2 from height of input image.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.rgb2i420"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.rgb2i420"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa I4202RGB
@@ -1472,7 +1472,7 @@ Output image must be 8-bit unsigned 3-channel image. @ref CV_8UC3.
 Width of BGR output image must be the same as width of input image.
 Height of BGR output image must be equal 2/3 from height of input image.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.i4202bgr"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.i4202bgr"
 
 @param src input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 @sa BGR2I420
@@ -1488,7 +1488,7 @@ Output image must be 8-bit unsigned 3-channel image. @ref CV_8UC3.
 Width of RGB output image must be the same as width of input image.
 Height of RGB output image must be equal 2/3 from height of input image.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.i4202rgb"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.i4202rgb"
 
 @param src input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 @sa RGB2I420
@@ -1502,7 +1502,7 @@ The conventional ranges for B, G, and R channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.bgr2luv"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.bgr2luv"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa RGB2Lab, RGB2LUV
@@ -1516,7 +1516,7 @@ The conventional ranges for B, G, and R channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.luv2bgr"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.luv2bgr"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa BGR2LUV
@@ -1530,7 +1530,7 @@ The conventional ranges for B, G, and R channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.yuv2bgr"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.yuv2bgr"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa BGR2YUV
@@ -1544,7 +1544,7 @@ The conventional ranges for B, G, and R channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.bgr2yuv"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.bgr2yuv"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 @sa YUV2BGR
@@ -1558,7 +1558,7 @@ The conventional ranges for R, G, and B channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC1.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.rgb2lab"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.rgb2lab"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC1.
 @sa RGB2YUV, RGB2LUV
@@ -1571,7 +1571,7 @@ The conventional ranges for Y, U, and V channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.yuv2rgb"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.yuv2rgb"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 
@@ -1585,7 +1585,7 @@ The conventional ranges for Y, U, and V channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.nv12torgb"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.nv12torgb"
 
 @param src_y input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 @param src_uv input image: 8-bit unsigned 2-channel image @ref CV_8UC2.
@@ -1600,7 +1600,7 @@ The conventional ranges for Y, U, and V channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 1-channel image @ref CV_8UC1.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.nv12togray"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.nv12togray"
 
 @param src_y input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 @param src_uv input image: 8-bit unsigned 2-channel image @ref CV_8UC2.
@@ -1615,7 +1615,7 @@ The conventional ranges for Y, U, and V channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.nv12tobgr"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.nv12tobgr"
 
 @param src_y input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 @param src_uv input image: 8-bit unsigned 2-channel image @ref CV_8UC2.
@@ -1630,7 +1630,7 @@ The conventional ranges for G, R, and B channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.bayergr2rgb"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.bayergr2rgb"
 
 @param src_gr input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 
@@ -1644,7 +1644,7 @@ The conventional ranges for R, G, and B channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 3-channel image @ref CV_8UC3.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.rgb2hsv"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.rgb2hsv"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 
@@ -1658,7 +1658,7 @@ The conventional ranges for R, G, and B channel values are 0 to 255.
 
 Output image must be 8-bit unsigned 2-channel image @ref CV_8UC2.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.rgb2yuv422"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.rgb2yuv422"
 
 @param src input image: 8-bit unsigned 3-channel image @ref CV_8UC3.
 
@@ -1675,7 +1675,7 @@ Planar image memory layout is three planes laying in the memory contiguously,
 so the image height should be plane_height*plane_number,
 image type is @ref CV_8UC1.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.nv12torgbp"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.nv12torgbp"
 
 @param src_y input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 @param src_uv input image: 8-bit unsigned 2-channel image @ref CV_8UC2.
@@ -1693,7 +1693,7 @@ Planar image memory layout is three planes laying in the memory contiguously,
 so the image height should be plane_height*plane_number,
 image type is @ref CV_8UC1.
 
-@note Function textual ID is "org.opencv.imgproc.colorconvert.nv12torgbp"
+@note Function textual ID is "kz.opencv.imgproc.colorconvert.nv12torgbp"
 
 @param src_y input image: 8-bit unsigned 1-channel image @ref CV_8UC1.
 @param src_uv input image: 8-bit unsigned 2-channel image @ref CV_8UC2.
@@ -1728,7 +1728,7 @@ To shrink an image, it will generally look best with cv::INTER_AREA interpolatio
 enlarge an image, it will generally look best with cv::INTER_CUBIC (slow) or cv::INTER_LINEAR
 (faster but still looks OK).
 
-@note Function textual ID is "org.opencv.imgproc.transform.resize"
+@note Function textual ID is "kz.opencv.imgproc.transform.resize"
 
 @param src input image.
 @param dsize output image size; if it equals zero, it is computed as:
@@ -1752,7 +1752,7 @@ so the image height should be plane_height*plane_number, image type is @ref CV_8
 
 Output image size will have the size dsize, the depth of output is the same as of src.
 
-@note Function textual ID is "org.opencv.imgproc.transform.resizeP"
+@note Function textual ID is "kz.opencv.imgproc.transform.resizeP"
 
 @param src input image, must be of @ref CV_8UC1 type;
 @param dsize output image size;

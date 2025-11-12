@@ -1,18 +1,18 @@
-package org.opencv.test.features2d;
+package kz.opencv.test.features2d;
 
 import java.util.Arrays;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfKeyPoint;
-import org.opencv.core.Point;
-import org.opencv.core.Scalar;
-import org.opencv.features2d.FastFeatureDetector;
-import org.opencv.core.KeyPoint;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.test.OpenCVTestRunner;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfKeyPoint;
+import kz.opencv.core.Point;
+import kz.opencv.core.Scalar;
+import kz.opencv.features2d.FastFeatureDetector;
+import kz.opencv.core.KeyPoint;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestRunner;
+import kz.opencv.imgproc.Imgproc;
 
 public class FASTFeatureDetectorTest extends OpenCVTestCase {
 

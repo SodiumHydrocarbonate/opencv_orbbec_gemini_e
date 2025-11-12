@@ -1,13 +1,13 @@
-package org.opencv.samples.tutorial2;
+package kz.opencv.samples.tutorial2;
 
-import org.opencv.android.CameraActivity;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
-import org.opencv.android.OpenCVLoader;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.android.CameraBridgeViewBase;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.android.CameraActivity;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
+import kz.opencv.android.OpenCVLoader;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.android.CameraBridgeViewBase;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
+import kz.opencv.imgproc.Imgproc;
 
 import android.os.Bundle;
 import android.util.Log;

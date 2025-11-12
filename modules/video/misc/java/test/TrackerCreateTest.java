@@ -1,23 +1,23 @@
-package org.opencv.test.video;
+package kz.opencv.test.video;
 
 import java.io.File;
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.CvException;
-import org.opencv.core.Mat;
-import org.opencv.core.Rect;
-import org.opencv.dnn.Dnn;
-import org.opencv.dnn.Net;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.CvException;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Rect;
+import kz.opencv.dnn.Dnn;
+import kz.opencv.dnn.Net;
+import kz.opencv.test.OpenCVTestCase;
 
-import org.opencv.video.Tracker;
-import org.opencv.video.TrackerGOTURN;
-import org.opencv.video.TrackerGOTURN_Params;
-import org.opencv.video.TrackerNano;
-import org.opencv.video.TrackerNano_Params;
-import org.opencv.video.TrackerVit;
-import org.opencv.video.TrackerVit_Params;
-import org.opencv.video.TrackerMIL;
+import kz.opencv.video.Tracker;
+import kz.opencv.video.TrackerGOTURN;
+import kz.opencv.video.TrackerGOTURN_Params;
+import kz.opencv.video.TrackerNano;
+import kz.opencv.video.TrackerNano_Params;
+import kz.opencv.video.TrackerVit;
+import kz.opencv.video.TrackerVit_Params;
+import kz.opencv.video.TrackerMIL;
 
 public class TrackerCreateTest extends OpenCVTestCase {
 

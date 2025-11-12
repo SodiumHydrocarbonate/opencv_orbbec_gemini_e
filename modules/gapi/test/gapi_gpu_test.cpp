@@ -73,7 +73,7 @@ namespace cv
 
     namespace gapi_test_kernels
     {
-        G_TYPED_KERNEL(TSymm7x7_test, <GMat(GMat, Mat, int)>, "org.opencv.imgproc.symm7x7_test") {
+        G_TYPED_KERNEL(TSymm7x7_test, <GMat(GMat, Mat, int)>, "kz.opencv.imgproc.symm7x7_test") {
             static GMatDesc outMeta(GMatDesc in, Mat, int) {
                 return in.withType(CV_8U, 1);
             }

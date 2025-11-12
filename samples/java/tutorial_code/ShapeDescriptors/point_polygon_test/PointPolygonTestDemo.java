@@ -1,17 +1,17 @@
 import java.util.ArrayList;
 import java.util.List;
 
-import org.opencv.core.Core;
-import org.opencv.core.Core.MinMaxLocResult;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfPoint;
-import org.opencv.core.MatOfPoint2f;
-import org.opencv.core.Point;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.Core;
+import kz.opencv.core.Core.MinMaxLocResult;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfPoint;
+import kz.opencv.core.MatOfPoint2f;
+import kz.opencv.core.Point;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgproc.Imgproc;
 
 class PointPolygonTest {
     public void run() {

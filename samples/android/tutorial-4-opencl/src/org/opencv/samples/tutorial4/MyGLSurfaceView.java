@@ -1,6 +1,6 @@
-package org.opencv.samples.tutorial4;
+package kz.opencv.samples.tutorial4;
 
-import org.opencv.android.CameraGLSurfaceView;
+import kz.opencv.android.CameraGLSurfaceView;
 
 import android.app.Activity;
 import android.content.Context;

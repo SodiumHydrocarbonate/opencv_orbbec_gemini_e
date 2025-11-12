@@ -1,14 +1,14 @@
-package org.opencv.test.android;
+package kz.opencv.test.android;
 
-import org.opencv.android.Utils;
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.Scalar;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.test.OpenCVTestRunner;
+import kz.opencv.android.Utils;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Scalar;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestRunner;
 
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;

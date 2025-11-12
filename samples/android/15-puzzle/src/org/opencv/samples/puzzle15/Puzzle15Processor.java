@@ -1,12 +1,12 @@
-package org.opencv.samples.puzzle15;
+package kz.opencv.samples.puzzle15;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.core.Point;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.core.Point;
+import kz.opencv.imgproc.Imgproc;
 
 import android.util.Log;
 

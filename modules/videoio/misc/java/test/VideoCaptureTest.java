@@ -1,4 +1,4 @@
-package org.opencv.test.videoio;
+package kz.opencv.test.videoio;
 
 import java.util.List;
 import java.io.File;
@@ -6,14 +6,14 @@ import java.io.RandomAccessFile;
 import java.io.IOException;
 import java.io.FileNotFoundException;
 
-import org.opencv.core.Mat;
-import org.opencv.core.Size;
-import org.opencv.core.MatOfInt;
-import org.opencv.videoio.Videoio;
-import org.opencv.videoio.VideoCapture;
-import org.opencv.videoio.IStreamReader;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Size;
+import kz.opencv.core.MatOfInt;
+import kz.opencv.videoio.Videoio;
+import kz.opencv.videoio.VideoCapture;
+import kz.opencv.videoio.IStreamReader;
 
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestCase;
 
 public class VideoCaptureTest extends OpenCVTestCase {
     private final static String ENV_OPENCV_TEST_DATA_PATH = "OPENCV_TEST_DATA_PATH";

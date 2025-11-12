@@ -1,4 +1,4 @@
-package org.opencv.core;
+package kz.opencv.core;
 
 //javadoc:Rect2d_
 public class Rect2d {

@@ -1,4 +1,4 @@
-import org.opencv.core.Core;
+import kz.opencv.core.Core;
 
 class opencv_version {
 

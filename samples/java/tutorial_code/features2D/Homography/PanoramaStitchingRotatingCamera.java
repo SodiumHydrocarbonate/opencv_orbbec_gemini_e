@@ -1,11 +1,11 @@
 import java.util.ArrayList;
 import java.util.List;
 
-import org.opencv.core.*;
-import org.opencv.core.Range;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.*;
+import kz.opencv.core.Range;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
 
 
 class PanoramaStitchingRotatingCameraRun {

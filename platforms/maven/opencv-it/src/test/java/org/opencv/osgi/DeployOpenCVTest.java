@@ -1,4 +1,4 @@
-package org.opencv.osgi;
+package kz.opencv.osgi;
 
 import java.io.File;
 import javax.inject.Inject;

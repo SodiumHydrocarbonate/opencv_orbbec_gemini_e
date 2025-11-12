@@ -1,7 +1,7 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.Range;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Range;
+import kz.opencv.test.OpenCVTestCase;
 
 public class RangeTest extends OpenCVTestCase {
 

@@ -1,12 +1,12 @@
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfRect;
-import org.opencv.core.Point;
-import org.opencv.core.Rect;
-import org.opencv.core.Scalar;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.objdetect.CascadeClassifier;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfRect;
+import kz.opencv.core.Point;
+import kz.opencv.core.Rect;
+import kz.opencv.core.Scalar;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.objdetect.CascadeClassifier;
 
 /*
  * Detects faces in an image, draws boxes around them, and writes the results

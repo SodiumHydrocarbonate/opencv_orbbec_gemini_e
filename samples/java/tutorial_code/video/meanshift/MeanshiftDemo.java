@@ -1,9 +1,9 @@
 import java.util.Arrays;
-import org.opencv.core.*;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.video.Video;
-import org.opencv.videoio.VideoCapture;
+import kz.opencv.core.*;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.video.Video;
+import kz.opencv.videoio.VideoCapture;
 
 
 class Meanshift {

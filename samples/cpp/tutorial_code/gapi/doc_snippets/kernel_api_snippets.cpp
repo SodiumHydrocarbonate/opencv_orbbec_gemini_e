@@ -3,7 +3,7 @@
 
 G_TYPED_KERNEL(GFilter2D,
                <cv::GMat(cv::GMat,int,cv::Mat,cv::Point,double,int,cv::Scalar)>,
-               "org.opencv.imgproc.filters.filter2D")
+               "kz.opencv.imgproc.filters.filter2D")
 {
     static cv::GMatDesc                 // outMeta's return value type
     outMeta(cv::GMatDesc    in       ,  // descriptor of input GMat
@@ -47,7 +47,7 @@ using PointArray2f = cv::GArray<cv::Point2f>;
 
 G_TYPED_KERNEL(HarrisCorners,
                <PointArray2f(cv::GMat,int,double,double,int,double)>,
-               "org.opencv.imgproc.harris_corner")
+               "kz.opencv.imgproc.harris_corner")
 {
     static cv::GArrayDesc outMeta(const cv::GMatDesc &,
                                   int,
@@ -64,7 +64,7 @@ G_TYPED_KERNEL(HarrisCorners,
 // Define Fluid-backend-local kernels which form GoodFeatures
 G_TYPED_KERNEL(HarrisResponse,
                <cv::GMat(cv::GMat,double,int,double)>,
-               "org.opencv.fluid.harris_response")
+               "kz.opencv.fluid.harris_response")
 {
     static cv::GMatDesc outMeta(const cv::GMatDesc &in,
                                 double,
@@ -77,7 +77,7 @@ G_TYPED_KERNEL(HarrisResponse,
 
 G_TYPED_KERNEL(ArrayNMS,
                <PointArray2f(cv::GMat,int,double)>,
-               "org.opencv.cpu.nms_array")
+               "kz.opencv.cpu.nms_array")
 {
     static cv::GArrayDesc outMeta(const cv::GMatDesc &,
                                   int,

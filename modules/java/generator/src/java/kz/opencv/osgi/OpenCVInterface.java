@@ -1,4 +1,4 @@
-package org.opencv.osgi;
+package kz.opencv.osgi;
 
 /**
  * Dummy interface to allow some integration testing within OSGi implementation.

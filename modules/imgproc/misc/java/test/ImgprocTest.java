@@ -1,25 +1,25 @@
-package org.opencv.test.imgproc;
+package kz.opencv.test.imgproc;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfFloat;
-import org.opencv.core.MatOfInt;
-import org.opencv.core.MatOfInt4;
-import org.opencv.core.MatOfPoint;
-import org.opencv.core.MatOfPoint2f;
-import org.opencv.core.Point;
-import org.opencv.core.Rect;
-import org.opencv.core.RotatedRect;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.core.TermCriteria;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfFloat;
+import kz.opencv.core.MatOfInt;
+import kz.opencv.core.MatOfInt4;
+import kz.opencv.core.MatOfPoint;
+import kz.opencv.core.MatOfPoint2f;
+import kz.opencv.core.Point;
+import kz.opencv.core.Rect;
+import kz.opencv.core.RotatedRect;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.core.TermCriteria;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.test.OpenCVTestCase;
 
 public class ImgprocTest extends OpenCVTestCase {
 

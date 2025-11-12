@@ -20,21 +20,21 @@ namespace parsers {
     using GDetections = std::tuple<GArray<Rect>, GArray<int>>;
 
     G_TYPED_KERNEL(GParseSSDBL, <GDetections(GMat, GOpaque<Size>, float, int)>,
-                   "org.opencv.nn.parsers.parseSSD_BL") {
+                   "kz.opencv.nn.parsers.parseSSD_BL") {
         static std::tuple<GArrayDesc,GArrayDesc> outMeta(const GMatDesc&, const GOpaqueDesc&, float, int) {
             return std::make_tuple(empty_array_desc(), empty_array_desc());
         }
     };
 
     G_TYPED_KERNEL(GParseSSD, <GRects(GMat, GOpaque<Size>, float, bool, bool)>,
-                   "org.opencv.nn.parsers.parseSSD") {
+                   "kz.opencv.nn.parsers.parseSSD") {
         static GArrayDesc outMeta(const GMatDesc&, const GOpaqueDesc&, float, bool, bool) {
             return empty_array_desc();
         }
     };
 
     G_TYPED_KERNEL(GParseYolo, <GDetections(GMat, GOpaque<Size>, float, float, std::vector<float>)>,
-                   "org.opencv.nn.parsers.parseYolo") {
+                   "kz.opencv.nn.parsers.parseYolo") {
         static std::tuple<GArrayDesc, GArrayDesc> outMeta(const GMatDesc&, const GOpaqueDesc&,
                                                           float, float, const std::vector<float>&) {
             return std::make_tuple(empty_array_desc(), empty_array_desc());
@@ -54,7 +54,7 @@ namespace parsers {
 Extracts detection information (box, confidence, label) from SSD output and
 filters it by given confidence and label.
 
-@note Function textual ID is "org.opencv.nn.parsers.parseSSD_BL"
+@note Function textual ID is "kz.opencv.nn.parsers.parseSSD_BL"
 
 @param in Input CV_32F tensor with {1,1,N,7} dimensions.
 @param inSz Size to project detected boxes to (size of the input image).
@@ -74,7 +74,7 @@ GAPI_EXPORTS_W std::tuple<GArray<Rect>, GArray<int>> parseSSD(const GMat& in,
 Extracts detection information (box, confidence) from SSD output and
 filters it by given confidence and by going out of bounds.
 
-@note Function textual ID is "org.opencv.nn.parsers.parseSSD"
+@note Function textual ID is "kz.opencv.nn.parsers.parseSSD"
 
 @param in Input CV_32F tensor with {1,1,N,7} dimensions.
 @param inSz Size to project detected boxes to (size of the input image).
@@ -97,7 +97,7 @@ GAPI_EXPORTS_W GArray<Rect> parseSSD(const GMat& in,
 Extracts detection information (box, confidence, label) from Yolo output,
 filters it by given confidence and performs non-maximum suppression for overlapping boxes.
 
-@note Function textual ID is "org.opencv.nn.parsers.parseYolo"
+@note Function textual ID is "kz.opencv.nn.parsers.parseYolo"
 
 @param in Input CV_32F tensor with {1,13,13,N} dimensions, N should satisfy:
 \f[\texttt{N} = (\texttt{num_classes} + \texttt{5}) * \texttt{5},\f]

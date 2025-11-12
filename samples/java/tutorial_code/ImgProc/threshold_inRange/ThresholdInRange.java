@@ -15,12 +15,12 @@ import javax.swing.SwingWorker;
 import javax.swing.event.ChangeEvent;
 import javax.swing.event.ChangeListener;
 
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.Scalar;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.videoio.VideoCapture;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Scalar;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.videoio.VideoCapture;
 
 public class ThresholdInRange {
     private static int MAX_VALUE = 255;

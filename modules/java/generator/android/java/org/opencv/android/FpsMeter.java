@@ -1,8 +1,8 @@
-package org.opencv.android;
+package kz.opencv.android;
 
 import java.text.DecimalFormat;
 
-import org.opencv.core.Core;
+import kz.opencv.core.Core;
 
 import android.graphics.Canvas;
 import android.graphics.Color;

@@ -134,7 +134,7 @@ TEST_P(GStreamerSourceTest, TimestampsTest)
 }
 
 G_TYPED_KERNEL(GGstFrameCopyToNV12, <std::tuple<cv::GMat,cv::GMat>(GFrame)>,
-    "org.opencv.test.gstframe_copy_to_nv12")
+    "kz.opencv.test.gstframe_copy_to_nv12")
 {
     static std::tuple<GMatDesc, GMatDesc> outMeta(GFrameDesc desc) {
         GMatDesc y  { CV_8U, 1, desc.size, false };
@@ -145,7 +145,7 @@ G_TYPED_KERNEL(GGstFrameCopyToNV12, <std::tuple<cv::GMat,cv::GMat>(GFrame)>,
 };
 
 G_TYPED_KERNEL(GGstFrameCopyToGRAY8, <cv::GMat(GFrame)>,
-    "org.opencv.test.gstframe_copy_to_gray8")
+    "kz.opencv.test.gstframe_copy_to_gray8")
 {
     static GMatDesc outMeta(GFrameDesc desc) {
         GMatDesc y{ CV_8U, 1, desc.size, false };

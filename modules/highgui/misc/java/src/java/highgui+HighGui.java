@@ -1,6 +1,6 @@
-package org.opencv.highgui;
+package kz.opencv.highgui;
 
-import org.opencv.core.Mat;
+import kz.opencv.core.Mat;
 
 import javax.swing.*;
 import java.awt.*;

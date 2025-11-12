@@ -7,7 +7,7 @@
 #include "dnn_converters.hpp"
 #include "converters.h"
 
-#define LOG_TAG "org.opencv.dnn"
+#define LOG_TAG "kz.opencv.dnn"
 
 void Mat_to_MatShape(cv::Mat& mat, MatShape& matshape)
 {

@@ -14,7 +14,7 @@ namespace opencv_test
 
 namespace
 {
-    G_TYPED_KERNEL(KTest, <cv::GScalar(cv::GScalar)>, "org.opencv.test.scalar_kernel") {
+    G_TYPED_KERNEL(KTest, <cv::GScalar(cv::GScalar)>, "kz.opencv.test.scalar_kernel") {
         static cv::GScalarDesc outMeta(cv::GScalarDesc in) { return in; }
     };
     GAPI_OCV_KERNEL(GOCVScalarTest, KTest)

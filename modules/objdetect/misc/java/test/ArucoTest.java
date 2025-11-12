@@ -1,16 +1,16 @@
-package org.opencv.test.aruco;
+package kz.opencv.test.aruco;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestCase;
 import org.junit.Assert;
-import org.opencv.core.Scalar;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfInt;
-import org.opencv.core.Size;
-import org.opencv.core.CvType;
-import org.opencv.objdetect.*;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfInt;
+import kz.opencv.core.Size;
+import kz.opencv.core.CvType;
+import kz.opencv.objdetect.*;
 
 
 public class ArucoTest extends OpenCVTestCase {

@@ -1,10 +1,10 @@
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfPoint2f;
-import org.opencv.core.Point;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfPoint2f;
+import kz.opencv.core.Point;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
 
 class GeometricTransforms {
     public void run(String[] args) {

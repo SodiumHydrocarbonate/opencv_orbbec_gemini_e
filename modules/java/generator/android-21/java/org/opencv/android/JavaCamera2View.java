@@ -1,4 +1,4 @@
-package org.opencv.android;
+package kz.opencv.android;
 
 import java.nio.ByteBuffer;
 import java.util.Arrays;
@@ -23,10 +23,10 @@ import android.util.Log;
 import android.view.Surface;
 import android.view.ViewGroup.LayoutParams;
 
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.Size;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Size;
+import kz.opencv.imgproc.Imgproc;
 
 /**
  * This class is an implementation of the Bridge View between OpenCV and Java Camera.

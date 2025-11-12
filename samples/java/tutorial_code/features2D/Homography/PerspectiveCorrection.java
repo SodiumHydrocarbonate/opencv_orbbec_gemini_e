@@ -2,11 +2,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-import org.opencv.core.*;
-import org.opencv.calib3d.Calib3d;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.*;
+import kz.opencv.calib3d.Calib3d;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
 
 
 class PerspectiveCorrectionRun {

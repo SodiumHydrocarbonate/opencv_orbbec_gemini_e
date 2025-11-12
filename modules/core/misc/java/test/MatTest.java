@@ -1,18 +1,18 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
 import java.util.Arrays;
 import java.nio.ByteBuffer;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvException;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.Point;
-import org.opencv.core.Range;
-import org.opencv.core.Rect;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvException;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Point;
+import kz.opencv.core.Range;
+import kz.opencv.core.Rect;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.test.OpenCVTestCase;
 
 public class MatTest extends OpenCVTestCase {
 

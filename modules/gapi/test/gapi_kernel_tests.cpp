@@ -19,7 +19,7 @@ namespace
 {
     namespace I
     {
-        G_TYPED_KERNEL(GClone, <GMat(GMat)>, "org.opencv.test.clone")
+        G_TYPED_KERNEL(GClone, <GMat(GMat)>, "kz.opencv.test.clone")
         {
             static GMatDesc outMeta(GMatDesc in) { return in;  }
         };

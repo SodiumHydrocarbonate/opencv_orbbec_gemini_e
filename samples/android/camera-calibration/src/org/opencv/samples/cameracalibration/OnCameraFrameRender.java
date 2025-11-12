@@ -1,17 +1,17 @@
-package org.opencv.samples.cameracalibration;
+package kz.opencv.samples.cameracalibration;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
-import org.opencv.calib3d.Calib3d;
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfPoint;
-import org.opencv.core.Point;
-import org.opencv.core.Range;
-import org.opencv.core.Scalar;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
+import kz.opencv.calib3d.Calib3d;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfPoint;
+import kz.opencv.core.Point;
+import kz.opencv.core.Range;
+import kz.opencv.core.Scalar;
+import kz.opencv.imgproc.Imgproc;
 
 import android.content.res.Resources;
 

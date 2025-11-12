@@ -1,8 +1,8 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.Point;
-import org.opencv.core.Size;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Point;
+import kz.opencv.core.Size;
+import kz.opencv.test.OpenCVTestCase;
 
 public class SizeTest extends OpenCVTestCase {
 

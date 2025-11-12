@@ -1,12 +1,12 @@
-package org.opencv.test.imgproc;
+package kz.opencv.test.imgproc;
 
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.CvType;
-import org.opencv.core.Scalar;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.imgproc.Moments;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Scalar;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.imgproc.Moments;
 
 public class MomentsTest extends OpenCVTestCase {
 

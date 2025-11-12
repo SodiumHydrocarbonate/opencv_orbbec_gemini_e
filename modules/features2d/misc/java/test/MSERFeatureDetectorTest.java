@@ -1,8 +1,8 @@
-package org.opencv.test.features2d;
+package kz.opencv.test.features2d;
 
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.test.OpenCVTestRunner;
-import org.opencv.features2d.MSER;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestRunner;
+import kz.opencv.features2d.MSER;
 
 public class MSERFeatureDetectorTest extends OpenCVTestCase {
 

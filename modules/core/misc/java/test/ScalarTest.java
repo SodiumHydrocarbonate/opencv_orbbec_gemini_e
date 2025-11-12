@@ -1,7 +1,7 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.Scalar;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Scalar;
+import kz.opencv.test.OpenCVTestCase;
 
 public class ScalarTest extends OpenCVTestCase {
 

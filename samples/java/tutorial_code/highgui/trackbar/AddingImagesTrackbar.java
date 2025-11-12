@@ -11,10 +11,10 @@ import javax.swing.JSlider;
 import javax.swing.event.ChangeEvent;
 import javax.swing.event.ChangeListener;
 
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
 
 public class AddingImagesTrackbar {
     private static final int ALPHA_SLIDER_MAX = 100;

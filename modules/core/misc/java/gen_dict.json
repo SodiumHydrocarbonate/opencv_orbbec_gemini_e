@@ -71,9 +71,9 @@
                 ],
                 "cpp_code" : [
                     "// C++: minMaxLoc(Mat src, double* minVal, double* maxVal=0, Point* minLoc=0, Point* maxLoc=0, InputArray mask=noArray())",
-                    "JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Core_n_1minMaxLocManual (JNIEnv*, jclass, jlong, jlong);",
+                    "JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Core_n_1minMaxLocManual (JNIEnv*, jclass, jlong, jlong);",
                     "\n",
-                    "JNIEXPORT jdoubleArray JNICALL Java_org_opencv_core_Core_n_1minMaxLocManual",
+                    "JNIEXPORT jdoubleArray JNICALL Java_kz_opencv_core_Core_n_1minMaxLocManual",
                     "  (JNIEnv* env, jclass, jlong src_nativeObj, jlong mask_nativeObj)",
                     "{",
                     "    try {",
@@ -109,7 +109,7 @@
                     "\n",
                     "    } catch(const cv::Exception& e) {",
                     "        LOGD(\"Core::n_1minMaxLoc() caught cv::Exception: %s\", e.what());",
-                    "        jclass je = env->FindClass(\"org/opencv/core/CvException\");",
+                    "        jclass je = env->FindClass(\"kz/opencv/core/CvException\");",
                     "        if(!je) je = env->FindClass(\"java/lang/Exception\");",
                     "        env->ThrowNew(je, e.what());",
                     "        return NULL;",
@@ -147,7 +147,7 @@
             "jni_type": "jlong",
             "jni_var": "Feature2D %(n)s",
             "suffix": "J",
-            "j_import": "org.opencv.core.Algorithm"
+            "j_import": "kz.opencv.core.Algorithm"
         },
         "CvSlice": {
             "j_type": "Range",
@@ -164,7 +164,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Range %(n)s(%(n)s_start, %(n)s_end)",
             "suffix": "II",
-            "j_import": "org.opencv.core.Range"
+            "j_import": "kz.opencv.core.Range"
         },
         "CvTermCriteria": {
             "j_type": "TermCriteria",
@@ -185,7 +185,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "TermCriteria %(n)s(%(n)s_type, %(n)s_maxCount, %(n)s_epsilon)",
             "suffix": "IID",
-            "j_import": "org.opencv.core.TermCriteria"
+            "j_import": "kz.opencv.core.TermCriteria"
         },
         "DMatch": {
             "j_type": "DMatch",
@@ -210,7 +210,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "DMatch %(n)s(%(n)s_queryIdx, %(n)s_trainIdx, %(n)s_imgIdx, %(n)s_distance)",
             "suffix": "IIIF",
-            "j_import": "org.opencv.core.DMatch"
+            "j_import": "kz.opencv.core.DMatch"
         },
         "KeyPoint": {
             "j_type": "KeyPoint",
@@ -247,7 +247,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "KeyPoint %(n)s(%(n)s_x, %(n)s_y, %(n)s_size, %(n)s_angle, %(n)s_response, %(n)s_octave, %(n)s_class_id)",
             "suffix": "FFFFFII",
-            "j_import": "org.opencv.core.KeyPoint"
+            "j_import": "kz.opencv.core.KeyPoint"
         },
         "Mat": {
             "j_type": "Mat",
@@ -261,7 +261,7 @@
             "jni_type": "jlong",
             "jni_var": "Mat& %(n)s = *((Mat*)%(n)s_nativeObj)",
             "suffix": "J",
-            "j_import": "org.opencv.core.Mat"
+            "j_import": "kz.opencv.core.Mat"
         },
         "Moments": {
             "j_type": "Moments",
@@ -326,7 +326,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Point %(n)s((int)%(n)s_x, (int)%(n)s_y)",
             "suffix": "DD",
-            "j_import": "org.opencv.core.Point"
+            "j_import": "kz.opencv.core.Point"
         },
         "Point2d": {
             "j_type": "Point",
@@ -343,7 +343,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Point2d %(n)s(%(n)s_x, %(n)s_y)",
             "suffix": "DD",
-            "j_import": "org.opencv.core.Point"
+            "j_import": "kz.opencv.core.Point"
         },
         "Point2f": {
             "j_type": "Point",
@@ -360,7 +360,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Point2f %(n)s((float)%(n)s_x, (float)%(n)s_y)",
             "suffix": "DD",
-            "j_import": "org.opencv.core.Point"
+            "j_import": "kz.opencv.core.Point"
         },
         "Point3d": {
             "j_type": "Point3",
@@ -381,7 +381,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Point3d %(n)s(%(n)s_x, %(n)s_y, %(n)s_z)",
             "suffix": "DDD",
-            "j_import": "org.opencv.core.Point3"
+            "j_import": "kz.opencv.core.Point3"
         },
         "Point3f": {
             "j_type": "Point3",
@@ -402,7 +402,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Point3f %(n)s((float)%(n)s_x, (float)%(n)s_y, (float)%(n)s_z)",
             "suffix": "DDD",
-            "j_import": "org.opencv.core.Point3"
+            "j_import": "kz.opencv.core.Point3"
         },
         "Point3i": {
             "j_type": "Point3",
@@ -423,7 +423,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Point3i %(n)s((int)%(n)s_x, (int)%(n)s_y, (int)%(n)s_z)",
             "suffix": "DDD",
-            "j_import": "org.opencv.core.Point3"
+            "j_import": "kz.opencv.core.Point3"
         },
         "Range": {
             "j_type": "Range",
@@ -440,7 +440,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Range %(n)s(%(n)s_start, %(n)s_end)",
             "suffix": "II",
-            "j_import": "org.opencv.core.Range"
+            "j_import": "kz.opencv.core.Range"
         },
         "Rect": {
             "j_type": "Rect",
@@ -465,7 +465,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Rect %(n)s(%(n)s_x, %(n)s_y, %(n)s_width, %(n)s_height)",
             "suffix": "IIII",
-            "j_import": "org.opencv.core.Rect"
+            "j_import": "kz.opencv.core.Rect"
         },
         "Rect2d": {
             "j_type": "Rect2d",
@@ -490,7 +490,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Rect %(n)s(%(n)s_x, %(n)s_y, %(n)s_width, %(n)s_height)",
             "suffix": "DDDD",
-            "j_import": "org.opencv.core.Rect2d"
+            "j_import": "kz.opencv.core.Rect2d"
         },
         "RotatedRect": {
             "j_type": "RotatedRect",
@@ -519,7 +519,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "RotatedRect %(n)s(cv::Point2f(%(n)s_center_x, %(n)s_center_y), cv::Size2f(%(n)s_size_width, %(n)s_size_height), %(n)s_angle)",
             "suffix": "DDDDD",
-            "j_import": "org.opencv.core.RotatedRect"
+            "j_import": "kz.opencv.core.RotatedRect"
         },
         "Scalar": {
             "j_type": "Scalar",
@@ -544,7 +544,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Scalar %(n)s(%(n)s_val0, %(n)s_val1, %(n)s_val2, %(n)s_val3)",
             "suffix": "DDDD",
-            "j_import": "org.opencv.core.Scalar"
+            "j_import": "kz.opencv.core.Scalar"
         },
         "Size": {
             "j_type": "Size",
@@ -561,7 +561,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Size %(n)s((int)%(n)s_width, (int)%(n)s_height)",
             "suffix": "DD",
-            "j_import": "org.opencv.core.Size"
+            "j_import": "kz.opencv.core.Size"
         },
         "Size2f": {
             "j_type": "Size",
@@ -578,7 +578,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "Size2f %(n)s((float)%(n)s_width, (float)%(n)s_height)",
             "suffix": "DD",
-            "j_import": "org.opencv.core.Size"
+            "j_import": "kz.opencv.core.Size"
         },
         "String": {
             "j_type": "String",
@@ -608,7 +608,7 @@
             "jni_type": "jdoubleArray",
             "jni_var": "TermCriteria %(n)s(%(n)s_type, %(n)s_maxCount, %(n)s_epsilon)",
             "suffix": "IID",
-            "j_import": "org.opencv.core.TermCriteria"
+            "j_import": "kz.opencv.core.TermCriteria"
         },
         "Vec2d": {
             "j_type": "double[]",
@@ -695,7 +695,7 @@
             "jni_var": "std::vector<DMatch> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfDMatch"
+            "j_import": "kz.opencv.core.MatOfDMatch"
         },
         "vector_KeyPoint": {
             "j_type": "MatOfKeyPoint",
@@ -704,7 +704,7 @@
             "jni_var": "std::vector<KeyPoint> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfKeyPoint"
+            "j_import": "kz.opencv.core.MatOfKeyPoint"
         },
         "vector_Mat": {
             "j_type": "List<Mat>",
@@ -713,7 +713,7 @@
             "jni_var": "std::vector<Mat> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.Mat"
+            "j_import": "kz.opencv.core.Mat"
         },
         "vector_Point": {
             "j_type": "MatOfPoint",
@@ -722,7 +722,7 @@
             "jni_var": "std::vector<Point> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfPoint"
+            "j_import": "kz.opencv.core.MatOfPoint"
         },
         "vector_Point2f": {
             "j_type": "MatOfPoint2f",
@@ -731,7 +731,7 @@
             "jni_var": "std::vector<Point2f> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfPoint2f"
+            "j_import": "kz.opencv.core.MatOfPoint2f"
         },
         "vector_Point3f": {
             "j_type": "MatOfPoint3f",
@@ -740,7 +740,7 @@
             "jni_var": "std::vector<Point3f> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfPoint3f"
+            "j_import": "kz.opencv.core.MatOfPoint3f"
         },
         "vector_Point2d": {
             "j_type": "MatOfPoint2f",
@@ -749,7 +749,7 @@
             "jni_var": "std::vector<Point2f> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfPoint2f"
+            "j_import": "kz.opencv.core.MatOfPoint2f"
         },
         "vector_Point3d": {
             "j_type": "MatOfPoint3f",
@@ -758,7 +758,7 @@
             "jni_var": "std::vector<Point3f> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfPoint3f"
+            "j_import": "kz.opencv.core.MatOfPoint3f"
         },
         "vector_Point3i": {
             "j_type": "MatOfPoint3",
@@ -767,7 +767,7 @@
             "jni_var": "std::vector<Point3i> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfPoint3"
+            "j_import": "kz.opencv.core.MatOfPoint3"
         },
         "vector_Rect": {
             "j_type": "MatOfRect",
@@ -776,7 +776,7 @@
             "jni_var": "std::vector<Rect> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfRect"
+            "j_import": "kz.opencv.core.MatOfRect"
         },
         "vector_Rect2d": {
             "j_type": "MatOfRect2d",
@@ -785,7 +785,7 @@
             "jni_var": "std::vector<Rect2d> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfRect2d"
+            "j_import": "kz.opencv.core.MatOfRect2d"
         },
         "vector_RotatedRect": {
             "j_type": "MatOfRotatedRect",
@@ -794,7 +794,7 @@
             "jni_var": "std::vector< RotatedRect > %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfRotatedRect"
+            "j_import": "kz.opencv.core.MatOfRotatedRect"
         },
         "vector_String": {
             "j_type": "List<String>",
@@ -812,7 +812,7 @@
             "jni_var": "std::vector<Vec4f> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfFloat4"
+            "j_import": "kz.opencv.core.MatOfFloat4"
         },
         "vector_Vec4i": {
             "j_type": "MatOfInt4",
@@ -821,7 +821,7 @@
             "jni_var": "std::vector<Vec4i> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfInt4"
+            "j_import": "kz.opencv.core.MatOfInt4"
         },
         "vector_Vec6f": {
             "j_type": "MatOfFloat6",
@@ -830,7 +830,7 @@
             "jni_var": "std::vector<Vec6f> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfFloat6"
+            "j_import": "kz.opencv.core.MatOfFloat6"
         },
         "vector_char": {
             "j_type": "MatOfByte",
@@ -839,7 +839,7 @@
             "jni_var": "std::vector<char> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfByte"
+            "j_import": "kz.opencv.core.MatOfByte"
         },
         "vector_double": {
             "j_type": "MatOfDouble",
@@ -848,7 +848,7 @@
             "jni_var": "std::vector<double> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfDouble"
+            "j_import": "kz.opencv.core.MatOfDouble"
         },
         "vector_float": {
             "j_type": "MatOfFloat",
@@ -857,7 +857,7 @@
             "jni_var": "std::vector<float> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfFloat"
+            "j_import": "kz.opencv.core.MatOfFloat"
         },
         "vector_int": {
             "j_type": "MatOfInt",
@@ -866,7 +866,7 @@
             "jni_var": "std::vector<int> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfInt"
+            "j_import": "kz.opencv.core.MatOfInt"
         },
         "vector_uchar": {
             "j_type": "MatOfByte",
@@ -875,7 +875,7 @@
             "jni_var": "std::vector<uchar> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfByte"
+            "j_import": "kz.opencv.core.MatOfByte"
         },
         "vector_vector_Mat": {
             "j_type": "List<List<Mat>>",
@@ -884,7 +884,7 @@
             "jni_var": "std::vector< std::vector<Mat> > %(n)s",
             "suffix": "J",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.Mat"
+            "j_import": "kz.opencv.core.Mat"
         },
         "vector_vector_DMatch": {
             "j_type": "List<MatOfDMatch>",
@@ -892,7 +892,7 @@
             "jni_type": "jlong",
             "jni_var": "std::vector< std::vector<DMatch> > %(n)s",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.MatOfDMatch"
+            "j_import": "kz.opencv.core.MatOfDMatch"
         },
         "vector_vector_KeyPoint": {
             "j_type": "List<MatOfKeyPoint>",
@@ -900,7 +900,7 @@
             "jni_type": "jlong",
             "jni_var": "std::vector< std::vector<KeyPoint> > %(n)s",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.MatOfKeyPoint"
+            "j_import": "kz.opencv.core.MatOfKeyPoint"
         },
         "vector_vector_Point": {
             "j_type": "List<MatOfPoint>",
@@ -908,7 +908,7 @@
             "jni_type": "jlong",
             "jni_var": "std::vector< std::vector<Point> > %(n)s",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.MatOfPoint"
+            "j_import": "kz.opencv.core.MatOfPoint"
         },
         "vector_vector_Point2f": {
             "j_type": "List<MatOfPoint2f>",
@@ -916,7 +916,7 @@
             "jni_type": "jlong",
             "jni_var": "std::vector< std::vector<Point2f> > %(n)s",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.MatOfPoint2f"
+            "j_import": "kz.opencv.core.MatOfPoint2f"
         },
         "vector_vector_Point3f": {
             "j_type": "List<MatOfPoint3f>",
@@ -924,7 +924,7 @@
             "jni_type": "jlong",
             "jni_var": "std::vector< std::vector<Point3f> > %(n)s",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.MatOfPoint3f"
+            "j_import": "kz.opencv.core.MatOfPoint3f"
         },
         "vector_vector_char": {
             "j_type": "List<MatOfByte>",
@@ -932,7 +932,7 @@
             "jni_type": "jlong",
             "jni_var": "std::vector< std::vector<char> > %(n)s",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.MatOfByte"
+            "j_import": "kz.opencv.core.MatOfByte"
         }
     }
 }

@@ -1,4 +1,4 @@
-package org.opencv.core;
+package kz.opencv.core;
 
 //javadoc:Size_
 public class Size {

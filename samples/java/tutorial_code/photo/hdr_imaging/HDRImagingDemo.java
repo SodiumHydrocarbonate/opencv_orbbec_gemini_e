@@ -4,16 +4,16 @@ import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.Scalar;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.photo.CalibrateDebevec;
-import org.opencv.photo.MergeDebevec;
-import org.opencv.photo.MergeMertens;
-import org.opencv.photo.Photo;
-import org.opencv.photo.Tonemap;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Scalar;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.photo.CalibrateDebevec;
+import kz.opencv.photo.MergeDebevec;
+import kz.opencv.photo.MergeMertens;
+import kz.opencv.photo.Photo;
+import kz.opencv.photo.Tonemap;
 
 class HDRImaging {
     public void loadExposureSeq(String path, List<Mat> images, List<Float> times) {

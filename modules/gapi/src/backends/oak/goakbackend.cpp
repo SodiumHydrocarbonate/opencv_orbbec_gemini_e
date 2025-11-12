@@ -363,7 +363,7 @@ void cv::gimpl::GOAKExecutable::linkToParent(ade::NodeHandle handle)
         // Don't link if parent is copy - the case is handled differently
         // in linkCopy
         const auto& op = m_gm.metadata(parent).get<Op>();
-        if (op.k.name == "org.opencv.oak.copy") {
+        if (op.k.name == "kz.opencv.oak.copy") {
             continue;
         }
 
@@ -390,7 +390,7 @@ void cv::gimpl::GOAKExecutable::linkCopy(ade::NodeHandle handle) {
     GAPI_Assert(copy_out.size() == 1);
     for (const auto& copy_next_op : copy_out.front().get()->outNodes()) {
         const auto& op = m_gm.metadata(copy_next_op).get<Op>();
-        if (op.k.name == "org.opencv.oak.copy") {
+        if (op.k.name == "kz.opencv.oak.copy") {
             GAPI_Error("Back-to-back Copy operations are not supported in graph");
         }
     }
@@ -659,7 +659,7 @@ cv::gimpl::GOAKExecutable::GOAKExecutable(const ade::Graph& g,
                 // 3) Copy can fall into cases 1) and 2) at the same time
 
                 // Prepare passthrough Copy operations
-                if (op.k.name == "org.opencv.oak.copy") {
+                if (op.k.name == "kz.opencv.oak.copy") {
                     // Copy has only 1 output
                     auto copy_out = nh.get()->outNodes();
                     GAPI_Assert(copy_out.size() == 1);
@@ -695,7 +695,7 @@ cv::gimpl::GOAKExecutable::GOAKExecutable(const ade::Graph& g,
                 // FIXME: add more logging
                 const auto& node_info = m_oak_nodes.at(nh);
                 // Copy operations don't set their inputs/outputs properly
-                if (op.k.name != "org.opencv.oak.copy") {
+                if (op.k.name != "kz.opencv.oak.copy") {
                     GAPI_Assert(node_info.node != nullptr);
                     if (std::any_of(node_info.inputs.cbegin(), node_info.inputs.cend(),
                                     [](ExtractTypeHelper::InputPtr ptr) {
@@ -730,7 +730,7 @@ cv::gimpl::GOAKExecutable::GOAKExecutable(const ade::Graph& g,
             // Check if it's a Copy OP - will be handled differently when linking
             GAPI_Assert(m_gm.metadata(nh).get<NodeType>().t == NodeType::OP);
             const auto& op = m_gm.metadata(nh).get<Op>();
-            if (op.k.name == "org.opencv.oak.copy") {
+            if (op.k.name == "kz.opencv.oak.copy") {
                 copy_nodes.insert(nh);
                 continue;
             }

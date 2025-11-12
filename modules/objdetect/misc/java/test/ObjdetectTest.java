@@ -1,6 +1,6 @@
-package org.opencv.test.objdetect;
+package kz.opencv.test.objdetect;
 
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestCase;
 
 public class ObjdetectTest extends OpenCVTestCase {
 

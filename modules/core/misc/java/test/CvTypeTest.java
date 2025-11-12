@@ -1,7 +1,7 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.CvType;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.CvType;
+import kz.opencv.test.OpenCVTestCase;
 
 public class CvTypeTest extends OpenCVTestCase {
 

@@ -77,19 +77,19 @@ struct EncoderConfig {
     float frameRate = 30.0f;
 };
 
-G_API_OP(GEncFrame, <GArray<uint8_t>(GFrame, EncoderConfig)>, "org.opencv.oak.enc_frame") {
+G_API_OP(GEncFrame, <GArray<uint8_t>(GFrame, EncoderConfig)>, "kz.opencv.oak.enc_frame") {
     static GArrayDesc outMeta(const GFrameDesc&, const EncoderConfig&) {
         return cv::empty_array_desc();
     }
 };
 
-G_API_OP(GSobelXY, <GFrame(GFrame, const cv::Mat&, const cv::Mat&)>, "org.opencv.oak.sobelxy") {
+G_API_OP(GSobelXY, <GFrame(GFrame, const cv::Mat&, const cv::Mat&)>, "kz.opencv.oak.sobelxy") {
     static GFrameDesc outMeta(const GFrameDesc& in, const cv::Mat&, const cv::Mat&) {
         return in;
     }
 };
 
-G_API_OP(GCopy, <GFrame(GFrame)>, "org.opencv.oak.copy") {
+G_API_OP(GCopy, <GFrame(GFrame)>, "kz.opencv.oak.copy") {
     static GFrameDesc outMeta(const GFrameDesc& in) {
         return in;
     }

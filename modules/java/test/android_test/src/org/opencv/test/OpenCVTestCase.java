@@ -1,4 +1,4 @@
-package org.opencv.test;
+package kz.opencv.test;
 
 import java.io.BufferedReader;
 import java.io.File;
@@ -11,18 +11,18 @@ import java.util.List;
 
 import junit.framework.TestCase;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.Point;
-import org.opencv.core.Point3;
-import org.opencv.core.Rect;
-import org.opencv.core.RotatedRect;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.core.DMatch;
-import org.opencv.core.KeyPoint;
-import org.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Point;
+import kz.opencv.core.Point3;
+import kz.opencv.core.Rect;
+import kz.opencv.core.RotatedRect;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.core.DMatch;
+import kz.opencv.core.KeyPoint;
+import kz.opencv.imgcodecs.Imgcodecs;
 
 import android.util.Log;
 import java.lang.reflect.Method;

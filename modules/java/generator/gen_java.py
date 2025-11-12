@@ -297,7 +297,7 @@ class ClassInfo(GeneralInfo):
         return Template("CLASS $namespace::$classpath.$name : $base").substitute(**self.__dict__)
 
     def getAllImports(self, module):
-        return ["import %s;" % c for c in sorted(self.imports) if not c.startswith('org.opencv.'+module)
+        return ["import %s;" % c for c in sorted(self.imports) if not c.startswith('kz.opencv.'+module)
             and (not c.startswith('java.lang.') or c.count('.') != 2)]
 
     def addImports(self, ctype):
@@ -307,9 +307,9 @@ class ClassInfo(GeneralInfo):
             if "v_type" in type_dict[ctype]:
                 self.imports.add("java.util.List")
                 self.imports.add("java.util.ArrayList")
-                self.imports.add("org.opencv.utils.Converters")
+                self.imports.add("kz.opencv.utils.Converters")
                 if type_dict[ctype]["v_type"] in ("Mat", "vector_Mat"):
-                    self.imports.add("org.opencv.core.Mat")
+                    self.imports.add("kz.opencv.core.Mat")
 
     def getAllMethods(self):
         result = []
@@ -488,7 +488,7 @@ class JavaWrapperGenerator(object):
               "jni_name" : jni_name,
               "jni_type" : "jlong",
               "suffix" : "J",
-              "j_import" : "org.opencv.%s.%s" % (self.module, classinfo.jname)
+              "j_import" : "kz.opencv.%s.%s" % (self.module, classinfo.jname)
             }
         )
         type_dict.setdefault(name+'*', {}).update(
@@ -497,7 +497,7 @@ class JavaWrapperGenerator(object):
               "jni_name" : "&("+jni_name+")",
               "jni_type" : "jlong",
               "suffix" : "J",
-              "j_import" : "org.opencv.%s.%s" % (self.module, classinfo.jname)
+              "j_import" : "kz.opencv.%s.%s" % (self.module, classinfo.jname)
             }
         )
 
@@ -525,7 +525,7 @@ class JavaWrapperGenerator(object):
                 "jn_type" : "long", "jn_args" : (("__int64", ".getNativeObjAddr()"),),
                 "jni_name" : "*((Ptr<"+classinfo.fullNameCPP()+">*)%(n)s_nativeObj)", "jni_type" : "jlong",
                 "suffix" : "J",
-                "j_import" : "org.opencv.%s.%s" % (self.module, classinfo.jname)
+                "j_import" : "kz.opencv.%s.%s" % (self.module, classinfo.jname)
             }
         logging.info('ok: class %s, name: %s, base: %s', classinfo, name, classinfo.base)
 
@@ -1094,9 +1094,9 @@ class JavaWrapperGenerator(object):
             clazz = ci.jname
             cpp_code.write ( Template(
 """
-JNIEXPORT $rtype JNICALL Java_org_opencv_${module}_${clazz}_$fname ($argst);
+JNIEXPORT $rtype JNICALL Java_kz_opencv_${module}_${clazz}_$fname ($argst);
 
-JNIEXPORT $rtype JNICALL Java_org_opencv_${module}_${clazz}_$fname
+JNIEXPORT $rtype JNICALL Java_kz_opencv_${module}_${clazz}_$fname
   ($args)
 {
     ${namespace}
@@ -1236,9 +1236,9 @@ JNIEXPORT $rtype JNICALL Java_org_opencv_${module}_${clazz}_$fname
 //  native support for java finalize()
 //  static void %(cls)s::delete( __int64 self )
 //
-JNIEXPORT void JNICALL Java_org_opencv_%(module)s_%(j_cls)s_delete(JNIEnv*, jclass, jlong);
+JNIEXPORT void JNICALL Java_kz_opencv_%(module)s_%(j_cls)s_delete(JNIEnv*, jclass, jlong);
 
-JNIEXPORT void JNICALL Java_org_opencv_%(module)s_%(j_cls)s_delete
+JNIEXPORT void JNICALL Java_kz_opencv_%(module)s_%(j_cls)s_delete
   (JNIEnv*, jclass, jlong self)
 {
     delete (%(cls)s*) self;
@@ -1277,7 +1277,7 @@ JNIEXPORT void JNICALL Java_org_opencv_%(module)s_%(j_cls)s_delete
         self.save(list_file, '\n'.join(['#include "%s"' % f for f in self.cpp_files]))
 
 
-def copy_java_files(java_files_dir, java_base_path, default_package_path='org/opencv/'):
+def copy_java_files(java_files_dir, java_base_path, default_package_path='kz/opencv/'):
     global total_files, updated_files
     java_files = []
     re_filter = re.compile(r'^.+\.(java|kt)(.in)?$')
@@ -1479,7 +1479,7 @@ if __name__ == "__main__":
         (module, module_location) = (e['name'], os.path.join(ROOT_DIR, e['location']))
         logging.info("\n=== MODULE: %s (%s) ===\n" % (module, module_location))
 
-        java_path = os.path.join(java_base_path, 'org/opencv')
+        java_path = os.path.join(java_base_path, 'kz/opencv')
         mkdir_p(java_path)
 
         module_imports = []
@@ -1532,11 +1532,11 @@ if __name__ == "__main__":
 
         java_files_dir = os.path.join(misc_location, 'src/java')
         if os.path.exists(java_files_dir):
-            copy_java_files(java_files_dir, java_base_path, 'org/opencv/' + module)
+            copy_java_files(java_files_dir, java_base_path, 'kz/opencv/' + module)
 
         java_test_files_dir = os.path.join(misc_location, 'test')
         if os.path.exists(java_test_files_dir):
-            copy_java_files(java_test_files_dir, java_test_base_path, 'org/opencv/test/' + module)
+            copy_java_files(java_test_files_dir, java_test_base_path, 'kz/opencv/test/' + module)
 
         if len(srcfiles) > 0:
             generator.gen(srcfiles, module, dstdir, jni_path, java_path, common_headers,

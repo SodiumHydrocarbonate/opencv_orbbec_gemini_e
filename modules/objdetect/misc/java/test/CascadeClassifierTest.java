@@ -1,13 +1,13 @@
-package org.opencv.test.objdetect;
+package kz.opencv.test.objdetect;
 
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfRect;
-import org.opencv.core.Size;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.objdetect.CascadeClassifier;
-import org.opencv.objdetect.Objdetect;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.test.OpenCVTestRunner;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfRect;
+import kz.opencv.core.Size;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.objdetect.CascadeClassifier;
+import kz.opencv.objdetect.Objdetect;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestRunner;
 
 public class CascadeClassifierTest extends OpenCVTestCase {
 

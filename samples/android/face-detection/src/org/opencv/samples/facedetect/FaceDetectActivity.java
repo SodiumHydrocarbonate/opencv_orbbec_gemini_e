@@ -1,4 +1,4 @@
-package org.opencv.samples.facedetect;
+package kz.opencv.samples.facedetect;
 
 import java.lang.Math;
 import java.io.File;
@@ -8,20 +8,20 @@ import java.io.InputStream;
 import java.util.Collections;
 import java.util.List;
 
-import org.opencv.android.CameraActivity;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
-import org.opencv.android.OpenCVLoader;
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfByte;
-import org.opencv.core.Point;
-import org.opencv.core.Rect;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.android.CameraBridgeViewBase;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
-import org.opencv.objdetect.FaceDetectorYN;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.android.CameraActivity;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
+import kz.opencv.android.OpenCVLoader;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfByte;
+import kz.opencv.core.Point;
+import kz.opencv.core.Rect;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.android.CameraBridgeViewBase;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
+import kz.opencv.objdetect.FaceDetectorYN;
+import kz.opencv.imgproc.Imgproc;
 
 import android.app.Activity;
 import android.content.Context;

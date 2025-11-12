@@ -1,13 +1,13 @@
-package org.opencv.test.ml;
+package kz.opencv.test.ml;
 
-import org.opencv.ml.Ml;
-import org.opencv.ml.SVM;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfFloat;
-import org.opencv.core.MatOfInt;
-import org.opencv.core.CvType;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.test.OpenCVTestRunner;
+import kz.opencv.ml.Ml;
+import kz.opencv.ml.SVM;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfFloat;
+import kz.opencv.core.MatOfInt;
+import kz.opencv.core.CvType;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestRunner;
 
 public class MLTest extends OpenCVTestCase {
 

@@ -3,9 +3,9 @@
  * @brief Sample code that shows the functionality of copyMakeBorder
  */
 
-import org.opencv.core.*;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.core.*;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
 
 import java.util.Random;
 

@@ -347,7 +347,7 @@ TEST(GModelBuilder, Add_Operation_With_Two_Out_One_Time)
     auto integral_nh = p.in_nhs.front()->outNodes().front();
 
     EXPECT_EQ(3u, ops.size());
-    EXPECT_EQ("org.opencv.core.matrixop.integral", gm.metadata(integral_nh).get<cv::gimpl::Op>().k.name);
+    EXPECT_EQ("kz.opencv.core.matrixop.integral", gm.metadata(integral_nh).get<cv::gimpl::Op>().k.name);
     EXPECT_EQ(1u, static_cast<std::size_t>(integral_nh->inEdges().size()));
     EXPECT_EQ(2u, static_cast<std::size_t>(integral_nh->outEdges().size()));
     EXPECT_EQ(2u, static_cast<std::size_t>(integral_nh->outNodes().size()));

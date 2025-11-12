@@ -3,11 +3,11 @@
  * @brief Sample code that shows how to implement your own linear filters by using filter2D function
  */
 
-import org.opencv.core.*;
-import org.opencv.core.Point;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.*;
+import kz.opencv.core.Point;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
 
 class Filter2D_DemoRun {
 

@@ -1,23 +1,23 @@
-package org.opencv.test.dnn;
+package kz.opencv.test.dnn;
 
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfFloat;
-import org.opencv.core.MatOfByte;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.dnn.DictValue;
-import org.opencv.dnn.Dnn;
-import org.opencv.dnn.Layer;
-import org.opencv.dnn.Net;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfFloat;
+import kz.opencv.core.MatOfByte;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.dnn.DictValue;
+import kz.opencv.dnn.Dnn;
+import kz.opencv.dnn.Layer;
+import kz.opencv.dnn.Net;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.test.OpenCVTestCase;
 
 public class DnnTensorFlowTest extends OpenCVTestCase {
 

@@ -19,7 +19,7 @@ cv::GKernelPackage kernels();
 
 struct GCopy final : public cv::detail::NoTag
 {
-    static constexpr const char* id() { return "org.opencv.streaming.copy"; }
+    static constexpr const char* id() { return "kz.opencv.streaming.copy"; }
 
     static GMetaArgs getOutMeta(const GMetaArgs &in_meta, const GArgs&) {
         GAPI_Assert(in_meta.size() == 1u);

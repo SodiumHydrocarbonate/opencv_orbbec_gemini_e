@@ -115,7 +115,7 @@ struct GAPI_Streaming: public ::testing::TestWithParam<std::tuple<KernelPackage,
     cv::optional<size_t>     cap;
 };
 
-G_API_OP(Delay, <cv::GMat(cv::GMat, int)>, "org.opencv.test.delay") {
+G_API_OP(Delay, <cv::GMat(cv::GMat, int)>, "kz.opencv.test.delay") {
     static cv::GMatDesc outMeta(const cv::GMatDesc &in, int) { return in; }
 };
 GAPI_OCV_KERNEL(OCVDelay, Delay) {
@@ -345,7 +345,7 @@ private:
     cv::Mat m_mat;
 };
 
-G_TYPED_KERNEL(GThrowExceptionOp, <GMat(GMat)>, "org.opencv.test.throw_error_op")
+G_TYPED_KERNEL(GThrowExceptionOp, <GMat(GMat)>, "kz.opencv.test.throw_error_op")
 {
      static GMatDesc outMeta(GMatDesc in) { return in; }
 };

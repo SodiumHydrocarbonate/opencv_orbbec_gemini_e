@@ -90,7 +90,7 @@ In addition to this instruction you can use some video guide, for example [this 
     ![](images/module_gradle_fix.png)
     If you don't do this, you may get an error:
     @code
-    JavaCameraView.java:15: error: cannot find symbol import org.opencv.BuildConfig; ^ symbol: class BuildConfig location: package org.opencv
+    JavaCameraView.java:15: error: cannot find symbol import org.opencv.BuildConfig; ^ symbol: class BuildConfig location: package kz.opencv
     @endcode
     The fix was found [here](https://stackoverflow.com/questions/76374886/error-cannot-find-symbol-import-org-opencv-buildconfig-android-studio) and [here](https://forum.opencv.org/t/task-compiledebugjavawithjavac-failed/13667/4)
 

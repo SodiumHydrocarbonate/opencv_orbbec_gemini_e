@@ -55,7 +55,7 @@ using GOptFlowLKOutput = std::tuple<cv::GArray<cv::Point2f>,
                                     cv::GArray<float>>;
 
 G_TYPED_KERNEL(GBuildOptFlowPyramid, <GBuildPyrOutput(GMat,Size,GScalar,bool,int,int,bool)>,
-               "org.opencv.video.buildOpticalFlowPyramid")
+               "kz.opencv.video.buildOpticalFlowPyramid")
 {
     static std::tuple<GArrayDesc,GScalarDesc>
             outMeta(GMatDesc,const Size&,GScalarDesc,bool,int,int,bool)
@@ -67,7 +67,7 @@ G_TYPED_KERNEL(GBuildOptFlowPyramid, <GBuildPyrOutput(GMat,Size,GScalar,bool,int
 G_TYPED_KERNEL(GCalcOptFlowLK,
                <GOptFlowLKOutput(GMat,GMat,cv::GArray<cv::Point2f>,cv::GArray<cv::Point2f>,Size,
                                  GScalar,TermCriteria,int,double)>,
-               "org.opencv.video.calcOpticalFlowPyrLK")
+               "kz.opencv.video.calcOpticalFlowPyrLK")
 {
     static std::tuple<GArrayDesc,GArrayDesc,GArrayDesc> outMeta(GMatDesc,GMatDesc,GArrayDesc,
                                                                 GArrayDesc,const Size&,GScalarDesc,
@@ -82,7 +82,7 @@ G_TYPED_KERNEL(GCalcOptFlowLKForPyr,
                <GOptFlowLKOutput(cv::GArray<cv::GMat>,cv::GArray<cv::GMat>,
                                  cv::GArray<cv::Point2f>,cv::GArray<cv::Point2f>,Size,GScalar,
                                  TermCriteria,int,double)>,
-               "org.opencv.video.calcOpticalFlowPyrLKForPyr")
+               "kz.opencv.video.calcOpticalFlowPyrLKForPyr")
 {
     static std::tuple<GArrayDesc,GArrayDesc,GArrayDesc> outMeta(GArrayDesc,GArrayDesc,
                                                                 GArrayDesc,GArrayDesc,
@@ -149,7 +149,7 @@ struct BackgroundSubtractorParams
 };
 
 G_TYPED_KERNEL(GBackgroundSubtractor, <GMat(GMat, BackgroundSubtractorParams)>,
-               "org.opencv.video.BackgroundSubtractor")
+               "kz.opencv.video.BackgroundSubtractor")
 {
     static GMatDesc outMeta(const GMatDesc& in, const BackgroundSubtractorParams& bsParams)
     {
@@ -163,7 +163,7 @@ void checkParams(const cv::gapi::KalmanParams& kfParams,
                  const cv::GMatDesc& measurement, const cv::GMatDesc& control = {});
 
 G_TYPED_KERNEL(GKalmanFilter, <GMat(GMat, GOpaque<bool>, GMat, KalmanParams)>,
-               "org.opencv.video.KalmanFilter")
+               "kz.opencv.video.KalmanFilter")
 {
     static GMatDesc outMeta(const GMatDesc& measurement, const GOpaqueDesc&,
                             const GMatDesc& control, const KalmanParams& kfParams)
@@ -173,7 +173,7 @@ G_TYPED_KERNEL(GKalmanFilter, <GMat(GMat, GOpaque<bool>, GMat, KalmanParams)>,
     }
 };
 
-G_TYPED_KERNEL(GKalmanFilterNoControl, <GMat(GMat, GOpaque<bool>, KalmanParams)>, "org.opencv.video.KalmanFilterNoControl")
+G_TYPED_KERNEL(GKalmanFilterNoControl, <GMat(GMat, GOpaque<bool>, KalmanParams)>, "kz.opencv.video.KalmanFilterNoControl")
 {
     static GMatDesc outMeta(const GMatDesc& measurement, const GOpaqueDesc&, const KalmanParams& kfParams)
     {
@@ -187,7 +187,7 @@ G_TYPED_KERNEL(GKalmanFilterNoControl, <GMat(GMat, GOpaque<bool>, KalmanParams)>
 //! @{
 /** @brief Constructs the image pyramid which can be passed to calcOpticalFlowPyrLK.
 
-@note Function textual ID is "org.opencv.video.buildOpticalFlowPyramid"
+@note Function textual ID is "kz.opencv.video.buildOpticalFlowPyramid"
 
 @param img                8-bit input image.
 @param winSize            window size of optical flow algorithm. Must be not less than winSize
@@ -220,7 +220,7 @@ method with pyramids.
 
 See @cite Bouguet00 .
 
-@note Function textual ID is "org.opencv.video.calcOpticalFlowPyrLK"
+@note Function textual ID is "kz.opencv.video.calcOpticalFlowPyrLK"
 
 @param prevImg first 8-bit input image (GMat) or pyramid (GArray<GMat>) constructed by
 buildOpticalFlowPyramid.
@@ -275,7 +275,7 @@ calcOpticalFlowPyrLK(const GMat            &prevImg,
 
 /**
 @overload
-@note Function textual ID is "org.opencv.video.calcOpticalFlowPyrLKForPyr"
+@note Function textual ID is "kz.opencv.video.calcOpticalFlowPyrLKForPyr"
 */
 GAPI_EXPORTS std::tuple<GArray<Point2f>, GArray<uchar>, GArray<float>>
 calcOpticalFlowPyrLK(const GArray<GMat>    &prevPyr,
@@ -295,7 +295,7 @@ The operation generates a foreground mask.
 
 @return Output image is foreground mask, i.e. 8-bit unsigned 1-channel (binary) matrix @ref CV_8UC1.
 
-@note Functional textual ID is "org.opencv.video.BackgroundSubtractor"
+@note Functional textual ID is "kz.opencv.video.BackgroundSubtractor"
 
 @param src input image: Floating point frame is used without scaling and should be in range [0,255].
 @param bsParams Set of initialization parameters for Background Subtractor kernel.
@@ -304,7 +304,7 @@ GAPI_EXPORTS GMat BackgroundSubtractor(const GMat& src, const cv::gapi::video::B
 
 /** @brief Standard Kalman filter algorithm <http://en.wikipedia.org/wiki/Kalman_filter>.
 
-@note Functional textual ID is "org.opencv.video.KalmanFilter"
+@note Functional textual ID is "kz.opencv.video.KalmanFilter"
 
 @param measurement input matrix: 32-bit or 64-bit float 1-channel matrix containing measurements.
 @param haveMeasurement dynamic input flag that indicates whether we get measurements
@@ -330,7 +330,7 @@ GAPI_EXPORTS GMat KalmanFilter(const GMat& measurement, const GOpaque<bool>& hav
 The case of Standard Kalman filter algorithm when there is no control in a dynamic system.
 In this case the controlMatrix is empty and control vector is absent.
 
-@note Function textual ID is "org.opencv.video.KalmanFilterNoControl"
+@note Function textual ID is "kz.opencv.video.KalmanFilterNoControl"
 
 @param measurement input matrix: 32-bit or 64-bit float 1-channel matrix containing measurements.
 @param haveMeasurement dynamic input flag that indicates whether we get measurements
@@ -355,7 +355,7 @@ template<> struct CompileArgTag<cv::gapi::video::BackgroundSubtractorParams>
 {
     static const char* tag()
     {
-        return "org.opencv.video.background_substractor_params";
+        return "kz.opencv.video.background_substractor_params";
     }
 };
 }  // namespace detail

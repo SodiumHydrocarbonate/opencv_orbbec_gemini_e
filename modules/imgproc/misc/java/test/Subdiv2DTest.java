@@ -1,10 +1,10 @@
-package org.opencv.test.imgproc;
+package kz.opencv.test.imgproc;
 
-import org.opencv.core.MatOfFloat6;
-import org.opencv.core.Point;
-import org.opencv.core.Rect;
-import org.opencv.imgproc.Subdiv2D;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.MatOfFloat6;
+import kz.opencv.core.Point;
+import kz.opencv.core.Rect;
+import kz.opencv.imgproc.Subdiv2D;
+import kz.opencv.test.OpenCVTestCase;
 
 public class Subdiv2DTest extends OpenCVTestCase {
 

@@ -16,7 +16,7 @@ namespace opencv_test
 {
 namespace
 {
-    G_TYPED_KERNEL(GCompoundDoubleAddC, <GMat(GMat, GScalar)>, "org.opencv.test.compound_double_addC")
+    G_TYPED_KERNEL(GCompoundDoubleAddC, <GMat(GMat, GScalar)>, "kz.opencv.test.compound_double_addC")
     {
         static GMatDesc outMeta(GMatDesc in, GScalarDesc) { return in; }
     };
@@ -29,7 +29,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GCompoundAddC, <GMat(GMat, GScalar)>, "org.opencv.test.compound_addC")
+    G_TYPED_KERNEL(GCompoundAddC, <GMat(GMat, GScalar)>, "kz.opencv.test.compound_addC")
     {
         static GMatDesc outMeta(GMatDesc in, GScalarDesc) { return in; }
     };
@@ -45,7 +45,7 @@ namespace
     using GMat3 = std::tuple<GMat,GMat,GMat>;
     using GMat2 = std::tuple<GMat,GMat>;
 
-    G_TYPED_KERNEL_M(GCompoundMergeWithSplit, <GMat3(GMat, GMat, GMat)>, "org.opencv.test.compound_merge_split")
+    G_TYPED_KERNEL_M(GCompoundMergeWithSplit, <GMat3(GMat, GMat, GMat)>, "kz.opencv.test.compound_merge_split")
     {
         static std::tuple<GMatDesc,GMatDesc,GMatDesc> outMeta(GMatDesc a, GMatDesc b, GMatDesc c)
         {
@@ -61,7 +61,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GCompoundAddWithAddC, <GMat(GMat, GMat, GScalar)>, "org.opencv.test.compound_add_with_addc")
+    G_TYPED_KERNEL(GCompoundAddWithAddC, <GMat(GMat, GMat, GScalar)>, "kz.opencv.test.compound_add_with_addc")
     {
         static GMatDesc outMeta(GMatDesc in, GMatDesc, GScalarDesc)
         {
@@ -77,7 +77,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL_M(GCompoundSplitWithAdd, <GMat2(GMat)>, "org.opencv.test.compound_split_with_add")
+    G_TYPED_KERNEL_M(GCompoundSplitWithAdd, <GMat2(GMat)>, "kz.opencv.test.compound_split_with_add")
     {
         static std::tuple<GMatDesc, GMatDesc> outMeta(GMatDesc in)
         {
@@ -97,7 +97,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL_M(GCompoundParallelAddC, <GMat2(GMat, GScalar)>, "org.opencv.test.compound_parallel_addc")
+    G_TYPED_KERNEL_M(GCompoundParallelAddC, <GMat2(GMat, GScalar)>, "kz.opencv.test.compound_parallel_addc")
     {
         static std::tuple<GMatDesc, GMatDesc> outMeta(GMatDesc in, GScalarDesc)
         {
@@ -121,7 +121,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GCompoundAddWithAddCWithDoubleAddC, <GMat(GMat, GMat, GScalar)>, "org.opencv.test.compound_add_with_addC_with_double_addC")
+    G_TYPED_KERNEL(GCompoundAddWithAddCWithDoubleAddC, <GMat(GMat, GMat, GScalar)>, "kz.opencv.test.compound_add_with_addC_with_double_addC")
     {
         static GMatDesc outMeta(GMatDesc in, GMatDesc, GScalarDesc)
         {
@@ -138,7 +138,7 @@ namespace
     };
 
     using GDoubleArray = cv::GArray<double>;
-    G_TYPED_KERNEL(GNegateArray, <GDoubleArray(GDoubleArray)>, "org.opencv.test.negate_array")
+    G_TYPED_KERNEL(GNegateArray, <GDoubleArray(GDoubleArray)>, "kz.opencv.test.negate_array")
     {
         static GArrayDesc outMeta(const GArrayDesc&) { return empty_array_desc(); }
     };
@@ -151,7 +151,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GMaxInArray, <GScalar(GDoubleArray)>, "org.opencv.test.max_in_array")
+    G_TYPED_KERNEL(GMaxInArray, <GScalar(GDoubleArray)>, "kz.opencv.test.max_in_array")
     {
         static GScalarDesc outMeta(const GArrayDesc&) { return empty_scalar_desc(); }
     };
@@ -164,7 +164,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GCompoundMaxInArray, <GScalar(GDoubleArray)>, "org.opencv.test.compound_max_in_array")
+    G_TYPED_KERNEL(GCompoundMaxInArray, <GScalar(GDoubleArray)>, "kz.opencv.test.compound_max_in_array")
     {
         static GScalarDesc outMeta(const GArrayDesc&) { return empty_scalar_desc(); }
     };
@@ -177,7 +177,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GCompoundNegateArray, <GDoubleArray(GDoubleArray)>, "org.opencv.test.compound_negate_array")
+    G_TYPED_KERNEL(GCompoundNegateArray, <GDoubleArray(GDoubleArray)>, "kz.opencv.test.compound_negate_array")
     {
         static GArrayDesc outMeta(const GArrayDesc&) { return empty_array_desc(); }
     };
@@ -190,7 +190,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(SetDiagKernel, <GMat(GMat, GDoubleArray)>, "org.opencv.test.empty_kernel")
+    G_TYPED_KERNEL(SetDiagKernel, <GMat(GMat, GDoubleArray)>, "kz.opencv.test.empty_kernel")
     {
         static GMatDesc outMeta(GMatDesc in, GArrayDesc) { return in; }
     };
@@ -214,7 +214,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GCompoundGMatGArrayGMat, <GMat(GMat, GDoubleArray, GMat)>, "org.opencv.test.compound_gmat_garray_gmat")
+    G_TYPED_KERNEL(GCompoundGMatGArrayGMat, <GMat(GMat, GDoubleArray, GMat)>, "kz.opencv.test.compound_gmat_garray_gmat")
     {
         static GMatDesc outMeta(GMatDesc in, GArrayDesc, GMatDesc) { return in; }
     };
@@ -227,7 +227,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GToInterleaved, <GMat(GMatP)>, "org.opencv.test.to_interleaved")
+    G_TYPED_KERNEL(GToInterleaved, <GMat(GMatP)>, "kz.opencv.test.to_interleaved")
     {
         static GMatDesc outMeta(GMatDesc in)
         {
@@ -237,7 +237,7 @@ namespace
         }
     };
 
-    G_TYPED_KERNEL(GToPlanar, <GMatP(GMat)>, "org.opencv.test.to_planar")
+    G_TYPED_KERNEL(GToPlanar, <GMatP(GMat)>, "kz.opencv.test.to_planar")
     {
         static GMatDesc outMeta(GMatDesc in)
         {
@@ -277,7 +277,7 @@ namespace
     };
 
     G_TYPED_KERNEL(GCompoundToInterleavedToPlanar, <GMatP(GMatP)>,
-                   "org.opencv.test.compound_to_interleaved_to_planar")
+                   "kz.opencv.test.compound_to_interleaved_to_planar")
     {
         static GMatDesc outMeta(GMatDesc in)
         {

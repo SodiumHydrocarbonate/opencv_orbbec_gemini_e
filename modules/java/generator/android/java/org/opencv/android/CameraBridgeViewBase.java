@@ -1,12 +1,12 @@
-package org.opencv.android;
+package kz.opencv.android;
 
 import java.util.List;
 
-import org.opencv.BuildConfig;
-import org.opencv.R;
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.Size;
+import kz.opencv.BuildConfig;
+import kz.opencv.R;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Size;
 
 import android.app.Activity;
 import android.app.AlertDialog;

@@ -1,6 +1,6 @@
 #include "objdetect_converters.hpp"
 
-#define LOG_TAG "org.opencv.objdetect"
+#define LOG_TAG "kz.opencv.objdetect"
 
 void Copy_vector_NativeByteArray_to_List(JNIEnv* env, std::vector<std::string>& vs, jobject list)
 {

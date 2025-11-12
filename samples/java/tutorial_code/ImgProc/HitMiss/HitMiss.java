@@ -1,6 +1,6 @@
-import org.opencv.core.*;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.*;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgproc.Imgproc;
 
 class HitMissRun{
 

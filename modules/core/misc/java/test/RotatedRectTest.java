@@ -1,12 +1,12 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.CvType;
-import org.opencv.core.Point;
-import org.opencv.core.Rect;
-import org.opencv.core.RotatedRect;
-import org.opencv.core.MatOfRotatedRect;
-import org.opencv.core.Size;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Point;
+import kz.opencv.core.Rect;
+import kz.opencv.core.RotatedRect;
+import kz.opencv.core.MatOfRotatedRect;
+import kz.opencv.core.Size;
+import kz.opencv.test.OpenCVTestCase;
 
 import java.util.Arrays;
 import java.util.List;

@@ -1,17 +1,17 @@
-package org.opencv.samples.recorder;
+package kz.opencv.samples.recorder;
 
-import org.opencv.android.CameraActivity;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
-import org.opencv.android.OpenCVLoader;
-import org.opencv.android.Utils;
-import org.opencv.core.Mat;
-import org.opencv.core.Size;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.videoio.VideoCapture;
-import org.opencv.videoio.VideoWriter;
-import org.opencv.android.CameraBridgeViewBase;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
-import org.opencv.videoio.Videoio;
+import kz.opencv.android.CameraActivity;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
+import kz.opencv.android.OpenCVLoader;
+import kz.opencv.android.Utils;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Size;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.videoio.VideoCapture;
+import kz.opencv.videoio.VideoWriter;
+import kz.opencv.android.CameraBridgeViewBase;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
+import kz.opencv.videoio.Videoio;
 
 import android.graphics.Bitmap;
 import android.os.Bundle;

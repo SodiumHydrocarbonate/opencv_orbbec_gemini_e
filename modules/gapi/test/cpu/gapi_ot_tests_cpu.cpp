@@ -76,7 +76,7 @@ namespace cv {
     namespace detail {
         template<> struct CompileArgTag<opencv_test::FrameDetectionsParams> {
             static const char* tag() {
-                return "org.opencv.test.frame_detections_params";
+                return "kz.opencv.test.frame_detections_params";
             }
         };
     } // namespace detail
@@ -84,7 +84,7 @@ namespace cv {
     namespace detail {
         template<> struct CompileArgTag<opencv_test::TrackerReferenceParams> {
             static const char* tag() {
-                return "org.opencv.test.tracker_reference_params";
+                return "kz.opencv.test.tracker_reference_params";
             }
         };
     } // namespace detail

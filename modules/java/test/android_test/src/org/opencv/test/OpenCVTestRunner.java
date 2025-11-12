@@ -1,12 +1,12 @@
-package org.opencv.test;
+package kz.opencv.test;
 
 import java.io.File;
 import java.io.IOException;
 import junit.framework.Assert;
 
-import org.opencv.android.OpenCVLoader;
-import org.opencv.android.Utils;
-import org.opencv.core.Mat;
+import kz.opencv.android.OpenCVLoader;
+import kz.opencv.android.Utils;
+import kz.opencv.core.Mat;
 
 import android.content.Context;
 import android.util.Log;

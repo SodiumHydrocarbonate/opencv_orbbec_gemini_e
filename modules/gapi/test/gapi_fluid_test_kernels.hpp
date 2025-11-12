@@ -44,31 +44,31 @@ G_TYPED_KERNEL(TAddScalarToMat, <GMat(GScalar,GMat)>, "test.fluid.add_scalar_to_
     }
 };
 
-G_TYPED_KERNEL(TBlur1x1, <GMat(GMat,int,Scalar)>, "org.opencv.imgproc.filters.blur1x1"){
+G_TYPED_KERNEL(TBlur1x1, <GMat(GMat,int,Scalar)>, "kz.opencv.imgproc.filters.blur1x1"){
     static GMatDesc outMeta(GMatDesc in, int, Scalar) {
         return in;
     }
 };
 
-G_TYPED_KERNEL(TBlur3x3, <GMat(GMat,int,Scalar)>, "org.opencv.imgproc.filters.blur3x3"){
+G_TYPED_KERNEL(TBlur3x3, <GMat(GMat,int,Scalar)>, "kz.opencv.imgproc.filters.blur3x3"){
     static GMatDesc outMeta(GMatDesc in, int, Scalar) {
         return in;
     }
 };
 
-G_TYPED_KERNEL(TBlur5x5, <GMat(GMat,int,Scalar)>, "org.opencv.imgproc.filters.blur5x5"){
+G_TYPED_KERNEL(TBlur5x5, <GMat(GMat,int,Scalar)>, "kz.opencv.imgproc.filters.blur5x5"){
     static GMatDesc outMeta(GMatDesc in, int, Scalar) {
         return in;
     }
 };
 
-G_TYPED_KERNEL(TBlur3x3_2lpi, <GMat(GMat,int,Scalar)>, "org.opencv.imgproc.filters.blur3x3_2lpi"){
+G_TYPED_KERNEL(TBlur3x3_2lpi, <GMat(GMat,int,Scalar)>, "kz.opencv.imgproc.filters.blur3x3_2lpi"){
     static GMatDesc outMeta(GMatDesc in, int, Scalar) {
         return in;
     }
 };
 
-G_TYPED_KERNEL(TBlur5x5_2lpi, <GMat(GMat,int,Scalar)>, "org.opencv.imgproc.filters.blur5x5_2lpi"){
+G_TYPED_KERNEL(TBlur5x5_2lpi, <GMat(GMat,int,Scalar)>, "kz.opencv.imgproc.filters.blur5x5_2lpi"){
     static GMatDesc outMeta(GMatDesc in, int, Scalar) {
         return in;
     }

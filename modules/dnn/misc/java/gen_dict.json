@@ -7,7 +7,7 @@
             "jni_var": "MatShape %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfInt"
+            "j_import": "kz.opencv.core.MatOfInt"
         },
         "vector_MatShape": {
             "j_type": "List<MatOfInt>",
@@ -16,7 +16,7 @@
             "jni_var": "std::vector< MatShape > %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfInt"
+            "j_import": "kz.opencv.core.MatOfInt"
         },
         "vector_vector_MatShape": {
             "j_type": "List<List<MatOfInt>>",
@@ -25,7 +25,7 @@
             "jni_var": "std::vector< std::vector<MatShape> > %(n)s",
             "suffix": "J",
             "v_type": "vector_Mat",
-            "j_import": "org.opencv.core.MatOfInt"
+            "j_import": "kz.opencv.core.MatOfInt"
         },
         "vector_size_t": {
             "j_type": "MatOfDouble",
@@ -34,7 +34,7 @@
             "jni_var": "std::vector<size_t> %(n)s",
             "suffix": "J",
             "v_type": "Mat",
-            "j_import": "org.opencv.core.MatOfDouble"
+            "j_import": "kz.opencv.core.MatOfDouble"
         },
         "vector_Ptr_Layer": {
             "j_type": "List<Layer>",
@@ -43,7 +43,7 @@
             "jni_var": "std::vector< Ptr<cv::dnn::Layer> > %(n)s",
             "suffix": "Ljava_util_List",
             "v_type": "vector_Layer",
-            "j_import": "org.opencv.dnn.Layer"
+            "j_import": "kz.opencv.dnn.Layer"
         },
         "vector_Target": {
             "j_type": "List<Integer>",
@@ -66,7 +66,7 @@
             "jni_name": "(*(*(Ptr<cv::dnn::DictValue>*)%(n)s_nativeObj))",
             "jni_type": "jlong",
             "suffix": "J",
-            "j_import": "org.opencv.dnn.DictValue"
+            "j_import": "kz.opencv.dnn.DictValue"
         }
     }
 }

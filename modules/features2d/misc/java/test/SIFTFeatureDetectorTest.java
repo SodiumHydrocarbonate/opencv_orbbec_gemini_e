@@ -1,6 +1,6 @@
-package org.opencv.test.features2d;
+package kz.opencv.test.features2d;
 
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestCase;
 
 public class SIFTFeatureDetectorTest extends OpenCVTestCase {
 

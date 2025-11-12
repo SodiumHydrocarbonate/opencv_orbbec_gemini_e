@@ -1,11 +1,11 @@
-package org.opencv.samples.tutorial3;
+package kz.opencv.samples.tutorial3;
 
 import java.io.FileOutputStream;
 import java.io.OutputStream;
 import java.util.List;
 import java.util.Objects;
 
-import org.opencv.android.JavaCameraView;
+import kz.opencv.android.JavaCameraView;
 
 import android.content.ContentResolver;
 import android.content.ContentValues;

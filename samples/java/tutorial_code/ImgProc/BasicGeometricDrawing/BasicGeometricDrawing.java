@@ -1,7 +1,7 @@
-import org.opencv.core.*;
-import org.opencv.core.Point;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.*;
+import kz.opencv.core.Point;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgproc.Imgproc;
 
 import java.util.*;
 import java.util.List;

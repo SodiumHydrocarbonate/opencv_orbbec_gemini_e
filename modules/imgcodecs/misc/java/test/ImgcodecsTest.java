@@ -1,13 +1,13 @@
-package org.opencv.test.imgcodecs;
+package kz.opencv.test.imgcodecs;
 
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfByte;
-import org.opencv.core.MatOfInt;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgcodecs.Animation;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.test.OpenCVTestRunner;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfByte;
+import kz.opencv.core.MatOfInt;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgcodecs.Animation;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestRunner;
 
 import java.util.ArrayList;
 import java.util.List;

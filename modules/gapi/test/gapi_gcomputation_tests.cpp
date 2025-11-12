@@ -17,7 +17,7 @@ namespace opencv_test
 
   namespace
   {
-      G_TYPED_KERNEL(CustomResize, <cv::GMat(cv::GMat, cv::Size, double, double, int)>, "org.opencv.customk.resize")
+      G_TYPED_KERNEL(CustomResize, <cv::GMat(cv::GMat, cv::Size, double, double, int)>, "kz.opencv.customk.resize")
       {
           static cv::GMatDesc outMeta(cv::GMatDesc in, cv::Size sz, double fx, double fy, int) {
               if (sz.width != 0 && sz.height != 0)

@@ -37,7 +37,7 @@ namespace detail {
 
     template<> struct CompileArgTag<cv::gapi::calib3d::cpu::StereoInitParam> {
     static const char* tag() {
-        return "org.opencv.stereoInit";
+        return "kz.opencv.stereoInit";
     }
 };
 

@@ -1,14 +1,14 @@
-package org.opencv.test.video;
+package kz.opencv.test.video;
 
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfByte;
-import org.opencv.core.MatOfFloat;
-import org.opencv.core.MatOfPoint2f;
-import org.opencv.core.Point;
-import org.opencv.core.Size;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.video.Video;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfByte;
+import kz.opencv.core.MatOfFloat;
+import kz.opencv.core.MatOfPoint2f;
+import kz.opencv.core.Point;
+import kz.opencv.core.Size;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.video.Video;
 
 public class VideoTest extends OpenCVTestCase {
 

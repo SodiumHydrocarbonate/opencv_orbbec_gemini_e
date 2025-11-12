@@ -1,11 +1,11 @@
-package org.opencv.samples.puzzle15;
+package kz.opencv.samples.puzzle15;
 
-import org.opencv.android.CameraActivity;
-import org.opencv.android.OpenCVLoader;
-import org.opencv.core.Mat;
-import org.opencv.android.CameraBridgeViewBase;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewListener;
-import org.opencv.android.JavaCameraView;
+import kz.opencv.android.CameraActivity;
+import kz.opencv.android.OpenCVLoader;
+import kz.opencv.core.Mat;
+import kz.opencv.android.CameraBridgeViewBase;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewListener;
+import kz.opencv.android.JavaCameraView;
 
 import android.os.Bundle;
 import android.util.Log;

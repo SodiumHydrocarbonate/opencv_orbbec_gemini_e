@@ -1,4 +1,4 @@
-package org.opencv.core;
+package kz.opencv.core;
 
 import java.util.Arrays;
 import java.util.List;

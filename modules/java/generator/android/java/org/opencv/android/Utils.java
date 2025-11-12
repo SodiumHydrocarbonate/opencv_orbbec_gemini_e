@@ -1,12 +1,12 @@
-package org.opencv.android;
+package kz.opencv.android;
 
 import android.content.Context;
 import android.graphics.Bitmap;
 
-import org.opencv.core.CvException;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.core.CvException;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.imgcodecs.Imgcodecs;
 
 import java.io.ByteArrayOutputStream;
 import java.io.File;

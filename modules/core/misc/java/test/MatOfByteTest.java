@@ -1,15 +1,15 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
 import java.util.Arrays;
 
-import org.opencv.core.Core;
-import org.opencv.core.CvException;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfByte;
-import org.opencv.core.MatOfDouble;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvException;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfByte;
+import kz.opencv.core.MatOfDouble;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.imgcodecs.Imgcodecs;
 
 public class MatOfByteTest extends OpenCVTestCase {
 

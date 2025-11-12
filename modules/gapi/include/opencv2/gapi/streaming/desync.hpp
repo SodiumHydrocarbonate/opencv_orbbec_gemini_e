@@ -23,7 +23,7 @@ namespace streaming {
 namespace detail {
 struct GDesync {
     static const char *id() {
-        return "org.opencv.streaming.desync";
+        return "kz.opencv.streaming.desync";
     }
 
     // An universal yield for desync.

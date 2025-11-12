@@ -1,7 +1,7 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.TermCriteria;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.TermCriteria;
+import kz.opencv.test.OpenCVTestCase;
 
 public class TermCriteriaTest extends OpenCVTestCase {
 

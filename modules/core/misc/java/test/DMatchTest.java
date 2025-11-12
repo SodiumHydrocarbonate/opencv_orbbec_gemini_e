@@ -1,6 +1,6 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.DMatch;
+import kz.opencv.core.DMatch;
 
 import junit.framework.TestCase;
 

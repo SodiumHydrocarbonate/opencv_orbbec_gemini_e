@@ -1,6 +1,6 @@
-package org.opencv.samples.cameracalibration;
+package kz.opencv.samples.cameracalibration;
 
-import org.opencv.core.Mat;
+import kz.opencv.core.Mat;
 
 import android.app.Activity;
 import android.content.Context;

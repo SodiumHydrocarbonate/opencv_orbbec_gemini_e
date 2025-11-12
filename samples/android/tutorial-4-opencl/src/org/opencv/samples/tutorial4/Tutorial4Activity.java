@@ -1,4 +1,4 @@
-package org.opencv.samples.tutorial4;
+package kz.opencv.samples.tutorial4;
 
 import android.content.pm.ActivityInfo;
 import android.os.Bundle;
@@ -9,7 +9,7 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.widget.TextView;
 
-import org.opencv.android.CameraActivity;
+import kz.opencv.android.CameraActivity;
 
 public class Tutorial4Activity extends CameraActivity {
 

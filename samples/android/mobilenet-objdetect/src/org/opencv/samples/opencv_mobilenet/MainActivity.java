@@ -1,4 +1,4 @@
-package org.opencv.samples.opencv_mobilenet;
+package kz.opencv.samples.opencv_mobilenet;
 /*
 // snippet was added for Android tutorial
 //! [mobilenet_tutorial_package]
@@ -12,20 +12,20 @@ import android.os.Bundle;
 import android.util.Log;
 import android.widget.Toast;
 
-import org.opencv.android.CameraActivity;
-import org.opencv.android.CameraBridgeViewBase;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
-import org.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
-import org.opencv.android.OpenCVLoader;
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfByte;
-import org.opencv.core.Point;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.dnn.Net;
-import org.opencv.dnn.Dnn;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.android.CameraActivity;
+import kz.opencv.android.CameraBridgeViewBase;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewFrame;
+import kz.opencv.android.CameraBridgeViewBase.CvCameraViewListener2;
+import kz.opencv.android.OpenCVLoader;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfByte;
+import kz.opencv.core.Point;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.dnn.Net;
+import kz.opencv.dnn.Dnn;
+import kz.opencv.imgproc.Imgproc;
 
 import java.io.InputStream;
 import java.io.IOException;

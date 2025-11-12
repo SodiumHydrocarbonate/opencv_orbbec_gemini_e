@@ -1,17 +1,17 @@
-package org.opencv.test.dnn;
+package kz.opencv.test.dnn;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.core.Range;
-import org.opencv.dnn.Dnn;
-import org.opencv.dnn.Image2BlobParams;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.core.Range;
+import kz.opencv.dnn.Dnn;
+import kz.opencv.dnn.Image2BlobParams;
+import kz.opencv.test.OpenCVTestCase;
 
 public class DnnBlobFromImageWithParamsTest extends OpenCVTestCase {
 

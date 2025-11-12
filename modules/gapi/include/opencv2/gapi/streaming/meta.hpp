@@ -19,14 +19,14 @@ namespace streaming {
 
 // FIXME: the name is debatable
 namespace meta_tag {
-static constexpr const char * timestamp = "org.opencv.gapi.meta.timestamp";
-static constexpr const char * seq_id    = "org.opencv.gapi.meta.seq_id";
+static constexpr const char * timestamp = "kz.opencv.gapi.meta.timestamp";
+static constexpr const char * seq_id    = "kz.opencv.gapi.meta.seq_id";
 } // namespace meta_tag
 
 namespace detail {
 struct GMeta {
     static const char *id() {
-        return "org.opencv.streaming.meta";
+        return "kz.opencv.streaming.meta";
     }
     // A universal yield for meta(), same as in GDesync
     template<typename... R, int... IIs>

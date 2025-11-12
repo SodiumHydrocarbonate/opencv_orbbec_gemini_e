@@ -1,6 +1,6 @@
-package org.opencv.test.calib3d;
+package kz.opencv.test.calib3d;
 
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestCase;
 
 public class StereoBMTest extends OpenCVTestCase {
 

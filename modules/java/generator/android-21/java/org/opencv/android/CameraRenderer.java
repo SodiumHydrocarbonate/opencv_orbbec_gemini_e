@@ -1,4 +1,4 @@
-package org.opencv.android;
+package kz.opencv.android;
 
 import java.io.IOException;
 import java.util.List;

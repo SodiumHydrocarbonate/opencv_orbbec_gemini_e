@@ -307,10 +307,10 @@ class Builder:
         dstdir = self.docdest
         # HACK: create stubs for auto-generated files to satisfy imports
         with open(os.path.join(srcdir, 'org', 'opencv', 'BuildConfig.java'), 'wt') as fs:
-            fs.write("package org.opencv;\n public class BuildConfig {\n}")
+            fs.write("package kz.opencv;\n public class BuildConfig {\n}")
             fs.close()
         with open(os.path.join(srcdir, 'org', 'opencv', 'R.java'), 'wt') as fs:
-            fs.write("package org.opencv;\n public class R {\n}")
+            fs.write("package kz.opencv;\n public class R {\n}")
             fs.close()
 
         # synchronize with modules/java/jar/build.xml.in

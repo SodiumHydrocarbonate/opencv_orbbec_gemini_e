@@ -1,8 +1,8 @@
-package org.opencv.highgui;
+package kz.opencv.highgui;
 
-import org.opencv.core.Mat;
-import org.opencv.core.Size;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Size;
+import kz.opencv.imgproc.Imgproc;
 
 import javax.swing.*;
 import java.awt.*;

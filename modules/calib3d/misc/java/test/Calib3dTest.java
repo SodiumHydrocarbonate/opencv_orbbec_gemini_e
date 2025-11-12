@@ -1,19 +1,19 @@
-package org.opencv.test.calib3d;
+package kz.opencv.test.calib3d;
 
 import java.util.ArrayList;
 
-import org.opencv.calib3d.Calib3d;
-import org.opencv.core.Core;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfDouble;
-import org.opencv.core.MatOfPoint2f;
-import org.opencv.core.MatOfPoint3f;
-import org.opencv.core.Point;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.imgproc.Imgproc;
+import kz.opencv.calib3d.Calib3d;
+import kz.opencv.core.Core;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfDouble;
+import kz.opencv.core.MatOfPoint2f;
+import kz.opencv.core.MatOfPoint3f;
+import kz.opencv.core.Point;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.imgproc.Imgproc;
 
 public class Calib3dTest extends OpenCVTestCase {
 

@@ -1,4 +1,4 @@
-package org.opencv.imgproc;
+package kz.opencv.imgproc;
 
 //javadoc:Moments
 public class Moments {

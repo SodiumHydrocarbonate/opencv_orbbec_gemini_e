@@ -269,7 +269,7 @@ struct InferAPIList2 {
 // a particular backend, not by a network itself.
 struct GInferBase {
     static constexpr const char * id() {
-        return "org.opencv.dnn.infer";            // Universal stub
+        return "kz.opencv.dnn.infer";            // Universal stub
     }
     static GMetaArgs getOutMeta(const GMetaArgs &, const GArgs &) {
         return GMetaArgs{};                       // One more universal stub
@@ -280,7 +280,7 @@ struct GInferBase {
 // All notes from "Infer" kernel apply here as well.
 struct GInferROIBase {
     static constexpr const char * id() {
-        return "org.opencv.dnn.infer-roi";        // Universal stub
+        return "kz.opencv.dnn.infer-roi";        // Universal stub
     }
     static GMetaArgs getOutMeta(const GMetaArgs &, const GArgs &) {
         return GMetaArgs{};                       // One more universal stub
@@ -291,7 +291,7 @@ struct GInferROIBase {
 // All notes from "Infer" kernel apply here as well.
 struct GInferListBase {
     static constexpr const char * id() {
-        return "org.opencv.dnn.infer-roi-list-1"; // Universal stub
+        return "kz.opencv.dnn.infer-roi-list-1"; // Universal stub
     }
     static GMetaArgs getOutMeta(const GMetaArgs &, const GArgs &) {
         return GMetaArgs{};                       // One more universal stub
@@ -302,7 +302,7 @@ struct GInferListBase {
 // All notes from "Infer" kernel apply here as well.
 struct GInferList2Base {
     static constexpr const char * id() {
-        return "org.opencv.dnn.infer-roi-list-2"; // Universal stub
+        return "kz.opencv.dnn.infer-roi-list-2"; // Universal stub
     }
     static GMetaArgs getOutMeta(const GMetaArgs &, const GArgs &) {
         return GMetaArgs{};                       // One more universal stub

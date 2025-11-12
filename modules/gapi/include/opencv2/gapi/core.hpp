@@ -42,7 +42,7 @@ namespace core {
     using GMat4 = std::tuple<GMat,GMat,GMat,GMat>;
     using GMatScalar  = std::tuple<GMat, GScalar>;
 
-    G_TYPED_KERNEL(GAdd, <GMat(GMat, GMat, int)>, "org.opencv.core.math.add") {
+    G_TYPED_KERNEL(GAdd, <GMat(GMat, GMat, int)>, "kz.opencv.core.math.add") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc b, int ddepth) {
             if (ddepth == -1)
             {
@@ -58,14 +58,14 @@ namespace core {
         }
     };
 
-    G_TYPED_KERNEL(GAddC, <GMat(GMat, GScalar, int)>, "org.opencv.core.math.addC") {
+    G_TYPED_KERNEL(GAddC, <GMat(GMat, GScalar, int)>, "kz.opencv.core.math.addC") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc, int ddepth) {
             GAPI_Assert(a.chan <= 4);
             return a.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GSub, <GMat(GMat, GMat, int)>, "org.opencv.core.math.sub") {
+    G_TYPED_KERNEL(GSub, <GMat(GMat, GMat, int)>, "kz.opencv.core.math.sub") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc b, int ddepth) {
             if (ddepth == -1)
             {
@@ -79,43 +79,43 @@ namespace core {
         }
     };
 
-    G_TYPED_KERNEL(GSubC, <GMat(GMat, GScalar, int)>, "org.opencv.core.math.subC") {
+    G_TYPED_KERNEL(GSubC, <GMat(GMat, GScalar, int)>, "kz.opencv.core.math.subC") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc, int ddepth) {
             return a.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GSubRC,<GMat(GScalar, GMat, int)>, "org.opencv.core.math.subRC") {
+    G_TYPED_KERNEL(GSubRC,<GMat(GScalar, GMat, int)>, "kz.opencv.core.math.subRC") {
         static GMatDesc outMeta(GScalarDesc, GMatDesc b, int ddepth) {
             return b.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GMul, <GMat(GMat, GMat, double, int)>, "org.opencv.core.math.mul") {
+    G_TYPED_KERNEL(GMul, <GMat(GMat, GMat, double, int)>, "kz.opencv.core.math.mul") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc, double, int ddepth) {
             return a.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GMulCOld, <GMat(GMat, double, int)>, "org.opencv.core.math.mulCOld") {
+    G_TYPED_KERNEL(GMulCOld, <GMat(GMat, double, int)>, "kz.opencv.core.math.mulCOld") {
         static GMatDesc outMeta(GMatDesc a, double, int ddepth) {
             return a.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GMulC, <GMat(GMat, GScalar, int)>, "org.opencv.core.math.mulC") {
+    G_TYPED_KERNEL(GMulC, <GMat(GMat, GScalar, int)>, "kz.opencv.core.math.mulC") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc, int ddepth) {
             return a.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GMulS, <GMat(GMat, GScalar)>, "org.opencv.core.math.muls") {
+    G_TYPED_KERNEL(GMulS, <GMat(GMat, GScalar)>, "kz.opencv.core.math.muls") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a;
         }
     }; // FIXME: Merge with MulC
 
-    G_TYPED_KERNEL(GDiv, <GMat(GMat, GMat, double, int)>, "org.opencv.core.math.div") {
+    G_TYPED_KERNEL(GDiv, <GMat(GMat, GMat, double, int)>, "kz.opencv.core.math.div") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc b, double, int ddepth) {
             if (ddepth == -1)
             {
@@ -126,206 +126,206 @@ namespace core {
         }
     };
 
-    G_TYPED_KERNEL(GDivC, <GMat(GMat, GScalar, double, int)>, "org.opencv.core.math.divC") {
+    G_TYPED_KERNEL(GDivC, <GMat(GMat, GScalar, double, int)>, "kz.opencv.core.math.divC") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc, double, int ddepth) {
             return a.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GDivRC, <GMat(GScalar, GMat, double, int)>, "org.opencv.core.math.divRC") {
+    G_TYPED_KERNEL(GDivRC, <GMat(GScalar, GMat, double, int)>, "kz.opencv.core.math.divRC") {
         static GMatDesc outMeta(GScalarDesc, GMatDesc b, double, int ddepth) {
             return b.withDepth(ddepth);
         }
     };
 
-    G_TYPED_KERNEL(GMean, <GScalar(GMat)>, "org.opencv.core.math.mean") {
+    G_TYPED_KERNEL(GMean, <GScalar(GMat)>, "kz.opencv.core.math.mean") {
         static GScalarDesc outMeta(GMatDesc) {
             return empty_scalar_desc();
         }
     };
 
-    G_TYPED_KERNEL_M(GPolarToCart, <GMat2(GMat, GMat, bool)>, "org.opencv.core.math.polarToCart") {
+    G_TYPED_KERNEL_M(GPolarToCart, <GMat2(GMat, GMat, bool)>, "kz.opencv.core.math.polarToCart") {
         static std::tuple<GMatDesc, GMatDesc> outMeta(GMatDesc, GMatDesc a, bool) {
             return std::make_tuple(a, a);
         }
     };
 
-    G_TYPED_KERNEL_M(GCartToPolar, <GMat2(GMat, GMat, bool)>, "org.opencv.core.math.cartToPolar") {
+    G_TYPED_KERNEL_M(GCartToPolar, <GMat2(GMat, GMat, bool)>, "kz.opencv.core.math.cartToPolar") {
         static std::tuple<GMatDesc, GMatDesc> outMeta(GMatDesc x, GMatDesc, bool) {
             return std::make_tuple(x, x);
         }
     };
 
-    G_TYPED_KERNEL(GPhase, <GMat(GMat, GMat, bool)>, "org.opencv.core.math.phase") {
+    G_TYPED_KERNEL(GPhase, <GMat(GMat, GMat, bool)>, "kz.opencv.core.math.phase") {
         static GMatDesc outMeta(const GMatDesc &inx, const GMatDesc &, bool) {
             return inx;
         }
     };
 
-    G_TYPED_KERNEL(GMask, <GMat(GMat,GMat)>, "org.opencv.core.pixelwise.mask") {
+    G_TYPED_KERNEL(GMask, <GMat(GMat,GMat)>, "kz.opencv.core.pixelwise.mask") {
         static GMatDesc outMeta(GMatDesc in, GMatDesc) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GCmpGT, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.compare.cmpGT") {
+    G_TYPED_KERNEL(GCmpGT, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.compare.cmpGT") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpGE, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.compare.cmpGE") {
+    G_TYPED_KERNEL(GCmpGE, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.compare.cmpGE") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpLE, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.compare.cmpLE") {
+    G_TYPED_KERNEL(GCmpLE, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.compare.cmpLE") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpLT, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.compare.cmpLT") {
+    G_TYPED_KERNEL(GCmpLT, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.compare.cmpLT") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpEQ, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.compare.cmpEQ") {
+    G_TYPED_KERNEL(GCmpEQ, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.compare.cmpEQ") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpNE, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.compare.cmpNE") {
+    G_TYPED_KERNEL(GCmpNE, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.compare.cmpNE") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpGTScalar, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.compare.cmpGTScalar") {
+    G_TYPED_KERNEL(GCmpGTScalar, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.compare.cmpGTScalar") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpGEScalar, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.compare.cmpGEScalar") {
+    G_TYPED_KERNEL(GCmpGEScalar, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.compare.cmpGEScalar") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpLEScalar, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.compare.cmpLEScalar") {
+    G_TYPED_KERNEL(GCmpLEScalar, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.compare.cmpLEScalar") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpLTScalar, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.compare.cmpLTScalar") {
+    G_TYPED_KERNEL(GCmpLTScalar, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.compare.cmpLTScalar") {
     static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpEQScalar, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.compare.cmpEQScalar") {
+    G_TYPED_KERNEL(GCmpEQScalar, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.compare.cmpEQScalar") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GCmpNEScalar, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.compare.cmpNEScalar") {
+    G_TYPED_KERNEL(GCmpNEScalar, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.compare.cmpNEScalar") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a.withDepth(CV_8U);
         }
     };
 
-    G_TYPED_KERNEL(GAnd, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.bitwise_and") {
+    G_TYPED_KERNEL(GAnd, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.bitwise_and") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GAndS, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.bitwise_andS") {
+    G_TYPED_KERNEL(GAndS, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.bitwise_andS") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GOr, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.bitwise_or") {
+    G_TYPED_KERNEL(GOr, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.bitwise_or") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GOrS, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.bitwise_orS") {
+    G_TYPED_KERNEL(GOrS, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.bitwise_orS") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GXor, <GMat(GMat, GMat)>, "org.opencv.core.pixelwise.bitwise_xor") {
+    G_TYPED_KERNEL(GXor, <GMat(GMat, GMat)>, "kz.opencv.core.pixelwise.bitwise_xor") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GXorS, <GMat(GMat, GScalar)>, "org.opencv.core.pixelwise.bitwise_xorS") {
+    G_TYPED_KERNEL(GXorS, <GMat(GMat, GScalar)>, "kz.opencv.core.pixelwise.bitwise_xorS") {
         static GMatDesc outMeta(GMatDesc a, GScalarDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GNot, <GMat(GMat)>, "org.opencv.core.pixelwise.bitwise_not") {
+    G_TYPED_KERNEL(GNot, <GMat(GMat)>, "kz.opencv.core.pixelwise.bitwise_not") {
         static GMatDesc outMeta(GMatDesc a) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GSelect, <GMat(GMat, GMat, GMat)>, "org.opencv.core.pixelwise.select") {
+    G_TYPED_KERNEL(GSelect, <GMat(GMat, GMat, GMat)>, "kz.opencv.core.pixelwise.select") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc, GMatDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GMin, <GMat(GMat, GMat)>, "org.opencv.core.matrixop.min") {
+    G_TYPED_KERNEL(GMin, <GMat(GMat, GMat)>, "kz.opencv.core.matrixop.min") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GMax, <GMat(GMat, GMat)>, "org.opencv.core.matrixop.max") {
+    G_TYPED_KERNEL(GMax, <GMat(GMat, GMat)>, "kz.opencv.core.matrixop.max") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GAbsDiff, <GMat(GMat, GMat)>, "org.opencv.core.matrixop.absdiff") {
+    G_TYPED_KERNEL(GAbsDiff, <GMat(GMat, GMat)>, "kz.opencv.core.matrixop.absdiff") {
         static GMatDesc outMeta(GMatDesc a, GMatDesc) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GAbsDiffC, <GMat(GMat,GScalar)>, "org.opencv.core.matrixop.absdiffC") {
+    G_TYPED_KERNEL(GAbsDiffC, <GMat(GMat,GScalar)>, "kz.opencv.core.matrixop.absdiffC") {
         static GMatDesc outMeta(const GMatDesc& a, const GScalarDesc&) {
             return a;
         }
     };
 
-    G_TYPED_KERNEL(GSum, <GScalar(GMat)>, "org.opencv.core.matrixop.sum") {
+    G_TYPED_KERNEL(GSum, <GScalar(GMat)>, "kz.opencv.core.matrixop.sum") {
         static GScalarDesc outMeta(GMatDesc) {
             return empty_scalar_desc();
         }
     };
 
-    G_TYPED_KERNEL(GCountNonZero, <GOpaque<int>(GMat)>, "org.opencv.core.matrixop.countNonZero") {
+    G_TYPED_KERNEL(GCountNonZero, <GOpaque<int>(GMat)>, "kz.opencv.core.matrixop.countNonZero") {
         static GOpaqueDesc outMeta(GMatDesc in) {
             GAPI_Assert(in.chan == 1);
             return empty_gopaque_desc();
         }
     };
 
-    G_TYPED_KERNEL(GAddW, <GMat(GMat, double, GMat, double, double, int)>, "org.opencv.core.matrixop.addweighted") {
+    G_TYPED_KERNEL(GAddW, <GMat(GMat, double, GMat, double, double, int)>, "kz.opencv.core.matrixop.addweighted") {
         static GMatDesc outMeta(GMatDesc a, double, GMatDesc b, double, double, int ddepth) {
             if (ddepth == -1)
             {
@@ -341,51 +341,51 @@ namespace core {
         }
     };
 
-    G_TYPED_KERNEL(GNormL1, <GScalar(GMat)>, "org.opencv.core.matrixop.norml1") {
+    G_TYPED_KERNEL(GNormL1, <GScalar(GMat)>, "kz.opencv.core.matrixop.norml1") {
         static GScalarDesc outMeta(GMatDesc) {
             return empty_scalar_desc();
         }
     };
 
-    G_TYPED_KERNEL(GNormL2, <GScalar(GMat)>, "org.opencv.core.matrixop.norml2") {
+    G_TYPED_KERNEL(GNormL2, <GScalar(GMat)>, "kz.opencv.core.matrixop.norml2") {
         static GScalarDesc outMeta(GMatDesc) {
             return empty_scalar_desc();
         }
     };
 
-    G_TYPED_KERNEL(GNormInf, <GScalar(GMat)>, "org.opencv.core.matrixop.norminf") {
+    G_TYPED_KERNEL(GNormInf, <GScalar(GMat)>, "kz.opencv.core.matrixop.norminf") {
         static GScalarDesc outMeta(GMatDesc) {
             return empty_scalar_desc();
         }
     };
 
-    G_TYPED_KERNEL_M(GIntegral, <GMat2(GMat, int, int)>, "org.opencv.core.matrixop.integral") {
+    G_TYPED_KERNEL_M(GIntegral, <GMat2(GMat, int, int)>, "kz.opencv.core.matrixop.integral") {
         static std::tuple<GMatDesc, GMatDesc> outMeta(GMatDesc in, int sd, int sqd) {
             return std::make_tuple(in.withSizeDelta(1,1).withDepth(sd),
                                    in.withSizeDelta(1,1).withDepth(sqd));
         }
     };
 
-    G_TYPED_KERNEL(GThreshold, <GMat(GMat, GScalar, GScalar, int)>, "org.opencv.core.matrixop.threshold") {
+    G_TYPED_KERNEL(GThreshold, <GMat(GMat, GScalar, GScalar, int)>, "kz.opencv.core.matrixop.threshold") {
         static GMatDesc outMeta(GMatDesc in, GScalarDesc, GScalarDesc, int) {
             return in;
         }
     };
 
 
-    G_TYPED_KERNEL_M(GThresholdOT, <GMatScalar(GMat, GScalar, int)>, "org.opencv.core.matrixop.thresholdOT") {
+    G_TYPED_KERNEL_M(GThresholdOT, <GMatScalar(GMat, GScalar, int)>, "kz.opencv.core.matrixop.thresholdOT") {
         static std::tuple<GMatDesc,GScalarDesc> outMeta(GMatDesc in, GScalarDesc, int) {
             return std::make_tuple(in, empty_scalar_desc());
         }
     };
 
-    G_TYPED_KERNEL(GInRange, <GMat(GMat, GScalar, GScalar)>, "org.opencv.core.matrixop.inrange") {
+    G_TYPED_KERNEL(GInRange, <GMat(GMat, GScalar, GScalar)>, "kz.opencv.core.matrixop.inrange") {
         static GMatDesc outMeta(GMatDesc in, GScalarDesc, GScalarDesc) {
             return in.withType(CV_8U, 1);
         }
     };
 
-    G_TYPED_KERNEL_M(GSplit3, <GMat3(GMat)>, "org.opencv.core.transform.split3") {
+    G_TYPED_KERNEL_M(GSplit3, <GMat3(GMat)>, "kz.opencv.core.transform.split3") {
         static std::tuple<GMatDesc, GMatDesc, GMatDesc> outMeta(GMatDesc in) {
             const auto out_depth = in.depth;
             const auto out_desc  = in.withType(out_depth, 1);
@@ -393,7 +393,7 @@ namespace core {
         }
     };
 
-    G_TYPED_KERNEL_M(GSplit4, <GMat4(GMat)>,"org.opencv.core.transform.split4") {
+    G_TYPED_KERNEL_M(GSplit4, <GMat4(GMat)>,"kz.opencv.core.transform.split4") {
         static std::tuple<GMatDesc, GMatDesc, GMatDesc, GMatDesc> outMeta(GMatDesc in) {
             const auto out_depth = in.depth;
             const auto out_desc = in.withType(out_depth, 1);
@@ -401,77 +401,77 @@ namespace core {
         }
     };
 
-    G_TYPED_KERNEL(GMerge3, <GMat(GMat,GMat,GMat)>, "org.opencv.core.transform.merge3") {
+    G_TYPED_KERNEL(GMerge3, <GMat(GMat,GMat,GMat)>, "kz.opencv.core.transform.merge3") {
         static GMatDesc outMeta(GMatDesc in, GMatDesc, GMatDesc) {
             // Preserve depth and add channel component
             return in.withType(in.depth, 3);
         }
     };
 
-    G_TYPED_KERNEL(GMerge4, <GMat(GMat,GMat,GMat,GMat)>, "org.opencv.core.transform.merge4") {
+    G_TYPED_KERNEL(GMerge4, <GMat(GMat,GMat,GMat,GMat)>, "kz.opencv.core.transform.merge4") {
         static GMatDesc outMeta(GMatDesc in, GMatDesc, GMatDesc, GMatDesc) {
             // Preserve depth and add channel component
             return in.withType(in.depth, 4);
         }
     };
 
-    G_TYPED_KERNEL(GRemap, <GMat(GMat, Mat, Mat, int, int, Scalar)>, "org.opencv.core.transform.remap") {
+    G_TYPED_KERNEL(GRemap, <GMat(GMat, Mat, Mat, int, int, Scalar)>, "kz.opencv.core.transform.remap") {
         static GMatDesc outMeta(GMatDesc in, Mat m1, Mat, int, int, Scalar) {
             return in.withSize(m1.size());
         }
     };
 
-    G_TYPED_KERNEL(GFlip, <GMat(GMat, int)>, "org.opencv.core.transform.flip") {
+    G_TYPED_KERNEL(GFlip, <GMat(GMat, int)>, "kz.opencv.core.transform.flip") {
         static GMatDesc outMeta(GMatDesc in, int) {
             return in;
         }
     };
 
     // TODO: eliminate the need in this kernel (streaming)
-    G_TYPED_KERNEL(GCrop, <GMat(GMat, Rect)>, "org.opencv.core.transform.crop") {
+    G_TYPED_KERNEL(GCrop, <GMat(GMat, Rect)>, "kz.opencv.core.transform.crop") {
         static GMatDesc outMeta(GMatDesc in, Rect rc) {
             return in.withSize(Size(rc.width, rc.height));
         }
     };
 
-    G_TYPED_KERNEL(GConcatHor, <GMat(GMat, GMat)>, "org.opencv.imgproc.transform.concatHor") {
+    G_TYPED_KERNEL(GConcatHor, <GMat(GMat, GMat)>, "kz.opencv.imgproc.transform.concatHor") {
         static GMatDesc outMeta(GMatDesc l, GMatDesc r) {
             return l.withSizeDelta(+r.size.width, 0);
         }
     };
 
-    G_TYPED_KERNEL(GConcatVert, <GMat(GMat, GMat)>, "org.opencv.imgproc.transform.concatVert") {
+    G_TYPED_KERNEL(GConcatVert, <GMat(GMat, GMat)>, "kz.opencv.imgproc.transform.concatVert") {
         static GMatDesc outMeta(GMatDesc t, GMatDesc b) {
             return t.withSizeDelta(0, +b.size.height);
         }
     };
 
-    G_TYPED_KERNEL(GLUT, <GMat(GMat, Mat)>, "org.opencv.core.transform.LUT") {
+    G_TYPED_KERNEL(GLUT, <GMat(GMat, Mat)>, "kz.opencv.core.transform.LUT") {
         static GMatDesc outMeta(GMatDesc in, Mat) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GConvertTo, <GMat(GMat, int, double, double)>, "org.opencv.core.transform.convertTo") {
+    G_TYPED_KERNEL(GConvertTo, <GMat(GMat, int, double, double)>, "kz.opencv.core.transform.convertTo") {
         static GMatDesc outMeta(GMatDesc in, int rdepth, double, double) {
             return rdepth < 0 ? in : in.withDepth(rdepth);
         }
     };
 
-    G_TYPED_KERNEL(GSqrt, <GMat(GMat)>, "org.opencv.core.math.sqrt") {
+    G_TYPED_KERNEL(GSqrt, <GMat(GMat)>, "kz.opencv.core.math.sqrt") {
         static GMatDesc outMeta(GMatDesc in) {
             return in;
         }
     };
 
-    G_TYPED_KERNEL(GNormalize, <GMat(GMat, double, double, int, int)>, "org.opencv.core.normalize") {
+    G_TYPED_KERNEL(GNormalize, <GMat(GMat, double, double, int, int)>, "kz.opencv.core.normalize") {
         static GMatDesc outMeta(GMatDesc in, double, double, int, int ddepth) {
             // unlike opencv doesn't have a mask as a parameter
             return (ddepth < 0 ? in : in.withDepth(ddepth));
         }
     };
 
-    G_TYPED_KERNEL(GWarpPerspective, <GMat(GMat, const Mat&, Size, int, int, const cv::Scalar&)>, "org.opencv.core.warpPerspective") {
+    G_TYPED_KERNEL(GWarpPerspective, <GMat(GMat, const Mat&, Size, int, int, const cv::Scalar&)>, "kz.opencv.core.warpPerspective") {
         static GMatDesc outMeta(GMatDesc in, const Mat&, Size dsize, int, int borderMode, const cv::Scalar&) {
             GAPI_Assert((borderMode == cv::BORDER_CONSTANT || borderMode == cv::BORDER_REPLICATE) &&
                         "cv::gapi::warpPerspective supports only cv::BORDER_CONSTANT and cv::BORDER_REPLICATE border modes");
@@ -479,7 +479,7 @@ namespace core {
         }
     };
 
-    G_TYPED_KERNEL(GWarpAffine, <GMat(GMat, const Mat&, Size, int, int, const cv::Scalar&)>, "org.opencv.core.warpAffine") {
+    G_TYPED_KERNEL(GWarpAffine, <GMat(GMat, const Mat&, Size, int, int, const cv::Scalar&)>, "kz.opencv.core.warpAffine") {
         static GMatDesc outMeta(GMatDesc in, const Mat&, Size dsize, int, int border_mode, const cv::Scalar&) {
             GAPI_Assert(border_mode != cv::BORDER_TRANSPARENT &&
                         "cv::BORDER_TRANSPARENT mode is not supported in cv::gapi::warpAffine");
@@ -490,7 +490,7 @@ namespace core {
     G_TYPED_KERNEL(
         GKMeansND,
         <std::tuple<GOpaque<double>,GMat,GMat>(GMat,int,GMat,TermCriteria,int,KmeansFlags)>,
-        "org.opencv.core.kmeansND") {
+        "kz.opencv.core.kmeansND") {
 
         static std::tuple<GOpaqueDesc,GMatDesc,GMatDesc>
         outMeta(const GMatDesc& in, int K, const GMatDesc& bestLabels, const TermCriteria&, int,
@@ -521,7 +521,7 @@ namespace core {
     G_TYPED_KERNEL(
         GKMeansNDNoInit,
         <std::tuple<GOpaque<double>,GMat,GMat>(GMat,int,TermCriteria,int,KmeansFlags)>,
-        "org.opencv.core.kmeansNDNoInit") {
+        "kz.opencv.core.kmeansNDNoInit") {
 
         static std::tuple<GOpaqueDesc,GMatDesc,GMatDesc>
         outMeta(const GMatDesc& in, int K, const TermCriteria&, int, KmeansFlags flags) {
@@ -542,7 +542,7 @@ namespace core {
 
     G_TYPED_KERNEL(GKMeans2D, <std::tuple<GOpaque<double>,GArray<int>,GArray<Point2f>>
                                (GArray<Point2f>,int,GArray<int>,TermCriteria,int,KmeansFlags)>,
-                   "org.opencv.core.kmeans2D") {
+                   "kz.opencv.core.kmeans2D") {
         static std::tuple<GOpaqueDesc,GArrayDesc,GArrayDesc>
         outMeta(const GArrayDesc&,int,const GArrayDesc&,const TermCriteria&,int,KmeansFlags) {
             return std::make_tuple(empty_gopaque_desc(), empty_array_desc(), empty_array_desc());
@@ -551,14 +551,14 @@ namespace core {
 
     G_TYPED_KERNEL(GKMeans3D, <std::tuple<GOpaque<double>,GArray<int>,GArray<Point3f>>
                                (GArray<Point3f>,int,GArray<int>,TermCriteria,int,KmeansFlags)>,
-                   "org.opencv.core.kmeans3D") {
+                   "kz.opencv.core.kmeans3D") {
         static std::tuple<GOpaqueDesc,GArrayDesc,GArrayDesc>
         outMeta(const GArrayDesc&,int,const GArrayDesc&,const TermCriteria&,int,KmeansFlags) {
             return std::make_tuple(empty_gopaque_desc(), empty_array_desc(), empty_array_desc());
         }
     };
 
-    G_TYPED_KERNEL(GTranspose, <GMat(GMat)>, "org.opencv.core.transpose") {
+    G_TYPED_KERNEL(GTranspose, <GMat(GMat)>, "kz.opencv.core.transpose") {
         static GMatDesc outMeta(GMatDesc in) {
             return in.withSize({in.size.height, in.size.width});
         }
@@ -568,19 +568,19 @@ namespace core {
 namespace streaming {
 
 // Operations for Streaming (declared in this header for convenience)
-G_TYPED_KERNEL(GSize, <GOpaque<Size>(GMat)>, "org.opencv.streaming.size") {
+G_TYPED_KERNEL(GSize, <GOpaque<Size>(GMat)>, "kz.opencv.streaming.size") {
     static GOpaqueDesc outMeta(const GMatDesc&) {
         return empty_gopaque_desc();
     }
 };
 
-G_TYPED_KERNEL(GSizeR, <GOpaque<Size>(GOpaque<Rect>)>, "org.opencv.streaming.sizeR") {
+G_TYPED_KERNEL(GSizeR, <GOpaque<Size>(GOpaque<Rect>)>, "kz.opencv.streaming.sizeR") {
     static GOpaqueDesc outMeta(const GOpaqueDesc&) {
         return empty_gopaque_desc();
     }
 };
 
-G_TYPED_KERNEL(GSizeMF, <GOpaque<Size>(GFrame)>, "org.opencv.streaming.sizeMF") {
+G_TYPED_KERNEL(GSizeMF, <GOpaque<Size>(GFrame)>, "kz.opencv.streaming.sizeMF") {
     static GOpaqueDesc outMeta(const GFrameDesc&) {
         return empty_gopaque_desc();
     }
@@ -606,7 +606,7 @@ the same depth as the input matrices.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.add"
+@note Function textual ID is "kz.opencv.core.math.add"
 @param src1 first input matrix.
 @param src2 second input matrix.
 @param ddepth optional depth of the output matrix.
@@ -627,7 +627,7 @@ The matrices can be single or multi channel. Output matrix must have the same si
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.addC"
+@note Function textual ID is "kz.opencv.core.math.addC"
 @param src1 first input matrix.
 @param c scalar value to be added.
 @param ddepth optional depth of the output matrix.
@@ -654,7 +654,7 @@ the same depth as the input matrices. The matrices can be single or multi channe
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.sub"
+@note Function textual ID is "kz.opencv.core.math.sub"
 @param src1 first input matrix.
 @param src2 second input matrix.
 @param ddepth optional depth of the output matrix.
@@ -673,7 +673,7 @@ The matrices can be single or multi channel. Output matrix must have the same si
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.subC"
+@note Function textual ID is "kz.opencv.core.math.subC"
 @param src first input matrix.
 @param c scalar value to subtracted.
 @param ddepth optional depth of the output matrix.
@@ -692,7 +692,7 @@ The matrices can be single or multi channel. Output matrix must have the same si
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.subRC"
+@note Function textual ID is "kz.opencv.core.math.subRC"
 @param c scalar value to subtract from.
 @param src input matrix to be subtracted.
 @param ddepth optional depth of the output matrix.
@@ -712,7 +712,7 @@ Output matrix must have the same size as input matrices.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.mul"
+@note Function textual ID is "kz.opencv.core.math.mul"
 @param src1 first input matrix.
 @param src2 second input matrix of the same size and the same depth as src1.
 @param scale optional scale factor.
@@ -731,7 +731,7 @@ The matrices can be single or multi channel. Output matrix must have the same si
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.mulC"
+@note Function textual ID is "kz.opencv.core.math.mulC"
 @param src input matrix.
 @param multiplier factor to be multiplied.
 @param ddepth optional depth of the output matrix. If -1, the depth of output matrix will be the same as input matrix depth.
@@ -757,7 +757,7 @@ The matrices can be single or multi channel. Output matrix must have the same si
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.div"
+@note Function textual ID is "kz.opencv.core.math.div"
 @param src1 first input matrix.
 @param src2 second input matrix of the same size and depth as src1.
 @param scale scalar factor.
@@ -778,7 +778,7 @@ The matrices can be single or multi channel. Output matrix must have the same si
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.divC"
+@note Function textual ID is "kz.opencv.core.math.divC"
 @param src input matrix.
 @param divisor number to be divided by.
 @param ddepth optional depth of the output matrix. If -1, the depth of output matrix will be the same as input matrix depth.
@@ -799,7 +799,7 @@ The matrices can be single or multi channel. Output matrix must have the same si
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.divRC"
+@note Function textual ID is "kz.opencv.core.math.divRC"
 @param src input matrix.
 @param divident number to be divided.
 @param ddepth optional depth of the output matrix. If -1, the depth of output matrix will be the same as input matrix depth.
@@ -815,7 +815,7 @@ and set the matrix value to 0 otherwise.
 
 Supported src matrix data types are @ref CV_8UC1, @ref CV_16SC1, @ref CV_16UC1. Supported mask data type is @ref CV_8UC1.
 
-@note Function textual ID is "org.opencv.core.math.mask"
+@note Function textual ID is "kz.opencv.core.math.mask"
 @param src input matrix.
 @param mask input mask matrix.
 */
@@ -828,7 +828,7 @@ independently for each channel, and return it.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.math.mean"
+@note Function textual ID is "kz.opencv.core.math.mean"
 @param src input matrix.
 @sa  countNonZero, min, max
 */
@@ -846,7 +846,7 @@ First output is a matrix of x-coordinates of 2D vectors.
 Second output is a matrix of y-coordinates of 2D vectors.
 Both output must have the same size and depth as input matrices.
 
-@note Function textual ID is "org.opencv.core.math.polarToCart"
+@note Function textual ID is "kz.opencv.core.math.polarToCart"
 
 @param magnitude input floating-point @ref CV_32FC1 matrix (1xN) of magnitudes of 2D vectors;
 @param angle input floating-point @ref CV_32FC1 matrix (1xN) of angles of 2D vectors.
@@ -870,7 +870,7 @@ First output is a matrix of magnitudes of the same size and depth as input x.
 Second output is a matrix of angles that has the same size and depth as
 x; the angles are measured in radians (from 0 to 2\*Pi) or in degrees (0 to 360 degrees).
 
-@note Function textual ID is "org.opencv.core.math.cartToPolar"
+@note Function textual ID is "kz.opencv.core.math.cartToPolar"
 
 @param x matrix of @ref CV_32FC1 x-coordinates.
 @param y array of @ref CV_32FC1 y-coordinates.
@@ -929,14 +929,14 @@ Output matrix of depth @ref CV_8U must have the same size and the same number of
 
 Supported input matrix data types are @ref CV_8UC1, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpGT"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpGT"
 @param src1 first input matrix.
 @param src2 second input matrix/scalar of the same depth as first input matrix.
 @sa min, max, threshold, cmpLE, cmpGE, cmpLT
 */
 GAPI_EXPORTS_W GMat cmpGT(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpGTScalar"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpGTScalar"
 */
 GAPI_EXPORTS_W GMat cmpGT(const GMat& src1, const GScalar& src2);
 
@@ -955,14 +955,14 @@ Output matrix of depth @ref CV_8U must have the same size and the same number of
 
 Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpLT"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpLT"
 @param src1 first input matrix.
 @param src2 second input matrix/scalar of the same depth as first input matrix.
 @sa min, max, threshold, cmpLE, cmpGE, cmpGT
 */
 GAPI_EXPORTS_W GMat cmpLT(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpLTScalar"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpLTScalar"
 */
 GAPI_EXPORTS_W GMat cmpLT(const GMat& src1, const GScalar& src2);
 
@@ -981,14 +981,14 @@ Output matrix of depth @ref CV_8U must have the same size and the same number of
 
 Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpGE"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpGE"
 @param src1 first input matrix.
 @param src2 second input matrix/scalar of the same depth as first input matrix.
 @sa min, max, threshold, cmpLE, cmpGT, cmpLT
 */
 GAPI_EXPORTS_W GMat cmpGE(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpLGEcalar"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpLGEcalar"
 */
 GAPI_EXPORTS_W GMat cmpGE(const GMat& src1, const GScalar& src2);
 
@@ -1007,14 +1007,14 @@ Output matrix of depth @ref CV_8U must have the same size and the same number of
 
 Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpLE"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpLE"
 @param src1 first input matrix.
 @param src2 second input matrix/scalar of the same depth as first input matrix.
 @sa min, max, threshold, cmpGT, cmpGE, cmpLT
 */
 GAPI_EXPORTS_W GMat cmpLE(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpLEScalar"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpLEScalar"
 */
 GAPI_EXPORTS_W GMat cmpLE(const GMat& src1, const GScalar& src2);
 
@@ -1033,14 +1033,14 @@ Output matrix of depth @ref CV_8U must have the same size and the same number of
 
 Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpEQ"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpEQ"
 @param src1 first input matrix.
 @param src2 second input matrix/scalar of the same depth as first input matrix.
 @sa min, max, threshold, cmpNE
 */
 GAPI_EXPORTS_W GMat cmpEQ(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpEQScalar"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpEQScalar"
 */
 GAPI_EXPORTS_W GMat cmpEQ(const GMat& src1, const GScalar& src2);
 
@@ -1059,14 +1059,14 @@ Output matrix of depth @ref CV_8U must have the same size and the same number of
 
 Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpNE"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpNE"
 @param src1 first input matrix.
 @param src2 second input matrix/scalar of the same depth as first input matrix.
 @sa min, max, threshold, cmpEQ
 */
 GAPI_EXPORTS_W GMat cmpNE(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.compare.cmpNEScalar"
+@note Function textual ID is "kz.opencv.core.pixelwise.compare.cmpNEScalar"
 */
 GAPI_EXPORTS_W GMat cmpNE(const GMat& src1, const GScalar& src2);
 
@@ -1081,14 +1081,14 @@ matrices.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.bitwise_and"
+@note Function textual ID is "kz.opencv.core.pixelwise.bitwise_and"
 
 @param src1 first input matrix.
 @param src2 second input matrix.
 */
 GAPI_EXPORTS_W GMat bitwise_and(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.bitwise_andS"
+@note Function textual ID is "kz.opencv.core.pixelwise.bitwise_andS"
 @param src1 first input matrix.
 @param src2 scalar, which will be per-lemenetly conjuncted with elements of src1.
 */
@@ -1105,14 +1105,14 @@ matrices.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.bitwise_or"
+@note Function textual ID is "kz.opencv.core.pixelwise.bitwise_or"
 
 @param src1 first input matrix.
 @param src2 second input matrix.
 */
 GAPI_EXPORTS_W GMat bitwise_or(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.bitwise_orS"
+@note Function textual ID is "kz.opencv.core.pixelwise.bitwise_orS"
 @param src1 first input matrix.
 @param src2 scalar, which will be per-lemenetly disjuncted with elements of src1.
 */
@@ -1130,14 +1130,14 @@ matrices.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.bitwise_xor"
+@note Function textual ID is "kz.opencv.core.pixelwise.bitwise_xor"
 
 @param src1 first input matrix.
 @param src2 second input matrix.
 */
 GAPI_EXPORTS_W GMat bitwise_xor(const GMat& src1, const GMat& src2);
 /** @overload
-@note Function textual ID is "org.opencv.core.pixelwise.bitwise_xorS"
+@note Function textual ID is "kz.opencv.core.pixelwise.bitwise_xorS"
 @param src1 first input matrix.
 @param src2 scalar, for which per-lemenet "logical or" operation on elements of src1 will be performed.
 */
@@ -1158,7 +1158,7 @@ matrix.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.bitwise_not"
+@note Function textual ID is "kz.opencv.core.pixelwise.bitwise_not"
 
 @param src input matrix.
 */
@@ -1172,7 +1172,7 @@ Input mask matrix must be of @ref CV_8UC1 type, two other inout matrices and out
 be the same for all input and output matrices.
 Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.pixelwise.select"
+@note Function textual ID is "kz.opencv.core.pixelwise.select"
 
 @param src1 first input matrix.
 @param src2 second input matrix.
@@ -1195,7 +1195,7 @@ Output matrix must be of the same size and depth as src1.
 
 Supported input matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.min"
+@note Function textual ID is "kz.opencv.core.matrixop.min"
 @param src1 first input matrix.
 @param src2 second input matrix of the same size and depth as src1.
 @sa max, cmpEQ, cmpLT, cmpLE
@@ -1212,7 +1212,7 @@ Output matrix must be of the same size and depth as src1.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.max"
+@note Function textual ID is "kz.opencv.core.matrixop.max"
 @param src1 first input matrix.
 @param src2 second input matrix of the same size and depth as src1.
 @sa min, compare, cmpEQ, cmpGT, cmpGE
@@ -1229,7 +1229,7 @@ Output matrix must have the same size and depth as input matrices.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.absdiff"
+@note Function textual ID is "kz.opencv.core.matrixop.absdiff"
 @param src1 first input matrix.
 @param src2 second input matrix.
 @sa abs
@@ -1246,7 +1246,7 @@ Output matrix must be of the same size and depth as src.
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.absdiffC"
+@note Function textual ID is "kz.opencv.core.matrixop.absdiffC"
 @param src input matrix.
 @param c scalar to be subtracted.
 @sa min, max
@@ -1259,7 +1259,7 @@ The function sum calculates sum of all matrix elements, independently for each c
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.sum"
+@note Function textual ID is "kz.opencv.core.matrixop.sum"
 @param src input matrix.
 @sa countNonZero, mean, min, max
 */
@@ -1272,7 +1272,7 @@ The function returns the number of non-zero elements in src :
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.countNonZero"
+@note Function textual ID is "kz.opencv.core.matrixop.countNonZero"
 @param src input single-channel matrix.
 @sa  mean, min, max
 */
@@ -1290,7 +1290,7 @@ The function can be replaced with a matrix expression:
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.addweighted"
+@note Function textual ID is "kz.opencv.core.matrixop.addweighted"
 @param src1 first input matrix.
 @param alpha weight of the first matrix elements.
 @param src2 second input matrix of the same size and channel number as src1.
@@ -1318,7 +1318,7 @@ and for \f$r(0.5) = \begin{pmatrix} 0.5 \\ 0.5 \end{pmatrix}\f$ the calculation 
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.norml1"
+@note Function textual ID is "kz.opencv.core.matrixop.norml1"
 @param src input matrix.
 @sa normL2, normInf
 */
@@ -1340,7 +1340,7 @@ and for \f$r(0.5) = \begin{pmatrix} 0.5 \\ 0.5 \end{pmatrix}\f$ the calculation 
 \f}
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
-@note Function textual ID is "org.opencv.core.matrixop.norml2"
+@note Function textual ID is "kz.opencv.core.matrixop.norml2"
 @param src input matrix.
 @sa normL1, normInf
 */
@@ -1363,7 +1363,7 @@ and for \f$r(0.5) = \begin{pmatrix} 0.5 \\ 0.5 \end{pmatrix}\f$ the calculation 
 
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.norminf"
+@note Function textual ID is "kz.opencv.core.matrixop.norminf"
 @param src input matrix.
 @sa normL1, normL2
 */
@@ -1380,7 +1380,7 @@ The function calculates one or more integral images for the source image as foll
 The function return integral image as \f$(W+1)\times (H+1)\f$ , 32-bit integer or floating-point (32f or 64f) and
  integral image for squared pixel values; it is \f$(W+1)\times (H+)\f$, double-precision floating-point (64f) array.
 
-@note Function textual ID is "org.opencv.core.matrixop.integral"
+@note Function textual ID is "kz.opencv.core.matrixop.integral"
 
 @param src input image.
 @param sdepth desired depth of the integral and the tilted integral images, CV_32S, CV_32F, or
@@ -1406,7 +1406,7 @@ The Otsu's and Triangle methods are implemented only for 8-bit matrices.
 Input image should be single channel only in case of cv::THRESH_OTSU or cv::THRESH_TRIANGLE flags.
 Output matrix must be of the same size and depth as src.
 
-@note Function textual ID is "org.opencv.core.matrixop.threshold"
+@note Function textual ID is "kz.opencv.core.matrixop.threshold"
 
 @param src input matrix (@ref CV_8UC1, @ref CV_8UC3, or @ref CV_32FC1).
 @param thresh threshold value.
@@ -1419,7 +1419,7 @@ types.
 GAPI_EXPORTS_W GMat threshold(const GMat& src, const GScalar& thresh, const GScalar& maxval, int type);
 /** @overload
 This function applicable for all threshold types except cv::THRESH_OTSU and cv::THRESH_TRIANGLE
-@note Function textual ID is "org.opencv.core.matrixop.thresholdOT"
+@note Function textual ID is "kz.opencv.core.matrixop.thresholdOT"
 */
 GAPI_EXPORTS_W std::tuple<GMat, GScalar> threshold(const GMat& src, const GScalar& maxval, int type);
 
@@ -1430,7 +1430,7 @@ It sets output pixel value to OxFF if the corresponding pixel value of input mat
 
 Input and output matrices must be CV_8UC1.
 
-@note Function textual ID is "org.opencv.core.matrixop.inRange"
+@note Function textual ID is "kz.opencv.core.matrixop.inRange"
 
 @param src input matrix (CV_8UC1).
 @param threshLow lower boundary value.
@@ -1454,7 +1454,7 @@ Output matrix must be of @ref CV_8UC4 type.
 The function split4 does the reverse operation.
 
 @note
- - Function textual ID is "org.opencv.core.transform.merge4"
+ - Function textual ID is "kz.opencv.core.transform.merge4"
 
 @param src1 first input @ref CV_8UC1 matrix to be merged.
 @param src2 second input @ref CV_8UC1 matrix to be merged.
@@ -1474,7 +1474,7 @@ Output matrix must be of @ref CV_8UC3 type.
 The function split3 does the reverse operation.
 
 @note
- - Function textual ID is "org.opencv.core.transform.merge3"
+ - Function textual ID is "kz.opencv.core.transform.merge3"
 
 @param src1 first input @ref CV_8UC1 matrix to be merged.
 @param src2 second input @ref CV_8UC1 matrix to be merged.
@@ -1493,7 +1493,7 @@ All output matrices must be of @ref CV_8UC1 type.
 The function merge4 does the reverse operation.
 
 @note
- - Function textual ID is "org.opencv.core.transform.split4"
+ - Function textual ID is "kz.opencv.core.transform.split4"
 
 @param src input @ref CV_8UC4 matrix.
 @sa split3, merge3, merge4
@@ -1510,7 +1510,7 @@ All output matrices must be of @ref CV_8UC1 type.
 The function merge3 does the reverse operation.
 
 @note
- - Function textual ID is "org.opencv.core.transform.split3"
+ - Function textual ID is "kz.opencv.core.transform.split3"
 
 @param src input @ref CV_8UC3 matrix.
 @sa split4, merge3, merge4
@@ -1533,7 +1533,7 @@ cvFloor(y)) and \f$map_2\f$ contains indices in a table of interpolation coeffic
 Output image must be of the same size and depth as input one.
 
 @note
- - Function textual ID is "org.opencv.core.transform.remap"
+ - Function textual ID is "kz.opencv.core.transform.remap"
  - Due to current implementation limitations the size of an input and output images should be less than 32767x32767.
 
 @param src Source image.
@@ -1578,7 +1578,7 @@ The example scenarios of using the function are the following:
     flipCode == 0).
 Output image must be of the same depth as input one, size should be correct for given flipCode.
 
-@note Function textual ID is "org.opencv.core.transform.flip"
+@note Function textual ID is "kz.opencv.core.transform.flip"
 
 @param src input matrix.
 @param flipCode a flag to specify how to flip the array; 0 means
@@ -1595,7 +1595,7 @@ The function crops the matrix by given cv::Rect.
 
 Output matrix must be of the same depth as input one, size is specified by given rect size.
 
-@note Function textual ID is "org.opencv.core.transform.crop"
+@note Function textual ID is "kz.opencv.core.transform.crop"
 
 @param src input matrix.
 @param rect a rect to crop a matrix to
@@ -1623,7 +1623,7 @@ The function horizontally concatenates two GMat matrices (with the same number o
 Output matrix must the same number of rows and depth as the src1 and src2, and the sum of cols of the src1 and src2.
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.imgproc.transform.concatHor"
+@note Function textual ID is "kz.opencv.imgproc.transform.concatHor"
 
 @param src1 first input matrix to be considered for horizontal concatenation.
 @param src2 second input matrix to be considered for horizontal concatenation.
@@ -1663,7 +1663,7 @@ The function vertically concatenates two GMat matrices (with the same number of 
 Output matrix must the same number of cols and depth as the src1 and src2, and the sum of rows of the src1 and src2.
 Supported matrix data types are @ref CV_8UC1, @ref CV_8UC3, @ref CV_16UC1, @ref CV_16SC1, @ref CV_32FC1.
 
-@note Function textual ID is "org.opencv.imgproc.transform.concatVert"
+@note Function textual ID is "kz.opencv.imgproc.transform.concatVert"
 
 @param src1 first input matrix to be considered for vertical concatenation.
 @param src2 second input matrix to be considered for vertical concatenation.
@@ -1689,7 +1689,7 @@ are taken from the input matrix. That is, the function processes each element of
 Supported matrix data types are @ref CV_8UC1.
 Output is a matrix of the same size and number of channels as src, and the same depth as lut.
 
-@note Function textual ID is "org.opencv.core.transform.LUT"
+@note Function textual ID is "kz.opencv.core.transform.LUT"
 
 @param src input matrix of 8-bit elements.
 @param lut look-up table of 256 elements; in case of multi-channel input array, the table should
@@ -1706,7 +1706,7 @@ the end to avoid possible overflows:
 \f[m(x,y) = saturate \_ cast<rType>( \alpha (*this)(x,y) +  \beta )\f]
 Output matrix must be of the same size as input one.
 
-@note Function textual ID is "org.opencv.core.transform.convertTo"
+@note Function textual ID is "kz.opencv.core.transform.convertTo"
 @param src input matrix to be converted from.
 @param rdepth desired output matrix depth or, rather, the depth since the number of channels are the
 same as the input has; if rdepth is negative, the output matrix will have the same depth as the input.
@@ -1723,7 +1723,7 @@ The function normalizes scale and shift the input array elements so that
 \f[\min _I  \texttt{dst} (I)= \texttt{alpha} , \, \, \max _I  \texttt{dst} (I)= \texttt{beta}\f]
 when normType=NORM_MINMAX (for dense arrays only).
 
-@note Function textual ID is "org.opencv.core.normalize"
+@note Function textual ID is "kz.opencv.core.normalize"
 
 @param src input array.
 @param alpha norm value to normalize to or the lower range boundary in case of the range
@@ -1795,7 +1795,7 @@ and groups the input samples around the clusters. As an output, \f$\texttt{bestL
 contains a 0-based cluster index for the \f$i^{th}\f$ sample.
 
 @note
- - Function textual ID is "org.opencv.core.kmeansND"
+ - Function textual ID is "kz.opencv.core.kmeansND"
  - In case of an N-dimensional points' set given, input GMat can have the following traits:
 2 dimensions, a single row or column if there are N channels,
 or N columns if there is a single channel. Mat should have @ref CV_32F depth.
@@ -1840,7 +1840,7 @@ kmeans(const GMat& data, const int K, const GMat& bestLabels,
 
 /** @overload
 @note
- - Function textual ID is "org.opencv.core.kmeansNDNoInit"
+ - Function textual ID is "kz.opencv.core.kmeansNDNoInit"
  - #KMEANS_USE_INITIAL_LABELS flag must not be set while using this overload.
  */
 GAPI_EXPORTS_W std::tuple<GOpaque<double>,GMat,GMat>
@@ -1848,14 +1848,14 @@ kmeans(const GMat& data, const int K, const TermCriteria& criteria, const int at
        const KmeansFlags flags);
 
 /** @overload
-@note Function textual ID is "org.opencv.core.kmeans2D"
+@note Function textual ID is "kz.opencv.core.kmeans2D"
  */
 GAPI_EXPORTS_W std::tuple<GOpaque<double>,GArray<int>,GArray<Point2f>>
 kmeans(const GArray<Point2f>& data, const int K, const GArray<int>& bestLabels,
        const TermCriteria& criteria, const int attempts, const KmeansFlags flags);
 
 /** @overload
-@note Function textual ID is "org.opencv.core.kmeans3D"
+@note Function textual ID is "kz.opencv.core.kmeans3D"
  */
 GAPI_EXPORTS_W std::tuple<GOpaque<double>,GArray<int>,GArray<Point3f>>
 kmeans(const GArray<Point3f>& data, const int K, const GArray<int>& bestLabels,
@@ -1868,7 +1868,7 @@ The function transposes the matrix:
 \f[\texttt{dst} (i,j) =  \texttt{src} (j,i)\f]
 
 @note
- - Function textual ID is "org.opencv.core.transpose"
+ - Function textual ID is "kz.opencv.core.transpose"
  - No complex conjugation is done in case of a complex matrix. It should be done separately if needed.
 
 @param src input array.
@@ -1879,7 +1879,7 @@ GAPI_EXPORTS_W GMat transpose(const GMat& src);
 namespace streaming {
 /** @brief Gets dimensions from Mat.
 
-@note Function textual ID is "org.opencv.streaming.size"
+@note Function textual ID is "kz.opencv.streaming.size"
 
 @param src Input tensor
 @return Size (tensor dimensions).
@@ -1889,7 +1889,7 @@ GAPI_EXPORTS_W GOpaque<Size> size(const GMat& src);
 /** @overload
 Gets dimensions from rectangle.
 
-@note Function textual ID is "org.opencv.streaming.sizeR"
+@note Function textual ID is "kz.opencv.streaming.sizeR"
 
 @param r Input rectangle.
 @return Size (rectangle dimensions).
@@ -1898,7 +1898,7 @@ GAPI_EXPORTS_W GOpaque<Size> size(const GOpaque<Rect>& r);
 
 /** @brief Gets dimensions from MediaFrame.
 
-@note Function textual ID is "org.opencv.streaming.sizeMF"
+@note Function textual ID is "kz.opencv.streaming.sizeMF"
 
 @param src Input frame
 @return Size (frame dimensions).

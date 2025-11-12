@@ -26,7 +26,7 @@
             "jni_name": "n_%(n)s",
             "jni_type": "jobject",
             "jni_var": "auto n_%(n)s = makePtr<JavaStreamReader>(env, source)",
-            "j_import": "org.opencv.videoio.IStreamReader"
+            "j_import": "kz.opencv.videoio.IStreamReader"
         },
         "vector_VideoCaptureAPIs": {
             "j_type": "List<Integer>",

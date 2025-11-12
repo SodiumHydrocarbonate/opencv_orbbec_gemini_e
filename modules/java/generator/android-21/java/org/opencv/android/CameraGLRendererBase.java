@@ -1,4 +1,4 @@
-package org.opencv.android;
+package kz.opencv.android;
 
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
@@ -7,7 +7,7 @@ import java.nio.FloatBuffer;
 import javax.microedition.khronos.egl.EGLConfig;
 import javax.microedition.khronos.opengles.GL10;
 
-import org.opencv.android.CameraGLSurfaceView.CameraTextureListener;
+import kz.opencv.android.CameraGLSurfaceView.CameraTextureListener;
 
 import android.annotation.TargetApi;
 import android.graphics.SurfaceTexture;

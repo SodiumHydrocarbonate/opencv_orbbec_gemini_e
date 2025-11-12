@@ -60,7 +60,7 @@ struct SumOfSum2x2 {
 };
 
 namespace {
-    G_TYPED_KERNEL(GThrow, <GMat(GMat)>, "org.opencv.test.throw")
+    G_TYPED_KERNEL(GThrow, <GMat(GMat)>, "kz.opencv.test.throw")
     {
         static GMatDesc outMeta(GMatDesc in) { return in;  }
 
@@ -92,7 +92,7 @@ namespace {
         cancel_struct(int tasks_to_spawn) : num_tasks_to_spawn(tasks_to_spawn) {}
     };
 
-    G_TYPED_KERNEL(GCancelationAdHoc, <GMat(GMat, cancel_struct*)>, "org.opencv.test.cancel_ad_hoc")
+    G_TYPED_KERNEL(GCancelationAdHoc, <GMat(GMat, cancel_struct*)>, "kz.opencv.test.cancel_ad_hoc")
     {
         static GMatDesc outMeta(GMatDesc in, cancel_struct* ) { return in;  }
 

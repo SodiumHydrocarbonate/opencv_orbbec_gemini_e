@@ -1,6 +1,6 @@
-package org.opencv.test.video;
+package kz.opencv.test.video;
 
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestCase;
 
 public class BackgroundSubtractorMOGTest extends OpenCVTestCase {
 

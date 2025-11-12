@@ -6,7 +6,7 @@
             "jni_type": "jlong",
             "jni_var": "Feature2D %(n)s",
             "suffix": "J",
-            "j_import": "org.opencv.features2d.Feature2D"
+            "j_import": "kz.opencv.features2d.Feature2D"
         },
         "uchar": {
             "j_type": "byte",

@@ -1,7 +1,7 @@
-package org.opencv.test.video;
+package kz.opencv.test.video;
 
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.video.KalmanFilter;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.video.KalmanFilter;
 
 public class KalmanFilterTest extends OpenCVTestCase {
 

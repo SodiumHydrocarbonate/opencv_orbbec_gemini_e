@@ -1,4 +1,4 @@
-package org.opencv.android;
+package kz.opencv.android;
 
 import android.annotation.TargetApi;
 import android.app.Activity;

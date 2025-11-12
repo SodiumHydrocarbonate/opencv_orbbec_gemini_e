@@ -1,4 +1,4 @@
-package org.opencv.core
+package kz.opencv.core
 
 import org.opencv.core.Mat.*
 import java.lang.RuntimeException

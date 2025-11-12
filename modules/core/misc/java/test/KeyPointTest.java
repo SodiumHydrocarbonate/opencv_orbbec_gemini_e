@@ -1,8 +1,8 @@
-package org.opencv.test.core;
+package kz.opencv.test.core;
 
-import org.opencv.core.Point;
-import org.opencv.core.KeyPoint;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Point;
+import kz.opencv.core.KeyPoint;
+import kz.opencv.test.OpenCVTestCase;
 
 public class KeyPointTest extends OpenCVTestCase {
 

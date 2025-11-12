@@ -1,10 +1,10 @@
-package org.opencv.test.barcode;
+package kz.opencv.test.barcode;
 
 import java.util.List;
-import org.opencv.core.Mat;
-import org.opencv.objdetect.BarcodeDetector;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Mat;
+import kz.opencv.objdetect.BarcodeDetector;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.test.OpenCVTestCase;
 import java.util.ArrayList;
 
 public class BarcodeDetectorTest extends OpenCVTestCase {

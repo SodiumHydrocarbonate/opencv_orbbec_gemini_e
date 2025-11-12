@@ -1,13 +1,13 @@
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.Point;
-import org.opencv.core.Scalar;
-import org.opencv.highgui.HighGui;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.video.BackgroundSubtractor;
-import org.opencv.video.Video;
-import org.opencv.videoio.VideoCapture;
-import org.opencv.videoio.Videoio;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Point;
+import kz.opencv.core.Scalar;
+import kz.opencv.highgui.HighGui;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.video.BackgroundSubtractor;
+import kz.opencv.video.Video;
+import kz.opencv.videoio.VideoCapture;
+import kz.opencv.videoio.Videoio;
 
 class BackgroundSubtraction {
     public void run(String[] args) {

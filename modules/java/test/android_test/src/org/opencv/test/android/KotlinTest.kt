@@ -1,4 +1,4 @@
-package org.opencv.test.android
+package kz.opencv.test.android
 
 import org.opencv.core.CvType
 import org.opencv.core.Mat

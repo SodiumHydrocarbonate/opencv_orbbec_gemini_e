@@ -1,15 +1,15 @@
-package org.opencv.samples.qrdetection;
+package kz.opencv.samples.qrdetection;
 
-import org.opencv.core.Core;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfPoint;
-import org.opencv.core.Scalar;
-import org.opencv.core.Size;
-import org.opencv.core.Point;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.objdetect.GraphicalCodeDetector;
-import org.opencv.objdetect.QRCodeDetector;
-import org.opencv.objdetect.QRCodeDetectorAruco;
+import kz.opencv.core.Core;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfPoint;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.Size;
+import kz.opencv.core.Point;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.objdetect.GraphicalCodeDetector;
+import kz.opencv.objdetect.QRCodeDetector;
+import kz.opencv.objdetect.QRCodeDetectorAruco;
 
 import android.util.Log;
 

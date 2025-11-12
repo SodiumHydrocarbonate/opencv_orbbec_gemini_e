@@ -1,4 +1,4 @@
-package org.opencv.core;
+package kz.opencv.core;
 
 public class CvException extends RuntimeException {
 

@@ -1,14 +1,14 @@
-package org.opencv.test.objdetect;
+package kz.opencv.test.objdetect;
 
 import java.util.List;
-import org.opencv.core.Mat;
-import org.opencv.core.Size;
-import org.opencv.objdetect.QRCodeDetector;
-import org.opencv.objdetect.QRCodeEncoder;
-import org.opencv.objdetect.QRCodeEncoder_Params;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.test.OpenCVTestCase;
+import kz.opencv.core.Mat;
+import kz.opencv.core.Size;
+import kz.opencv.objdetect.QRCodeDetector;
+import kz.opencv.objdetect.QRCodeEncoder;
+import kz.opencv.objdetect.QRCodeEncoder_Params;
+import kz.opencv.imgcodecs.Imgcodecs;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.test.OpenCVTestCase;
 import java.util.Arrays;
 import java.util.ArrayList;
 import java.util.HashSet;

@@ -1,9 +1,9 @@
-package org.opencv.test;
+package kz.opencv.test;
 
 import java.io.File;
 import java.io.IOException;
 
-import org.opencv.core.Mat;
+import kz.opencv.core.Mat;
 
 public class OpenCVTestRunner {
     public static String LENA_PATH = "";

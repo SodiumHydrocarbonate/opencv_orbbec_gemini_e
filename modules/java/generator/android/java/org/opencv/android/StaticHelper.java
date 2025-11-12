@@ -1,6 +1,6 @@
-package org.opencv.android;
+package kz.opencv.android;
 
-import org.opencv.core.Core;
+import kz.opencv.core.Core;
 
 import java.util.StringTokenizer;
 import android.util.Log;

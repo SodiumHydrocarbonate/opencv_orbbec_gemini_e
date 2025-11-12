@@ -1,23 +1,23 @@
-package org.opencv.test.features2d;
+package kz.opencv.test.features2d;
 
 import java.util.Arrays;
 import java.util.List;
 
-import org.opencv.core.CvException;
-import org.opencv.core.CvType;
-import org.opencv.core.Mat;
-import org.opencv.core.MatOfDMatch;
-import org.opencv.core.MatOfKeyPoint;
-import org.opencv.core.Point;
-import org.opencv.core.Scalar;
-import org.opencv.core.DMatch;
-import org.opencv.features2d.DescriptorMatcher;
-import org.opencv.features2d.FlannBasedMatcher;
-import org.opencv.core.KeyPoint;
-import org.opencv.test.OpenCVTestCase;
-import org.opencv.test.OpenCVTestRunner;
-import org.opencv.imgproc.Imgproc;
-import org.opencv.features2d.Feature2D;
+import kz.opencv.core.CvException;
+import kz.opencv.core.CvType;
+import kz.opencv.core.Mat;
+import kz.opencv.core.MatOfDMatch;
+import kz.opencv.core.MatOfKeyPoint;
+import kz.opencv.core.Point;
+import kz.opencv.core.Scalar;
+import kz.opencv.core.DMatch;
+import kz.opencv.features2d.DescriptorMatcher;
+import kz.opencv.features2d.FlannBasedMatcher;
+import kz.opencv.core.KeyPoint;
+import kz.opencv.test.OpenCVTestCase;
+import kz.opencv.test.OpenCVTestRunner;
+import kz.opencv.imgproc.Imgproc;
+import kz.opencv.features2d.Feature2D;
 
 public class FlannBasedDescriptorMatcherTest extends OpenCVTestCase {
 

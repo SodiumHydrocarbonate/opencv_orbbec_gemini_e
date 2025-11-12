@@ -1,4 +1,4 @@
-package org.opencv.samples.tutorial4;
+package kz.opencv.samples.tutorial4;
 
 //![native_part]
 public class NativePart {
